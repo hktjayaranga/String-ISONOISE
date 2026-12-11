@@ -1,0 +1,7 @@
+# Production detection learner and complete Grammar2Fix workflow.
+PyYAML>=6.0,<7
+scikit-learn==1.7.2
+scipy>=1.10,<2
+numpy>=1.24,<3
+# Verification.
+pytest>=8,<9

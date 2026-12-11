@@ -1,0 +1,20 @@
+benchmark_type: QuixBugs
+benchmark_path: null # Or supply QUIXBUGS_PATH in the environment; never downloaded.
+candidate_subjects:
+  lcs_length: {arity: 2, fixed_f: null, allowed_characters: null}
+  longest_common_subsequence: {arity: 2, fixed_f: null, allowed_characters: null}
+  levenshtein: {arity: 2, fixed_f: null, allowed_characters: null}
+  is_valid_parenthesization: {arity: 1, fixed_f: null, allowed_characters: null}
+pilot_subjects:
+  - lcs_length
+  - longest_common_subsequence
+final_subjects: []
+runs:
+  lcs_length:
+    - evidence: results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline
+      validation: null
+  longest_common_subsequence:
+    - evidence: results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline
+      validation: null
+# validation=null uses benchmark JSON inputs labelled by buggy/golden comparison,
+# with every overlapping learning input removed. Paths resolve from repository cwd.

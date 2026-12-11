@@ -1,0 +1,19 @@
+# Engineering verification limits and seed, not Stage 5 experimental parameters.
+# Paths are expanded from the invoking environment. Run commands from repo root.
+inventory: results/stage4/verified-inventory/candidate-inventory.json
+archive: ${HOME}/Documents/grammar2fix
+roots:
+  quixbugs: ${HOME}/Documents/QuixBugs
+  introclass: ${HOME}/Documents/IntroClass
+  codeflaws: ${HOME}/Documents/codeflaws
+output: results/stage4/campaigns
+seed: 17
+compile_timeout: 120
+oracle_timeout: 2
+# Original C-driver SIGTERM-to-SIGKILL grace; not extra normal execution time.
+c_kill_grace_seconds: 2
+execution_timeout: 180
+learning_timeout: 600
+verification_timeout: 180
+execution_repeats: 2
+repeat_learning: true

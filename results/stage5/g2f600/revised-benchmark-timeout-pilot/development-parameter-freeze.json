@@ -1,0 +1,80 @@
+{
+  "balanced_actual_trusted_queries": 6.138888888888889,
+  "balanced_detection_f1": 0.6358534676065858,
+  "bindings": {
+    "analysis_approval_sha256": "e8545eb0cb3b97933ed38f0ba981545b3f2a48d749e6d3c20cb4e75d92b4770f",
+    "attempt_marker": "/home/thilina-jayaranga/string-isonoise-operations/stage5-optimized-selection-attempt.json",
+    "attempt_scope": "one additional selection attempt after the interrupted 2026-10-29 attempt",
+    "balanced_actual_trusted_queries": 6.138888888888889,
+    "balanced_detection_f1": 0.6358534676065858,
+    "cache_scope": "one deep-copied _verified_inputs snapshot per reconstruction pass; no cached scientific rows or metrics",
+    "cautions": {
+      "checksum_subjects_with_collapsed_realized_rates": 5,
+      "identical_subject_f1_vector_group_sizes": [
+        5,
+        3
+      ],
+      "selected_sison_one_class_recovery_collapses": 5,
+      "selected_zero_detection_f1_units": 24,
+      "supplementary_family_weighting_differs_from_primary": true,
+      "supplementary_family_weighting_top_candidate": {
+        "D": 7,
+        "N": 10
+      }
+    },
+    "combined_approval_sha256": "02e70520523deb0d5e073a23388939d4ce68d622a82c539502f76760074b8809",
+    "development_freeze_contract_sha256": "0aad774af761c078e00387243a45b09287d74579624472e1e30f1efe43280935",
+    "development_freeze_output": "results/stage5/g2f600/revised-benchmark-timeout-pilot/development-parameter-freeze.json",
+    "development_freeze_writer_sha256": "7717c2270cf33621d2708e76f74f3bf0f4dfdfbe6c78c0303216a0f1ec77834a",
+    "existing_report_approval_sha256": "b2a024a723e72e5eeb7d6d8a1040d4a04f2b3fe54736680e81f704cc0a40e839",
+    "independent_selection_auditor_sha256": "5bbcf1582c668f421eeeb32a9b604c977a728028ba5204ad45348e82135d36e9",
+    "optimized_approval_sha256": "dfd06fd6d937b40027826f6f5bef992934d81a4bd4a8fcbd5333df9cf190bfae",
+    "optimized_code_sha256": "66836dc294e68ec2697268ef43f7b344953dca913607cc8a8eeacf9005a60a9b",
+    "original_selector_sha256": "3ccbd83e505532fa32829f85384b94da49f35ea42e25a8a61e2bf55fe3f23bf2",
+    "p1_approval_sha256": "edbe17e6edb820c7d78f9d37de2dd24f62b584ff1a0c186efe944b64d634ad58",
+    "p2_approval_sha256": "f180752652f128e4a89f77d90ec964f8cfe9f3df3fa53e496372c58042e54b7a",
+    "p3_approval_sha256": "5965b4db4fc3b0e2c14108228cd2e16b7c427703be14e43d806ca0894b0a2328",
+    "plan_sha256": "b767fa1b690e0b73b4ad06967c102e21f687877822425e38e09460b07d02cb7b",
+    "postrun_code_sha256": "a688181c122e102eb2b503fc454aa507e32c08d173719a65dc1db2874d4b7563",
+    "preparation_freeze_sha256": "0ad9776569eca72788c585708409f6b01720fd680f735c52674e93a0a4eb1ba0",
+    "protocol_version": "uncapped-query-matched-benchmark-timeout-v2",
+    "receipt_index_sha256": "8bc7eb7911efd67734243f3fc1fb4b8b2477edd90c6aa20cc066fd96df359af3",
+    "report_contract_sha256": "3a85cf88cb15bb777e8b556e33b67fc58d55c537e2d322e10f452145e330c7a7",
+    "report_output": "results/stage5/g2f600/revised-benchmark-timeout-pilot/selection-report.json",
+    "scientific_audit_sha256": "94235cd21edf5aa2fe07aff347336b565172c31e1460e9cdb6aafbb71fa829f8",
+    "scientific_source_identity": "a14e42ca6dffc19abd9e537642ba1c6daa6fb99fea24b66aa14824e9a170567d",
+    "scope": "completed_revised_stage5_development_selection_report_only",
+    "selected_candidate": {
+      "D": 22,
+      "N": 30
+    },
+    "selection_binding_approval_sha256": "595ba35f72e3e15f6470bede715912c7e79996c453aac211ce56e36656f65910",
+    "selection_evidence_freeze_sha256": "086bd114737181465fc424d7cbb8969b4cab958d131332c9737589d1c73685f6",
+    "selection_policy_sha256": "357374fddaa7540247d2bdac338da0eb84e563eda08c6231f8c3cb5b02c8ead1",
+    "selection_report_sha256": "030dfa79f9bd9ba15c80d76ae0851d46bd646b77ace22b7c60e6a59620c704db",
+    "writer_code_sha256": "8899b321b18d8691e5cbd3490a31aefa525e86737ec88c2db0fa7bca0695f9f1"
+  },
+  "cautions": {
+    "checksum_subjects_with_collapsed_realized_rates": 5,
+    "identical_subject_f1_vector_group_sizes": [
+      5,
+      3
+    ],
+    "selected_sison_one_class_recovery_collapses": 5,
+    "selected_zero_detection_f1_units": 24,
+    "supplementary_family_weighting_differs_from_primary": true,
+    "supplementary_family_weighting_top_candidate": {
+      "D": 7,
+      "N": 10
+    }
+  },
+  "parameters": {
+    "D": 22,
+    "N": 30
+  },
+  "protocol_version": "uncapped-query-matched-benchmark-timeout-v2",
+  "researcher_approval_sha256": "63c86081d0f85e2738f404987f38b5d789ae3e4940834bd47136d30d1046f616",
+  "schema_version": 1,
+  "scope": "revised_stage5_development_selected_parameters_only",
+  "status": "FROZEN_REVISED_STAGE5_DEVELOPMENT_SELECTED_ND"
+}

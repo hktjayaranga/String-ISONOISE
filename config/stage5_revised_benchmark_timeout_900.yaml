@@ -1,0 +1,14 @@
+# Researcher-approved benchmark-specific execution policy. No pilot is authorized here.
+status: approved_researcher
+historical_config: config/pilot.yaml
+subjects: config/subjects_stage5_g2f600_pilot.yaml
+subject_overrides: config/subjects_stage5_revised_timeout_overrides.yaml
+output: results/stage5/g2f600/revised-benchmark-timeout-pilot
+timeout_seconds: 900
+oracle_execution_timeout_seconds:
+  QuixBugs: null
+  IntroClass: 2
+  Codeflaws: 2
+c_kill_grace_seconds: 2
+execution_identity: stage5-revised-benchmark-timeout-900-v2
+protocol_version: uncapped-query-matched-benchmark-timeout-v2

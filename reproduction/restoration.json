@@ -1,0 +1,109 @@
+{
+  "duplicate_results": [
+    {
+      "bytes": 1711,
+      "canonical": "analysis/final-dissertation/data/rq1_ivp_arm_metrics.csv",
+      "destination": "results/rq1-ivp256-final-v1-20261119/tables/arm_metrics.csv",
+      "sha256": "b4a010bed71a2f8a44634a23a082a997933c2cfb86e7a3fc24b47590b47121dc"
+    },
+    {
+      "bytes": 1840,
+      "canonical": "analysis/final-dissertation/data/rq1_ivp_noise_queries_runtime_all_attempted.csv",
+      "destination": "results/rq1-ivp256-final-v1-20261119/tables/noise_queries_runtime_all_attempted.csv",
+      "sha256": "21d15f813a25254db6922ef87ff3aece586ac463d42edb3931af95fc057ef86d"
+    },
+    {
+      "bytes": 10752,
+      "canonical": "analysis/final-dissertation/data/rq1_ivp_paired_comparisons_90.csv",
+      "destination": "results/rq1-ivp256-final-v1-20261119/tables/paired_comparisons_90.csv",
+      "sha256": "3a969a2ca00d8f37d143dfef7d3a0c8827ce4f94ebaae166cb1e23cf51f93d1c"
+    },
+    {
+      "bytes": 558,
+      "canonical": "analysis/final-dissertation/data/rq1_ivp_paired_summary.csv",
+      "destination": "results/rq1-ivp256-final-v1-20261119/tables/paired_summary.csv",
+      "sha256": "8398b5dbe1de0f5c796bcb0758efed470c089c6471e74e524d4db3951e0835ef"
+    },
+    {
+      "bytes": 3562553,
+      "canonical": "analysis/final-dissertation/data/rq1_ivp_prediction_level_30208.csv",
+      "destination": "results/rq1-ivp256-final-v1-20261119/tables/prediction_level_30208.csv",
+      "sha256": "c85f0fef24fec0c3f9653d3cf180b4e8dd4e83e9d2c04d74696cbb49b4c8725a"
+    },
+    {
+      "bytes": 39577,
+      "canonical": "analysis/final-dissertation/data/rq1_ivp_run_level_120.csv",
+      "destination": "results/rq1-ivp256-final-v1-20261119/tables/run_level_120.csv",
+      "sha256": "872f78257fcdbcd67df139a26435d37a7a904d4bfa695df9a034ed8fdd2b148c"
+    },
+    {
+      "bytes": 23003,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_all_attempt_costs_and_noise.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/all_attempt_costs_and_noise.csv",
+      "sha256": "61625f4fb51f2986f95b23de1b1adf8e805b67d23a8345132f891e25d0ed8f15"
+    },
+    {
+      "bytes": 2362,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_baseline_metrics.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/baseline_metrics.csv",
+      "sha256": "6ab9f9a95028b9f848550a9b38ac9c2ee9eb62b4f0b12d75d2ef8328ec70a173"
+    },
+    {
+      "bytes": 280936,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_build_costs.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/build_costs.csv",
+      "sha256": "f01467aefa91eb8488a620a0b3452dda99b1cec077403640c391ab61abaa546d"
+    },
+    {
+      "bytes": 4467,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_classification_boundary.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/classification_boundary.csv",
+      "sha256": "ed5f7406fed6f2ad928dee3d705e902500332c1b2f406e63da34e5a69d38fcfa"
+    },
+    {
+      "bytes": 5474,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_completion.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/completion.csv",
+      "sha256": "b5d1207d18b0d0d770bce363ea57d547fb476da8b228db7ece640d26d52ffaaa"
+    },
+    {
+      "bytes": 17301,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_conditional_quality.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/conditional_quality.csv",
+      "sha256": "7c6fb6ecaf1586fea247ebb6e648727d914b630ba27a910d8097666d3160ec34"
+    },
+    {
+      "bytes": 1777,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_datasets.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/datasets.csv",
+      "sha256": "1fd8d3268056f7542b61a579a3f7239be0739d85077492f431c3d16bac26cb5a"
+    },
+    {
+      "bytes": 340242,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_failure_catalogue.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/failure_catalogue.csv",
+      "sha256": "fd6292a66ea184340b0576f69845b9d2cc8068c5f00efd8672ca377b2bdde23d"
+    },
+    {
+      "bytes": 4768,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_paired_comparisons.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/paired_comparisons.csv",
+      "sha256": "56e3b5c622869a9cacef2a17c2db4d42e3f9672e3aed99ff25205c493347cfdc"
+    },
+    {
+      "bytes": 4707,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_preserved_historical_cells.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/preserved_historical_cells.csv",
+      "sha256": "bbfc948d1e82d760e5b466ff9f614f32160deebb549dd7ece1a61c19e40b8d36"
+    },
+    {
+      "bytes": 346639,
+      "canonical": "analysis/final-dissertation/data/rq1_seven_runs.csv",
+      "destination": "results/rq1-seven-subject-final-v1-20261122/tables/runs.csv",
+      "sha256": "9f338e491f341ccad9cf22b6189b4bb2a165f347264b9aa9d45f447c3bc34e89"
+    }
+  ],
+  "pilot_index": "results/pilots/index.json",
+  "schema_version": 1,
+  "scope": "Restore 456 included pilot members and 17 canonical RQ1 duplicate paths (473 files). This is not a complete restoration of the460-member historical pilot set; four non-experimental SVM text documents remain private. Scientific execution still requires external evidence."
+}

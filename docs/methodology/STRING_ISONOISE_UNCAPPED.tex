@@ -1,0 +1,527 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\setlength{\emergencystretch}{2em}
+
+\title{String-ISONOISE: Uncapped Relabelling Algorithm Design}
+\author{}
+\date{Authorized methodology revision: 15 October 2026}
+
+\begin{document}
+
+\maketitle
+
+\section*{Purpose}
+
+String-ISONOISE extends the disagreement-based noisy-label isolation approach of ISONOISE to human-in-the-loop oracle learning for string inputs. During noisy-label detection, it uses a query-free feature-based String-ISONOISE detection learner selected and frozen after clean pilot/development validation. The selected learner represents each string input using raw character 1--2 gram count features together with the existing component-length and serialized-length features, and uses a Decision Tree classifier to predict \textsc{Pass} or \textsc{Fail}. This detection learner is a lightweight surrogate used inside the noisy-label isolation procedure; it is not the complete Grammar2Fix oracle-learning workflow. The complete interactive Grammar2Fix workflow is not rerun during noisy-label isolation. The method assumes that the initial failing test is correctly labelled and that the labelled training data used by the detection oracle may contain incorrect labels.
+
+\section*{Revised Development Protocol}
+Only 12 clean-accepted development subjects in seven related groups are used. The 44 clean-accepted reserved-final subjects are excluded from tuning. The fixed N/D pairs are:
+\begin{center}\begin{tabular}{ll}
+$N$ & Candidate $D$ values\\\hline
+10 & 0, 2, 5, 7, 9\\
+15 & 0, 3, 7, 11, 14\\
+20 & 0, 5, 10, 15, 19\\
+25 & 0, 6, 12, 18, 24\\
+30 & 0, 7, 15, 22, 29
+\end{tabular}\end{center}
+The 25 pairs, three requested noise rates (5\%, 10\%, 20\%), three seeds (101, 202, 303), and 12 subjects yield 2,700 units. There are 108 required units per pair. The primary set is the union of suspicious inputs across iterations. Select by mean detection F1 among fully successful pairs; within 0.01 of the highest F1, prefer fewer mean actual SISON queries. Remaining ties require the researcher. Whole units retain a 600-second limit; individual C executions retain 2 seconds plus 2-second termination grace. Any unsuccessful required unit excludes its pair. No Stage 6 or RQ1 execution is authorized here.
+
+\section*{Notation and Symbols}
+
+Let $\Sigma$ be the finite non-empty character alphabet used for string inputs in the program subject and experiment, including every character permitted by the mutation operators defined below. Let $\varepsilon$ denote the empty string, and define
+\[
+\mathbb{N}_{>0}=\{1,2,3,\ldots\},
+\qquad
+\mathbb{N}_{0}=\{0,1,2,\ldots\}.
+\]
+Let
+\[
+\mathcal{Y}=\{\textsc{Pass},\textsc{Fail}\}
+\]
+be the binary label set. For each program subject, let $k\in\mathbb{N}_{>0}$ be the fixed number of string arguments. Let
+\[
+\mathcal{X}\subseteq(\Sigma^{*})^{k}
+\]
+denote the admissible input domain for that subject; when no additional representation restriction is required, $\mathcal{X}=(\Sigma^{*})^{k}$. Thus, $k=1$ for a single-string program and $k>1$ for a multi-string program. Internally, an input $x\in\mathcal{X}$ is represented as the tuple $x=(s_1,\ldots,s_k)$.
+
+A labelled test case is written as
+\[
+t=\langle x,y\rangle,
+\]
+where $x\in\mathcal{X}$ is the program input and $y\in\mathcal{Y}$ is its currently recorded label. Define the projections
+\[
+\operatorname{input}:\mathcal{X}\times\mathcal{Y}\rightarrow\mathcal{X},
+\qquad
+\operatorname{label}:\mathcal{X}\times\mathcal{Y}\rightarrow\mathcal{Y},
+\]
+with
+\[
+\operatorname{input}(\langle x,y\rangle)=x,
+\qquad
+\operatorname{label}(\langle x,y\rangle)=y.
+\]
+The training suite is a finite set $T\subseteq\mathcal{X}\times\mathcal{Y}$ with at most one recorded label for each input, i.e.,
+\[
+\langle x,y_1\rangle,\langle x,y_2\rangle\in T
+\implies y_1=y_2.
+\]
+For any labelled set $S\subseteq\mathcal{X}\times\mathcal{Y}$, define
+\[
+\operatorname{inputs}(S)=\{\,x\in\mathcal{X}\mid \exists y\in\mathcal{Y}:\langle x,y\rangle\in S\,\}.
+\]
+
+Let $\Sigma_s$ denote the finite alphabet of the serialized representation inherited from the reproduced Grammar2Fix input encoding and consumed by the String-ISONOISE feature extractor. For multi-input subjects, the repository uses the underscore character as a component separator, so $\Sigma_s$ contains the characters of $\Sigma$ together with that separator as required by the encoding. The representation functions are
+\[
+\operatorname{serialize}:\mathcal{X}\rightarrow\Sigma_s^{*}
+\]
+and
+\[
+\operatorname{deserialize}:\operatorname{Im}(\operatorname{serialize})\rightarrow\mathcal{X},
+\]
+where
+\[
+\operatorname{Im}(\operatorname{serialize})
+=\{\,\operatorname{serialize}(x)\mid x\in\mathcal{X}\,\},
+\]
+with
+\[
+\operatorname{deserialize}(\operatorname{serialize}(x))=x
+\qquad\text{for all }x\in\mathcal{X}.
+\]
+Accordingly, $\operatorname{serialize}$ is required to be injective on the experimental domain $\mathcal{X}$. For the repository's underscore-delimited multi-input encoding, the selected experimental inputs must therefore avoid cases that make this encoding ambiguous.
+
+The following notation is used in Algorithms~\ref{alg:string-isonoise} and~\ref{alg:string-disagreement}.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item $T\subseteq\mathcal{X}\times\mathcal{Y}$ denotes the deduplicated set of program inputs for which the reproduced Grammar2Fix baseline obtained a \textsc{Pass}/\textsc{Fail} label from the human oracle or simulated trusted oracle during the selected baseline run. This includes labelled inputs obtained during Grammar2Fix's interactive learning stages, including delta-debugging minimization, generalisation procedures, character-class exploration, Grammar Extension, and secondary branches when those stages occur. If the same program input is queried more than once, $T$ contains only one currently recorded label for that input. The input set of $T$ remains fixed during a controlled String-ISONOISE run; only recorded labels may be corrupted or corrected. Temporary pseudo-labelled neighbours generated by Algorithm~\ref{alg:string-disagreement} are not added to $T$.
+
+    \item The experimental implementation stores provenance metadata separately from $T$. For each stored input, the metadata records the Grammar2Fix query order, learning stage, branch identifier, and branch-specific minimal failing string when applicable. This metadata is retained only for reproducibility and analysis and is not used by Algorithms~\ref{alg:string-isonoise} or~\ref{alg:string-disagreement} to predict labels, rank suspicious tests, or construct detection oracles.
+
+    \item $f\in\mathcal{X}$ is the trusted initial failing input used by Grammar2Fix, and $t_f=\langle f,\textsc{Fail}\rangle\in T$ is its trusted labelled test case. Let $f_{\min}$ be the minimal failing serialized string defined below as part of $\Gamma_{\mathrm{G2F}}$, and define the trusted structural test set
+    \[
+    T_{\mathrm{trusted}}    =\{t_f\}\cup    \{\,t\in T\mid \operatorname{serialize}(\operatorname{input}(t))=f_{\min}\,\}.
+    \]
+    Tests in $T_{\mathrm{trusted}}$ are excluded from noisy-label detection. Thus, $T_{\mathrm{gen}}=T\setminus T_{\mathrm{trusted}}$ contains the remaining tests considered for noisy-label detection. The exclusion of the test whose serialized input equals $f_{\min}$ is a String-ISONOISE design assumption introduced for the Grammar2Fix-based extension; original ISONOISE excludes only the trusted initial failing test from noisy-label detection.
+
+    \item $O_D:\mathcal{X}\rightarrow\mathcal{Y}$ denotes the current, potentially compromised, \emph{detection oracle} used internally by String-ISONOISE. It is constructed from the currently recorded labels in $T$ using the frozen query-free feature-based learner defined in this document: raw character 1--2 gram counts, the existing component-length and serialized-length features, and a Decision Tree classifier. At the start of a String-ISONOISE run,
+    \[
+    O_D^{(0)}=\textsc{BuildDetectionOracle}(T,\Gamma_{\mathrm{G2F}}).
+    \]
+
+    \item $O_G:\mathcal{X}\rightarrow\mathcal{Y}$ denotes the complete Grammar2Fix oracle used only outside the core String-ISONOISE detection loop, for the original Grammar2Fix baseline and, if performed, an optional secondary full Grammar2Fix end-to-end evaluation. $O_G$ is not used to pseudo-label neighbours inside Algorithm~\ref{alg:string-disagreement}.
+
+    \item $O_D$, $O_N$, and $O_T$ are String-ISONOISE \emph{detection oracles} constructed using the same frozen query-free feature-based Decision Tree learner. Each rebuild fits its character 1--2 gram vocabulary only from the current labelled set supplied to that rebuild. They are not complete Grammar2Fix oracles. The symbol $O_G$ is reserved for the complete Grammar2Fix oracle produced by the full Grammar2Fix workflow.
+
+    \item $H_R:\mathcal{X}\rightarrow\mathcal{Y}$ denotes the trusted oracle. Within Algorithms~\ref{alg:string-isonoise} and~\ref{alg:string-disagreement}, it is invoked only when Algorithm~\ref{alg:string-isonoise} explicitly selects a suspicious stored test for relabelling. If the optional full Grammar2Fix end-to-end experiment is performed, $H_R$ may additionally label previously unseen inputs generated by that separate workflow.
+
+    \item $N\in\mathbb{N}_{>0}$ is the number of string-neighbour generation and disagreement iterations used for one labelled test case.
+
+    \item $D\in\{0,1,\ldots,N-1\}$ is the disagreement threshold. A test $t$ is considered suspicious when $d(t)>D$.
+
+    \item $d(t)\in\{0,1,\ldots,N\}$ is the raw disagreement count returned by Algorithm~\ref{alg:string-disagreement}.
+
+    \item $T_S\subseteq T_{\mathrm{gen}}$ is the set of suspicious tests with disagreement counts greater than $D$, and $T_N=T\setminus T_S$ is the set used to construct the intermediate oracle. Let $r=|T_S|$. When $T_S\neq\emptyset$, let
+    \[
+    R_S=(t_{(1)},t_{(2)},\ldots,t_{(r)})
+    \]
+    denote an ordered sequence containing exactly the elements of $T_S$, arranged so that
+    \[
+    d(t_{(1)})\geq d(t_{(2)})\geq\cdots\geq d(t_{(r)}).
+    \]
+    Ties in disagreement score are resolved using a fixed deterministic tie-breaking order. 
+    In the implementation, equal disagreement scores are resolved by ascending lexicographic order of the serialized program input, serialize(input(t)). This rule is fixed before all pilot and final experiments and does not use label correctness or provenance information.
+
+    \item $O_N:\mathcal{X}\rightarrow\mathcal{Y}$ is the intermediate detection oracle constructed from $T_N$, while $O_T:\mathcal{X}\rightarrow\mathcal{Y}$ is a temporary detection oracle constructed during one disagreement iteration. $O_D$, $O_N$, and $O_T$ all use the same frozen character 1--2 gram plus length-feature Decision Tree learner.
+
+    \item $L\in\mathcal{Y}$ is the pseudo-label assigned by $O_D$ to a generated neighbouring input.
+
+    \item $h_{\mathrm{old}},h_{\mathrm{pred}},h_{\mathrm{new}}\in\mathcal{Y}$ denote the recorded label before relabelling, the label predicted by $O_N$, and the trusted relabelled value, respectively.
+
+    \item $V:\mathcal{X}\rightharpoonup\mathcal{Y}$ denotes the verified-label cache. $V$ is a partial mapping from program inputs to trusted labels previously obtained through explicit relabelling queries to $H_R$. Initially, $V=\emptyset$. If an input $x$ is selected for relabelling and $x\in\operatorname{dom}(V)$, the cached value $V(x)$ is reused without issuing another trusted-oracle query. Otherwise, $H_R(x)$ is queried once and the returned label is stored in $V$.
+
+
+    \item $Q_R\in\mathbb{N}_0$ denotes the number of new trusted relabelling queries actually issued to $H_R$ during the current String-ISONOISE run. Initially, $Q_R=0$. Reusing a label from the verified-label cache $V$ does not increment $Q_R$.
+
+    \item $\mathit{status}=\mathrm{completed}$ records natural termination. Execution failures and timeouts are separate exceptional outcomes.
+
+    \item $C\subseteq\mathcal{X}\times\mathcal{Y}\times\mathcal{Y}$ is the confirmed-noise audit set. Each element $\langle x,h_{\mathrm{old}},h_{\mathrm{new}}\rangle\in C$ records an input whose stored label was confirmed to be incorrect, together with its previous and corrected labels.
+
+    \item $\mathit{correctionFound}\in\{\mathrm{true},\mathrm{false}\}$ indicates whether a noisy label was corrected during the current outer iteration.
+
+    \item The Grammar2Fix-specific inference context is fixed as
+    \[
+    \Gamma_{\mathrm{G2F}}
+    =\langle f,f_{\min},m,\operatorname{serialize},\operatorname{deserialize}\rangle,
+    \]
+    where $f\in\mathcal{X}$ is the trusted original failing input, $f_{\min}\in\Sigma_s^{*}\setminus\{\varepsilon\}$ is the non-empty minimal failing serialized string obtained by Grammar2Fix's initial minimization of $\operatorname{serialize}(f)$, and $m\in\{\mathrm{false},\mathrm{true}\}$ is the repository's \texttt{multiple\_inputs} flag, with $m=\mathrm{true}$ exactly when $k>1$. The representation functions are the $\operatorname{serialize}$ and $\operatorname{deserialize}$ mappings defined above. The trusted oracle, buggy/golden program, Handling Special Cases (HSC)/Character Class Finding (CCF) state, and Grammar Extension mutation state are not part of $\Gamma_{\mathrm{G2F}}$. The values $f$ and $f_{\min}$ are obtained during baseline Grammar2Fix reproduction before controlled noise is injected and are frozen as trusted structural context. The label of $t_f$ is excluded from artificial label flipping; additionally, if a stored example $\langle x,y\rangle\in T$ satisfies $\operatorname{serialize}(x)=f_{\min}$, that example's trusted label is also excluded from artificial label flipping. In the revised detection learner, $f_{\min}$ remains part of the trusted structural context and trusted-set definition, but it is not used as a Decision Tree training constraint.
+
+    \item \textsc{BuildDetectionOracle}$(T_x,\Gamma_{\mathrm{G2F}})$ is the String-ISONOISE query-free detection learner. From a finite non-empty labelled set $T_x\subseteq\mathcal{X}\times\mathcal{Y}$ satisfying the one-label-per-input property, it fits a fresh character 1--2 gram count vocabulary using only $T_x$, appends the existing component-length and serialized-length features, and trains the frozen Decision Tree classifier defined below. It is a detection surrogate rather than the complete Grammar2Fix learner and does not run ddmin, \texttt{DFAparser} generalisation, HSC, CCF, Grammar Extension, or additional oracle queries.
+
+    \item \textsc{UpdateDetectionOracle}$(T,\Gamma_{\mathrm{G2F}})$ rebuilds $O_D$ from the corrected stored evidence and is defined as
+    \[
+    \textsc{UpdateDetectionOracle}(T,\Gamma_{\mathrm{G2F}})
+    =\textsc{BuildDetectionOracle}(T,\Gamma_{\mathrm{G2F}}).
+    \]
+
+    \item \textsc{MutateString}$(x,T',\Gamma_{\mathrm{G2F}})$ generates one usable neighbouring input $x'\in\mathcal{X}$ using the Grammar2Fix-compatible mutation rules and validation conditions defined below. Algorithm~\ref{alg:string-disagreement} obtains exactly one usable neighbour for each of its $N$ disagreement iterations.
+\end{itemize}
+
+\section*{Algorithm 1: String-ISONOISE}
+
+\begin{algorithm}[H]
+\caption{String-ISONOISE}
+\label{alg:string-isonoise}
+\small
+\begin{algorithmic}[1]
+\Require Mutable labelled string training suite $T$
+\Require Trusted initial failing test $t_f=\langle f,\textsc{Fail}\rangle$
+\Require Disagreement threshold $D$
+\Require Disagreement iterations $N$
+\Require Trusted relabelling oracle $H_R$
+\Require Grammar2Fix inference context $\Gamma_{\mathrm{G2F}}$
+\Ensure Corrected test suite $T$, updated detection oracle $O_D$, confirmed-noise audit set $C$, relabelling-query count $Q_R$, termination status $\mathit{status}$
+
+\State $C \gets \emptyset$
+\State $V \gets \emptyset$
+\State $Q_R \gets 0$
+\State $\mathit{status} \gets \mathrm{completed}$
+\State $O_D \gets \Call{BuildDetectionOracle}{T,\Gamma_{\mathrm{G2F}}}$
+
+\Repeat
+    \State $\mathit{correctionFound} \gets \mathrm{false}$
+    \State $T_{\mathrm{gen}} \gets T \setminus T_{\mathrm{trusted}}$
+    \State $T_S \gets \emptyset$
+
+    \ForAll{$t \in T_{\mathrm{gen}}$}
+        \State $d(t) \gets \Call{CalculateStringDisagreement}{t,O_D,T,N,\Gamma_{\mathrm{G2F}}}$
+        \If{$d(t)>D$}
+            \State $T_S \gets T_S \cup \{t\}$
+        \EndIf
+    \EndFor
+
+    \If{$T_S=\emptyset$}
+        \State \textbf{break}
+    \EndIf
+
+    \State $T_N \gets T \setminus T_S$
+    \State $R_S \gets (t_{(1)},\ldots,t_{(r)})$, the elements of $T_S$ ordered by non-increasing $d(t)$, with ties resolved by the fixed deterministic tie-breaking order
+    \State $O_N \gets \Call{BuildDetectionOracle}{T_N,\Gamma_{\mathrm{G2F}}}$
+
+    \For{$t_s$ \textbf{in} $R_S$}
+        \State $h_{\mathrm{old}} \gets \mathrm{label}(t_s)$
+        \State $h_{\mathrm{pred}} \gets O_N(\mathrm{input}(t_s))$
+
+        \If{$h_{\mathrm{pred}}=\textsc{Fail}$ \textbf{or}
+            $h_{\mathrm{pred}}\neq h_{\mathrm{old}}$}
+
+            \State $x_s \gets \mathrm{input}(t_s)$
+            \If{$x_s\in\operatorname{dom}(V)$}
+                \State $h_{\mathrm{new}} \gets V(x_s)$
+            \Else
+                \State $h_{\mathrm{new}} \gets H_R(x_s)$
+                \State $Q_R \gets Q_R+1$
+                \State $V(x_s) \gets h_{\mathrm{new}}$
+            \EndIf
+
+            \If{$h_{\mathrm{new}}\neq h_{\mathrm{old}}$}
+                \State $C \gets C \cup \{\langle \mathrm{input}(t_s),h_{\mathrm{old}},h_{\mathrm{new}}\rangle\}$
+                \State $T \gets \bigl(T\setminus\{t_s\}\bigr)\cup\{\langle \mathrm{input}(t_s),h_{\mathrm{new}}\rangle\}$
+                \State $O_D \gets \Call{UpdateDetectionOracle}{T,\Gamma_{\mathrm{G2F}}}$
+                \State $\mathit{correctionFound} \gets \mathrm{true}$
+                \State \textbf{break}
+            \EndIf
+        \EndIf
+    \EndFor
+
+\Until{$\mathit{correctionFound}=\mathrm{false}$}
+
+\State $\mathit{status} \gets \mathrm{completed}$
+\State \Return $(T,O_D,C,Q_R,\mathit{status})$
+\end{algorithmic}
+\end{algorithm}
+
+\section*{Algorithm 2: Calculate String Disagreement}
+
+\begin{algorithm}[H]
+\caption{Calculate String Disagreement}
+\label{alg:string-disagreement}
+\begin{algorithmic}[1]
+\Require Target labelled string test $t=\langle x,y\rangle$
+\Require Current detection oracle $O_D$
+\Require Training suite $T$
+\Require Number of disagreement iterations $N$
+\Require Grammar2Fix inference context $\Gamma_{\mathrm{G2F}}$
+\Ensure Raw disagreement count $d(t)$
+
+\State $T' \gets T \setminus \{t\}$
+\State $d(t) \gets 0$
+
+\For{$i \gets 1$ \textbf{to} $N$}
+    \State $x' \gets \Call{MutateString}{x,T',\Gamma_{\mathrm{G2F}}}$
+    \State $L \gets O_D(x')$
+    \State $T_i \gets T' \cup \{\langle x',L\rangle\}$
+    \State $O_T \gets \Call{BuildDetectionOracle}{T_i,\Gamma_{\mathrm{G2F}}}$
+
+    \If{$O_T(x)\neq y$}
+        \State $d(t) \gets d(t)+1$
+    \EndIf
+\EndFor
+
+\State \Return $d(t)$
+\end{algorithmic}
+\end{algorithm}
+
+\section*{String-Neighbour Generation}
+
+\textsc{MutateString} adapts ISONOISE's neighbourhood-generation step to string inputs using a Grammar2Fix-compatible mutation family with explicitly defined boundary semantics. The primary String-ISONOISE implementation uses the three mutation operators
+\[
+\mathcal{M}=\{\textsc{Delete},\textsc{Insert},\textsc{Shuffle}\}.
+\]
+
+For a single string component $s$, the number of stacked mutation operations is sampled as
+\[
+K\sim\operatorname{Unif}\{1,2,\ldots,19\}.
+\]
+At each stack position $\ell\in\{1,\ldots,K\}$, a candidate operator draw $\widetilde{M}_{\ell}\in\mathcal{M}$ is sampled independently with replacement, with
+\[
+\Pr(\widetilde{M}_{\ell}=\textsc{Delete})
+=\Pr(\widetilde{M}_{\ell}=\textsc{Insert})
+=\Pr(\widetilde{M}_{\ell}=\textsc{Shuffle})
+=\frac{1}{3}.
+\]
+If the sampled operator is not applicable to the current component, specifically \textsc{Delete} when the current component length is at most one, that draw is rejected and a fresh candidate operator is sampled until an applicable operation is obtained. Let $M_{\ell}\in\mathcal{M}$ denote the final operator applied at stack position $\ell$, i.e., the first applicable sampled operator.
+
+For insertion, define $\Sigma_{\mathrm{ins}}\subseteq\Sigma$ as the 64-character insertion alphabet consisting of uppercase ASCII letters A--Z, digits 0--9, lowercase ASCII letters a--z, and the two characters ``('' and ``)''. The inserted character is selected uniformly from $\Sigma_{\mathrm{ins}}$. The insertion position is selected uniformly from all positions $\{0,\ldots,|s|\}$, including the position after the final character.
+
+For deletion, if $|s|\leq 1$ the operation is not applicable and the operator draw is rejected as defined above; otherwise, the deleted position is selected uniformly from $\{0,\ldots,|s|-1\}$. This also prevents generation of an empty candidate in the single-string case. These boundary semantics are intentionally defined for String-ISONOISE and are not a byte-for-byte reproduction of the Grammar2Fix repository mutation implementation; in particular, insertion permits the position after the final character and deletion permits the final character to be selected. For shuffle, the characters of $s$ are uniformly shuffled and rejoined; a shuffle that happens to return the original string is not itself considered invalid.
+
+A generated candidate $x'$ is accepted only if all of the following hold:
+\begin{enumerate}[leftmargin=2em]
+    \item $\operatorname{serialize}(x')\neq\varepsilon$, where $\varepsilon$ is the empty string;
+    \item $x'\in\mathcal{X}$ and $\operatorname{serialize}(x')$ is defined by the configured Grammar2Fix input encoding;
+    \item when an experiment restricts subjects to a supported character representation, $x'$ remains inside that representation;
+    \item $x'\neq x$; and
+    \item $x'\notin\operatorname{inputs}(T')$, where $T'=T\setminus\{t\}$.
+\end{enumerate}
+
+If a candidate fails one of these checks, mutation is repeated until a usable neighbour is obtained. A maximum of 1000 mutation attempts is used for one disagreement iteration; if no usable neighbour can be produced, the run terminates explicitly with a mutation-space-exhaustion error rather than silently reducing $N$. Repeated generation of the same usable neighbour in different disagreement iterations is allowed, because each of the $N$ iterations is treated as an independent perturbation trial.
+
+For subjects with multiple string arguments, let
+\[
+x=(s_1,\ldots,s_k).
+\]
+The actual input components are kept as a tuple/list internally and
+\[
+\textsc{MutateString}(x,T',\Gamma_{\mathrm{G2F}})=(s'_1,\ldots,s'_k),
+\]
+where each component is mutated independently. For each component $s_j$, the mutation-stack sizes are independently and identically distributed as
+\[
+K_j\stackrel{\mathrm{iid}}{\sim}\operatorname{Unif}\{1,2,\ldots,19\},\qquad j=1,\ldots,k.
+\]
+For each component $j$ and stack position $\ell\in\{1,\ldots,K_j\}$, candidate operator draws $\widetilde{M}_{j,\ell}\in\mathcal{M}$ are sampled independently with replacement and satisfy
+\[
+\Pr(\widetilde{M}_{j,\ell}=\textsc{Delete})
+=\Pr(\widetilde{M}_{j,\ell}=\textsc{Insert})
+=\Pr(\widetilde{M}_{j,\ell}=\textsc{Shuffle})
+=\frac{1}{3}.
+\]
+If a candidate draw is not applicable to the current component, that draw is rejected and a fresh candidate operator is sampled until an applicable operation is obtained. Let $M_{j,\ell}\in\mathcal{M}$ denote the final operator applied to component $j$ at stack position $\ell$, i.e., the first applicable sampled operator.
+Mutation is applied to the actual string components rather than to the serialized separator. Grammar2Fix's underscore-based serialization is used only at the repository boundary through $\Gamma_{\mathrm{G2F}}$.
+
+In Algorithm~\ref{alg:string-disagreement}, each generated neighbour $x'$ receives the pseudo-label
+\[
+L=O_D(x').
+\]
+The trusted oracle $H_R$ is never used to validate or label generated neighbours during disagreement calculation. It is used only when Algorithm~\ref{alg:string-isonoise} explicitly selects a suspicious stored test for relabelling.
+
+\section*{Feature-Based Detection-Oracle Operations}
+
+The repeatedly rebuilt String-ISONOISE detection oracle uses the feature-based learner selected during pilot/development validation. For any finite non-empty labelled set $T_x\subseteq\mathcal{X}\times\mathcal{Y}$ satisfying the one-label-per-input property, let
+\[
+\mathcal{V}_{1,2}(T_x)
+=
+\{\,u\in\Sigma_s\cup\Sigma_s^2
+\mid u\text{ occurs contiguously in }\operatorname{serialize}(x)
+\text{ for some }\langle x,y\rangle\in T_x\,\}
+\]
+be the character 1--2 gram vocabulary fitted from the current training set only. For $u\in\mathcal{V}_{1,2}(T_x)$, let $c_u(x)$ denote the raw number of occurrences of $u$ in $\operatorname{serialize}(x)$. For $x=(s_1,\ldots,s_k)$, define the feature vector
+\[
+\phi_{T_x}(x)
+=
+\bigl(
+(c_u(x))_{u\in\mathcal{V}_{1,2}(T_x)},
+|s_1|,\ldots,|s_k|,
+|\operatorname{serialize}(x)|
+\bigr).
+\]
+The feature representation uses raw counts and raw lengths: no TF--IDF, lowercasing, text normalization, feature scaling, class weighting, or validation-derived vocabulary is applied. Case, punctuation, whitespace, and the configured multi-input separator are preserved by the existing serialization/counting pipeline. Because the vocabulary is fitted afresh for each supplied $T_x$, $O_D$, $O_N$, and $O_T$ may have different vocabularies while using the same frozen feature definition and classifier family.
+
+\paragraph{Pilot-driven methodology revision and freeze.}
+The proposal identified character n-gram and string-length features with a lightweight classifier as a preliminary implementation option. The first finalized String-ISONOISE design instead used a Grammar2Fix-compatible PTA plus modified-RPNI surrogate. The clean pilot/development validation gate showed that this surrogate did not provide usable held-out \textsc{Fail} recognition on the diagnosed two-class development subjects, including one-class all-\textsc{Pass} prediction behaviour. The noisy-label experiment was therefore not continued with that learner, in accordance with the validation gate below. Query-free alternatives were investigated on development subjects, including PTA plus modified-RPNI with Basic Generalization, EDSM, character n-gram features with Linear SVM, Logistic Regression, and Decision Tree classifiers. The Decision Tree with character 1--2 gram counts and the existing length features provided the strongest observed class-wise \textsc{Pass}/\textsc{Fail} balance among the investigated feature-based candidates without prediction collapse on either two-class LCS development suite. Character 1--2 grams and character 1--3 grams had the same held-out class metrics for the selected Decision Tree in those pilot suites; the 1--2 gram representation was frozen as the simpler representation because it used fewer features without an observed predictive benefit from adding trigrams. This is a pilot-selected methodological choice, not a claim that Decision Trees or character 1--2 grams are universally optimal. The selected learner and its configuration are frozen before the final experimental subjects are evaluated.
+
+\subsection*{BuildDetectionOracle}
+
+\textsc{BuildDetectionOracle}$(T_x,\Gamma_{\mathrm{G2F}})$ is the common query-free learner used to construct the current detection oracle $O_D$, the intermediate oracle $O_N$, and the temporary oracle $O_T$. It uses $\operatorname{serialize}$ from $\Gamma_{\mathrm{G2F}}$ to obtain the existing Grammar2Fix-compatible serialized representation, but it does not use $f_{\min}$ as a classifier constraint and does not construct a PTA, run modified-RPNI, or construct a DFA.
+
+The operation proceeds as follows for non-empty $T_x$:
+\begin{enumerate}[leftmargin=2em]
+    \item deterministically order the labelled examples in $T_x$ for reproducibility;
+    \item serialize each input using the existing $\operatorname{serialize}$ function;
+    \item fit a fresh character 1--2 gram raw-count vocabulary using only the serialized inputs in the current $T_x$;
+    \item append the raw component lengths $|s_1|,\ldots,|s_k|$ and serialized length $|\operatorname{serialize}(x)|$ to the n-gram counts; and
+    \item fit the frozen binary Decision Tree classifier on these feature vectors and the currently recorded labels in $T_x$.
+\end{enumerate}
+The resulting predictor is exposed as
+\[
+O_{T_x}(x)
+=
+\operatorname{DT}_{T_x}\!\left(\phi_{T_x}(x)\right)
+\in\mathcal{Y},
+\]
+and \textsc{BuildDetectionOracle}$(T_x,\Gamma_{\mathrm{G2F}})$ returns $O_{T_x}$.
+
+The frozen implementation uses scikit-learn 1.7.2 \texttt{DecisionTreeClassifier} with the following explicit configuration:
+\begin{itemize}[leftmargin=2em]
+    \item \texttt{criterion=gini}, \texttt{splitter=best}, and \texttt{max\_depth=None};
+    \item \texttt{min\_samples\_split=2}, \texttt{min\_samples\_leaf=1}, and \texttt{min\_weight\_fraction\_leaf=0.0};
+    \item \texttt{max\_features=None}, \texttt{random\_state=17}, and \texttt{max\_leaf\_nodes=None};
+    \item \texttt{min\_impurity\_decrease=0.0}, \texttt{class\_weight=None}, and \texttt{ccp\_alpha=0.0}; and
+    \item \texttt{monotonic\_cst=None}.
+\end{itemize}
+These are frozen engineering parameters for String-ISONOISE; they are not claimed to reproduce an otherwise unspecified historical ISONOISE/LEARN2FIX Decision Tree configuration. No post-hoc depth, pruning, class-weight, or probability-threshold tuning is performed using held-out final-subject results.
+
+An empty $T_x$ is unsupported and terminates explicitly rather than substituting another learner. For a non-empty one-class $T_x$, the selected Decision Tree estimator is allowed to use its native behavior: it fits a single-leaf tree and predicts the sole observed class. No custom constant-class fallback or synthetic opposite-class example is introduced. The learner remains query-free: constructing or applying $O_D$, $O_N$, or $O_T$ does not invoke $H_R$, execute the buggy/golden program, or use held-out validation labels.
+
+\subsection*{Detection-Oracle Update}
+
+After a confirmed label correction, Algorithm~\ref{alg:string-isonoise} performs
+\[
+O_D\gets\textsc{UpdateDetectionOracle}(T,\Gamma_{\mathrm{G2F}}),
+\]
+where
+\[
+\textsc{UpdateDetectionOracle}(T,\Gamma_{\mathrm{G2F}})
+=\textsc{BuildDetectionOracle}(T,\Gamma_{\mathrm{G2F}}).
+\]
+Thus, later disagreement calculations use a newly fitted character 1--2 gram vocabulary and Decision Tree based only on the corrected current evidence, without rerunning the complete interactive Grammar2Fix workflow and without generating hidden relabelling or learning queries.
+
+\subsection*{Implementation Note}
+
+\textsc{BuildDetectionOracle} and \textsc{UpdateDetectionOracle} are String-ISONOISE adapter operations; they are not function names taken directly from Grammar2Fix. Their implementation reuses the repository's existing string serialization and input-component representation, while the selected character n-gram/length feature extraction and Decision Tree classifier form the lightweight query-free detection learner. The complete Grammar2Fix oracle $O_G$ remains separate and is used only in the Grammar2Fix baseline and optional full end-to-end evaluation described below.
+
+\section*{Clean Detection-Learner Validation Gate}
+
+Before controlled noise is injected, construct
+\[
+O_{D,\mathrm{clean}}
+=\textsc{BuildDetectionOracle}(T_{\mathrm{clean}},\Gamma_{\mathrm{G2F}})
+\]
+and evaluate it on a held-out correctly labelled validation suite that is not used to construct the detection oracle. Report class-wise \textsc{Pass}/\textsc{Fail} precision, recall, and F1 so that class imbalance does not hide one-class or otherwise unusable behaviour. Ground-truth validation labels are used only for this evaluation and are not added to $T_{\mathrm{clean}}$.
+
+If the clean detection learner collapses to one-class predictions or otherwise fails the pre-specified clean validation criterion, the String-ISONOISE noisy-label experiment is not continued with that learner. The detection learner is revised and revalidated first. Any numerical acceptance criterion or learner-selection decision is fixed using pilot/development subjects before the final experimental subjects are evaluated.
+
+For the methodology used in the final String-ISONOISE experiments, this gate has already been applied to the pilot/development subjects. The original PTA plus modified-RPNI surrogate failed the clean gate, alternative query-free learners were evaluated, and the character 1--2 gram plus existing length-feature Decision Tree defined above was selected and frozen. The pilot/development subjects used for this learner choice are not treated as untouched final evaluation subjects, and the frozen learner is not retuned using final-subject outcomes.
+
+\section*{Experimental Separation}
+
+\subsection*{RQ1: Full Grammar2Fix Noise-Impact Experiment}
+
+RQ1 is evaluated with the complete reproduced Grammar2Fix workflow rather than with \textsc{BuildDetectionOracle}. For each selected subject, Grammar2Fix is run from the same trusted initial failing input under a clean-label condition and under the predefined controlled noisy-label condition. The trusted initial failing test is not corrupted. Because noisy answers can change later Grammar2Fix queries and learning decisions, the noisy run is allowed to follow a different learning path from the clean run. Let $O_G^{\mathrm{clean}}$ and $O_G^{\mathrm{noisy}}$ denote the resulting complete Grammar2Fix oracles. Both are evaluated on the same held-out correctly labelled validation suite.
+
+\subsection*{Fixed-$T$ String-ISONOISE Detection Experiment}
+
+The String-ISONOISE detection experiment is separate from the RQ1 experiment. It begins with the correctly labelled baseline evidence $T_{\mathrm{clean}}$ obtained from the reproduced Grammar2Fix baseline. Controlled label noise is injected into eligible recorded labels to form $T_{\mathrm{noisy}}$ while keeping \(\operatorname{inputs}(T)\) fixed. No correction, random relabelling, String-ISONOISE, and full relabelling are therefore compared from evidence sets containing the same program inputs.
+
+\section*{Controlled String-ISONOISE Detection-Oracle Recovery}
+
+The complete interactive Grammar2Fix workflow remains outside Algorithms~\ref{alg:string-isonoise} and~\ref{alg:string-disagreement}. The primary oracle-recovery comparison is performed without rerunning that interactive workflow. Let $T_{\mathrm{clean}}\subseteq\mathcal{X}\times\mathcal{Y}$ be the correctly labelled baseline suite and let $T_{\mathrm{noisy}}\subseteq\mathcal{X}\times\mathcal{Y}$ be its controlled-noise version, obtained by changing eligible recorded labels while preserving the same program inputs and the trusted structural examples defined above. Starting from this common controlled-noise setting, define the final labelled suites
+\[
+T_{\mathrm{NC}}=T_{\mathrm{noisy}},
+\]
+for no correction,
+\[
+T_{\mathrm{RND}},
+\]
+for random relabelling,
+\[
+T_{\mathrm{SISON}},
+\]
+for String-ISONOISE, and
+\[
+T_{\mathrm{FULL}}=T_{\mathrm{clean}},
+\]
+for the full-relabelling reference condition.
+
+Let
+\[
+\mathcal{C}_{\mathrm{exp}}=\{\mathrm{NC},\mathrm{RND},\mathrm{SISON},\mathrm{FULL}\}
+\]
+be the set of recovery conditions. For each condition $c\in\mathcal{C}_{\mathrm{exp}}$, $T_c\subseteq\mathcal{X}\times\mathcal{Y}$ and the compared suites contain the same program inputs:
+\[
+\operatorname{inputs}(T_{\mathrm{NC}})
+=\operatorname{inputs}(T_{\mathrm{RND}})
+=\operatorname{inputs}(T_{\mathrm{SISON}})
+=\operatorname{inputs}(T_{\mathrm{FULL}}).
+\]
+For every condition, construct the same frozen String-ISONOISE feature-based detection oracle
+\[
+O_c:\mathcal{X}\rightarrow\mathcal{Y},
+\qquad
+O_c=\textsc{BuildDetectionOracle}(T_c,\Gamma_{\mathrm{G2F}}).
+\]
+Thus, every condition uses the same character 1--2 gram definition, the same component-length and serialized-length features, and the same frozen Decision Tree configuration; only the recorded labels in $T_c$ differ. All reconstructed oracles are evaluated on the same held-out correctly labelled validation test suite. This controlled comparison therefore measures how label correction affects recovery of the selected String-ISONOISE detection oracle while keeping the program inputs, feature definition, learner configuration, and Grammar2Fix-derived representation/trusted context fixed, without introducing additional interactive Grammar2Fix labels.
+
+\section*{Optional Full Grammar2Fix End-to-End Evaluation}
+
+A complete Grammar2Fix rerun is not used as the primary oracle-recovery comparison because the full Grammar2Fix workflow does not simply retrain from an arbitrary corrected labelled suite. It starts from a failing input and can generate and request labels for additional tests during minimization, generalisation, character-class discovery, and Grammar Extension.
+
+A full Grammar2Fix rerun may therefore be performed only as an optional secondary end-to-end experiment if a precise evidence-reuse protocol is implemented. For a condition $c\in\mathcal{C}_{\mathrm{exp}}$, let $O_G^{(c)}:\mathcal{X}\rightarrow\mathcal{Y}$ denote the complete Grammar2Fix oracle produced by this optional run; the unindexed $O_G$ continues to denote the original complete Grammar2Fix baseline oracle. Initialize an evidence-replay cache $E_c\gets T_c$. Whenever Grammar2Fix requests the label of an input $x$, if $x\in\operatorname{inputs}(E_c)$, reuse the unique $y\in\mathcal{Y}$ such that $\langle x,y\rangle\in E_c$. Otherwise, obtain $y\gets H_R(x)$, update
+\[
+E_c\gets E_c\cup\{\langle x,y\rangle\},
+\]
+and increment the additional Grammar2Fix learning-query count $Q_G^{(c)}$ by one. Thus, if the same newly queried input is requested again during the optional run, its cached label is reused rather than counted as another trusted-oracle query. Labels obtained through these additional queries are not fed back into Algorithms~\ref{alg:string-isonoise} or~\ref{alg:string-disagreement}.
+
+\section*{Relabelling and Grammar2Fix Query Accounting in the Experiments}
+
+There is no fixed maximum number of trusted relabelling queries. The previous String-ISONOISE budget-constrained variant is superseded by the researcher's current authorization. The original ISONOISE paper, Section IV-C, sets the initial LEARN2FIX learning budget to 20 but explicitly imposes no limit on ISONOISE relabelling queries. These are distinct operations.
+
+For String-ISONOISE, $Q_R$ counts cache-miss trusted calls only:
+\[
+Q_R^{(\mathrm{SISON})}=|\operatorname{dom}(V)|.
+\]
+After SISON stops naturally, Random samples exactly $Q_R^{(\mathrm{SISON})}$ distinct eligible inputs without replacement from the same noisy suite, using a reproducible independent random stream. Therefore,
+\[
+Q_R^{(\mathrm{RND})}=Q_R^{(\mathrm{SISON})}.
+\]
+Zero SISON queries imply zero Random queries. No ground-truth correctness information guides either selection. The eligible pool is finite and SISON never queries the same input twice, so sufficient distinct Random inputs exist. This equality matches observed effort; it does not cap SISON.
+
+Each correction assigns the cached trusted label. A corrected input cannot be corrected again; every restarting pass makes a new correction. Thus there are finitely many correcting passes, followed by a pass with no correction. No hidden query or iteration ceiling is added. Program watchdogs and the whole-unit timeout remain engineering safeguards with explicit failure outcomes.
+
+FULL reconstructs the verified clean labels in the simulation. Its zero additional runtime-query accounting does not imply free human relabelling. NC changes no labels.
+
+The primary controlled recovery comparison uses \textsc{BuildDetectionOracle} for every condition and therefore introduces no additional Grammar2Fix learning queries, so
+\[
+Q_G^{(c)}=0
+\qquad\text{for every }c\in\mathcal{C}_{\mathrm{exp}}
+\]
+in that comparison.
+
+If the optional secondary full Grammar2Fix end-to-end experiment is performed, $Q_G^{(c)}$ denotes the additional Grammar2Fix learning queries issued when a requested input is not already available in the condition-specific evidence-replay cache $E_c$. These queries are recorded separately from relabelling queries. When total interactive cost is reported for condition $c$, it is
+\[
+Q_{\mathrm{total}}^{(c)}=Q_R^{(c)}+Q_G^{(c)}.
+\]
+Labels obtained through $Q_G^{(c)}$ are used only in the optional secondary full Grammar2Fix evaluation and are not returned to Algorithms~\ref{alg:string-isonoise} or~\ref{alg:string-disagreement}.
+
+\section*{Label Handling During Evaluation}
+
+The evaluation distinguishes between the \emph{true label}, the \emph{recorded label} stored in $T$, and the \emph{predicted label} produced by $O_D$, $O_N$, or $O_T$. Ground-truth labels are used to establish the clean experimental reference, inject and track controlled label noise, answer explicit trusted relabelling queries, construct the full-relabelling reference condition, and evaluate results. They are not used by String-ISONOISE when calculating disagreement scores, ranking suspicious tests, pseudo-labelling generated neighbours, or constructing $O_D$, $O_N$, or $O_T$, except that a label obtained through an explicit trusted relabelling query becomes part of the recorded training evidence thereafter. Once a trusted label has been obtained through an explicit relabelling query, it may be reused from the verified-label cache $V$ if the same input is selected again. Such cache reuse does not constitute an additional trusted-oracle query and does not increment $Q_R^{(\mathrm{SISON})}$. In the controlled oracle-recovery comparison, held-out ground-truth validation labels are used only to score the reconstructed oracles and are never added to $T_{\mathrm{NC}}$, $T_{\mathrm{RND}}$, $T_{\mathrm{SISON}}$, or $T_{\mathrm{FULL}}$.
+
+\end{document}

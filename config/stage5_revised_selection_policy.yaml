@@ -1,0 +1,17 @@
+# Approved selection methodology. A separately authorized, frozen revised
+# experiment is still required before selecting development parameters.
+version: stage5-revised-matched-selection-v1
+status: approved_researcher
+minimum_completed_fraction: 0.90
+minimum_common_fraction: 0.90
+required_coverage: every_subject_requested_noise_rate
+case_identity: subject_requested_noise_rate_seed
+aggregation: equal_subject_equal_requested_rate_mean_seed
+primary_metric: detection_f1
+near_tie_absolute_f1: 0.01
+near_tie_secondary: fewer_actual_sison_trusted_queries
+exact_tie: inconclusive_researcher_review
+sensitivity_completed_fractions:
+  - 0.95
+sensitivity_aggregation: equal_benchmark_family_subject_requested_rate
+revised_timeout_policy: config/stage5_revised_benchmark_timeout_900.yaml

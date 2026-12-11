@@ -1,0 +1,27 @@
+--- a/QuixBugs_GE.py
++++ b/QuixBugs_GE.py
+@@ -162,7 +162,7 @@
+     sys.exit("[Error:"+prog_name+"] No failing test cases")
+ 
+ failing_indexes=np.nonzero(test_case_labels==False)[0]   
+-trainer_test_suite=[test_cases[np.random.choice(failing_indexes)]] 
++trainer_test_suite=[sison_choose_seed(test_cases, failing_indexes, q_driver)] 
+ trainer_labels=np.array([False])
+ mutated_failing=[trainer_test_suite[0]]
+ 
+@@ -178,6 +178,7 @@
+     trainer_input=trainer_test_suite[0][0][0]
+ 
+ q_driver.set_human_labelled_zero()
++sison_recorder.begin(trainer_test_suite[0][0])
+ 
+ ddmin=DeltaMinimize(prog_name,q_driver,multiple_inputs)
+ charfuzz=CharacterFuzz(q_driver,prog_name,multiple_inputs)
+@@ -360,6 +361,7 @@
+             print(st_v.get_info())
+         print("*****************************************************************")            
+ 
++sison_recorder.active=False
+ q_driver.set_human_labelled_zero()
+ 
+ predicted_labels=[]

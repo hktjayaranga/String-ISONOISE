@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68,<83"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "string-isonoise"
+version = "0.1.0"
+description = "Reproducible String-ISONOISE research implementation"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0,<7", "scikit-learn==1.7.2", "scipy>=1.10,<2", "numpy>=1.24,<3"]
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+dev = ["ruff>=0.12,<0.13", "mypy>=1.17,<2"]
+[project.scripts]
+string-isonoise = "string_isonoise.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+exclude = ["external", ".venv"]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.mypy]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["yaml"]
+ignore_missing_imports = true
+follow_imports = "skip"

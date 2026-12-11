@@ -1,0 +1,23 @@
+N: null
+D: null
+repetitions: null
+seeds: [] # Exactly one distinct explicit seed per repetition.
+noise_rates: [0.05, 0.10, 0.20]
+clean_acceptance:
+  policy: per_class_min_f1 # Researcher approved 2026-10-14; see Stage 5 frozen clean policy.
+  min_f1:
+    Pass: 0.50
+    Fail: 0.50
+predicted_set: null
+frozen_parameters: null # Artifact produced by select_parameters; required in final mode.
+timeout_seconds: null # One complete fixed-T experiment unit.
+oracle_execution_timeout_seconds: null # One direct buggy OR golden execution.
+output: results/final
+noise_manifests: data/noise_manifests
+rq1:
+  online_sampling: null # bernoulli_first_unique_learning_input_cached
+  rates: [0.05, 0.10, 0.20]
+  seeds: []
+  timeout_seconds: null # One complete clean/noisy Grammar2Fix run.
+  oracle_execution_timeout_seconds: null # One direct validation/seed-discovery execution.
+  output: results/rq1

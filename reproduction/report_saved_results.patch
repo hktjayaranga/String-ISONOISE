@@ -1,0 +1,51 @@
+--- analysis/final-dissertation/scripts/report.py (unchanged original)
++++ reproduction/report_saved_results.py (portable derivative)
+@@ -2,7 +2,12 @@
+ """Write an evidence-linked dissertation report from executed R outputs."""
+ import csv,json,collections
+ from pathlib import Path
+-OUT=Path(__file__).resolve().parents[1]
++import argparse
++_ap=argparse.ArgumentParser(description='Mode A report from freshly generated tables; saved CSV validation only.')
++_ap.add_argument('output',type=Path)
++OUT=_ap.parse_args().output.resolve()
++assert (OUT/'provenance/MODE_A_RUN.json').is_file(), 'Output must be a fresh Mode A run directory'
++assert json.loads((OUT/'provenance/MODE_A_RUN.json').read_text())['kind']=='MODE_A_SAVED_RESULTS'
+ def rows(p):return list(csv.DictReader((OUT/p).open()))
+ def flag(x):return x in ['True','TRUE']
+ def fmt(x,percent=False):return 'undefined' if x in ['',None] else f'{float(x)*100:.3f}%' if percent else f'{float(x):.4f}'
+@@ -12,7 +17,7 @@
+     return pp(x) if metric.startswith('delta.') and percent else fmt(x,percent)
+ def table(headers,data):return '\n'.join(['| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |',*['| '+' | '.join(map(str,r))+' |' for r in data]])
+ def main():
+-    u=rows('data/units.csv');O=rows('tables/overall_metric_summary.csv');F=rows('tables/family_metric_summary.csv');r1=rows('tables/rq1_paired_summary.csv');figs=rows('tables/figure_manifest.csv');validation=json.loads((OUT/'validation/INDEPENDENT_VALIDATION.json').read_text());drift=json.loads((OUT/'provenance/historical_environment_drift.json').read_text())
++    u=rows('data/units.csv');O=rows('tables/overall_metric_summary.csv');F=rows('tables/family_metric_summary.csv');r1=rows('tables/rq1_paired_summary.csv');figs=rows('tables/figure_manifest.csv');validation=json.loads((OUT/'validation/SAVED_INPUT_VALIDATION.json').read_text());drift=json.loads((OUT/'provenance/historical_environment_drift.json').read_text())
+     assert validation['status']=='PASS'
+     primary=[r for r in O if r['population']=='prospective_representative' and r['aggregation']=='equal_configuration']
+     lookup={(r['metric'],float(r['rate'])):r for r in primary}
+@@ -54,7 +59,7 @@
+             secondary_results.append([secondary_names[name],f'{rate*100:g}%',q['n'],fmt(q['mean'],True),pp(secondary_lookup[name,rate,'delta.SISON-RND.corrected_per_query']['mean']),pp(secondary_lookup[name,rate,'delta.SISON-NC.accuracy']['mean'])])
+     report=f'''# Final R-based dissertation analysis
+ 
+-The approved descriptive analysis has been executed. All 18 figures were generated in R as vector PDF and 400-dpi PNG. Independent validation passed. Original experimental evidence was read without running scientific experiments, fitting learners, retrying units or modifying historical results.
++Mode A descriptive analysis has been executed from saved CSVs. All 18 figures were generated in R as vector PDF and 400-dpi PNG. Fresh saved-CSV checks passed. No raw experimental evidence was opened. Historical validation statements below describe the preserved reporting evidence, not a newly executed raw-evidence audit. Numerical table comparison and visual-review status are recorded separately in this output directory.
+ 
+ ## Evidence and populations
+ 
+@@ -141,11 +146,13 @@
+ - No p-values, significance tests, confidence intervals, bootstrap, power claims or new success thresholds are introduced.
+ - Historical IVP provenance records {len(drift)} changed host toolchain binaries (assembler/linker). Scientific saved evidence and sealed reporting artifacts matched their hashes. This is reporting reproducibility from saved evidence, not an assertion that the current host reproduces the historical experimental environment.
+ 
+-## Independent validation and reproduction
++## Saved-result validation and reproduction
+ 
+-The independent validator imports neither the exporter nor repository metric functions. It reconstructs confusion counts, corrections, actual calls, exact-rational paired outcomes, subject means, equal-configuration means and family means. It compares RQ1 pair summaries with sealed prior findings, checks source preservation, graph-input rows, rendered PNG dimensions and embedded PDF fonts. Receipt: `validation/INDEPENDENT_VALIDATION.json`; {validation['checks']['numeric_and_identity_assertions']:,} numerical/identity assertions passed. R versions and installed package versions are in `provenance/`. Visual inspection is recorded separately in `validation/VISUAL_REVIEW.json`.
++Fresh input receipt: `validation/SAVED_INPUT_VALIDATION.json`; {validation['checks']['numeric_and_identity_assertions']:,} counted CSV arithmetic/comparison checks, plus schema, identity, integrity and population assertions. These checks do not establish original raw evidence provenance, trusted-call identities or training/validation isolation. Original raw validation and visual-review receipts remain historical evidence in the publication candidate; they have not been reused as a fresh PASS.
+ 
+-Regenerate with `bash analysis/final-dissertation/run.sh` from the repository root. See `README.md` for dependency installation, schemas and aggregation details; `ORIGINAL_ISONOISE_REVIEW.md` for the original approach and justified adaptations; `FIGURE_CAPTIONS.md` for all final figure captions. All generated files are confined to this separate analysis directory.
++The unchanged R analysis preserves descriptive methods and populations. Fresh generated-table comparisons are recorded separately in `validation/SAVED_OUTPUT_COMPARISON.json` after this report is written. External baselines, semantic figure review and full Phase 3 acceptance remain separate checks. Historical IVP toolchain drift is copied as provenance only; no historical binary is accessed.
++
++Run `bash reproduction/run_saved_results.sh` in the publication repository, optionally with `--output` pointing to a new output directory. See `reproduction/README.md`. Generated outputs never overwrite the original analysis. Historical raw-evidence links in the narrative identify external evidence and may not resolve in a saved-result-only checkout.
+ '''
+     (OUT/'FINAL_REPORT.md').write_text(report)
+     print('Final report written',OUT/'FINAL_REPORT.md')

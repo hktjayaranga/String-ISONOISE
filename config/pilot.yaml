@@ -1,0 +1,74 @@
+seeds:
+- 101
+- 202
+- 303
+noise_rates:
+- 0.05
+- 0.1
+- 0.2
+clean_acceptance:
+  min_f1:
+    Fail: 0.5
+    Pass: 0.5
+  policy: per_class_min_f1
+predicted_set: union_suspicious
+selection:
+  aggregation: mean
+  effective_tie_tolerance: 0.01
+  metric: f1
+timeout_seconds: 600
+oracle_execution_timeout_seconds: 2
+output: results/stage5/g2f600/uncapped-pilot-experiment
+noise_manifests: results/stage5/g2f600/uncapped-pilot-noise-manifests
+audited_units: true
+ND_candidates:
+- - 10
+  - 0
+- - 10
+  - 2
+- - 10
+  - 5
+- - 10
+  - 7
+- - 10
+  - 9
+- - 15
+  - 0
+- - 15
+  - 3
+- - 15
+  - 7
+- - 15
+  - 11
+- - 15
+  - 14
+- - 20
+  - 0
+- - 20
+  - 5
+- - 20
+  - 10
+- - 20
+  - 15
+- - 20
+  - 19
+- - 25
+  - 0
+- - 25
+  - 6
+- - 25
+  - 12
+- - 25
+  - 18
+- - 25
+  - 24
+- - 30
+  - 0
+- - 30
+  - 7
+- - 30
+  - 15
+- - 30
+  - 22
+- - 30
+  - 29

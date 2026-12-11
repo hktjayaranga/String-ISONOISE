@@ -1,0 +1,2824 @@
+{
+  "collections": [
+    {
+      "bytes": 99576,
+      "file_count": 142,
+      "members": [
+        {
+          "bytes": 734,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/complete_oracle.json",
+          "sha256": "8e5c8fb45531215567fbcf1c80836f128414a8fd33aa2eeab6ce0d91395e642f"
+        },
+        {
+          "bytes": 859,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/context.json",
+          "sha256": "354a532e319e832cd01775ad4ecb8a9636b9a3ec93c707dcc0698cd15e47b648"
+        },
+        {
+          "bytes": 3270,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/evidence.jsonl",
+          "sha256": "21c0d2b18f8cc9b056b43b0467c7c5f459def83a5039a46eef454ee9f60bed3b"
+        },
+        {
+          "bytes": 215,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/instrumentation.json",
+          "sha256": "23e019131b24b0aa35ccff8d8320d49baef0c1b00d5dc9c44031e184ab90eb5d"
+        },
+        {
+          "bytes": 1487,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/manifest.json",
+          "sha256": "65db60b83948e1cfa2a18663f3a90403af34b6e77ca8ba9529622e8037607c56"
+        },
+        {
+          "bytes": 5212,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/online_noise.jsonl",
+          "sha256": "e4ed4725dfd2975b02e0035867756c0ac5cca494583b4e92fb77de04999c7b08"
+        },
+        {
+          "bytes": 4178,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/provenance.jsonl",
+          "sha256": "f4cbadcd304840a301b46d188e71437208639628cf1376493eb341d38358f3c7"
+        },
+        {
+          "bytes": 921,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/request.json",
+          "sha256": "07d0280e9a1b5f58715545a5963c85d61a88e3ff85c34a90bac398e0175fbd96"
+        },
+        {
+          "bytes": 44,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/upstream.log",
+          "sha256": "08d0f82b337064bc2ccc88d7f2d68782eb599e0db3790799112f2fb6e7770348"
+        },
+        {
+          "bytes": 115,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/is_valid_parenthesization/upstream_predictions.jsonl",
+          "sha256": "6d4dadacfbc2b446bee16bf9f63f5f31c83abb52cfe59b276077d5d66b112fd6"
+        },
+        {
+          "bytes": 7411,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/complete_oracle.json",
+          "sha256": "40d22f1634bde3624326bfa83fef06f08846647a33ea2e7dda7309b356d878d0"
+        },
+        {
+          "bytes": 828,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/context.json",
+          "sha256": "d24453c2011b9295d24204395af96995dcba935ad6e21a509fec437070742d20"
+        },
+        {
+          "bytes": 19415,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/evidence.jsonl",
+          "sha256": "9affcc366ffae66395108c0f9526785b902d6e66e810d9c51e3fcb20aa9acefe"
+        },
+        {
+          "bytes": 215,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/instrumentation.json",
+          "sha256": "23e019131b24b0aa35ccff8d8320d49baef0c1b00d5dc9c44031e184ab90eb5d"
+        },
+        {
+          "bytes": 1460,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/manifest.json",
+          "sha256": "24035c1ab914f74d5408ca2404cd8e6f4af06c8f0585b3ffd6ccb1b550a5cbd9"
+        },
+        {
+          "bytes": 32859,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/online_noise.jsonl",
+          "sha256": "9e0650068456fea6162c19e77cd31dc20bfd9b0b17ea5aa4492e4a91deb06fa0"
+        },
+        {
+          "bytes": 26224,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/provenance.jsonl",
+          "sha256": "8481f3e70534c0069a7baed4a928e89637dc990a1dc3807c20263cf8b86f596d"
+        },
+        {
+          "bytes": 891,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/request.json",
+          "sha256": "92a845a517bfaee10d91c5b480b8d517058d7c3c04e15062a194abeace40b2c4"
+        },
+        {
+          "bytes": 30,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/upstream.log",
+          "sha256": "8ade7f29dc5ea906837f9d3446dc9f8d46bd36e6421667c7271bdcf1ab7d9d64"
+        },
+        {
+          "bytes": 445,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/lcs_length/upstream_predictions.jsonl",
+          "sha256": "7cf942ae510a163d46bea24c4092d31f58fcd606fbd95c11de0bd1cba02b13c6"
+        },
+        {
+          "bytes": 3200,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/complete_oracle.json",
+          "sha256": "fe75762e799b414c00c768c0cf9734309d228eb57dd96eef7553f9aedcfc885c"
+        },
+        {
+          "bytes": 884,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/context.json",
+          "sha256": "b8f02f4aea6f59a55d3ec882cfd2dffd892012713f90ac43cd7287a3423c547f"
+        },
+        {
+          "bytes": 12117,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/evidence.jsonl",
+          "sha256": "b63bb7e84e28e5c3111bd524f156afafba360783190d658523c5d917ff3fcfbe"
+        },
+        {
+          "bytes": 215,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/instrumentation.json",
+          "sha256": "23e019131b24b0aa35ccff8d8320d49baef0c1b00d5dc9c44031e184ab90eb5d"
+        },
+        {
+          "bytes": 1492,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/manifest.json",
+          "sha256": "1ca6fb2f0e14e85442fe0af79ce598b984158baba83aae89b82c85053333f28c"
+        },
+        {
+          "bytes": 20324,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/online_noise.jsonl",
+          "sha256": "80fadd4cf358f61c75899ff563682d353a6ef2d07e24c3b933a558e7dd72f885"
+        },
+        {
+          "bytes": 16171,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/provenance.jsonl",
+          "sha256": "f90ba50b539bf6fef14a54ac1593b4cc2e08d4cf23fa6268008b0b3ed5a3422a"
+        },
+        {
+          "bytes": 923,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/request.json",
+          "sha256": "fe07f0559c08b18b4a19f430d187b88177edd565135547b8f4c918e474cc78a3"
+        },
+        {
+          "bytes": 47,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/upstream.log",
+          "sha256": "75c37c15418d246813bf11bc49476b4f7008340f4ed2280ef76338106e1ca705"
+        },
+        {
+          "bytes": 530,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/longest_common_subsequence/upstream_predictions.jsonl",
+          "sha256": "d9ace00a22d1f5352518d02b256b4949a4342ed4a650946095ffb975899be38b"
+        },
+        {
+          "bytes": 616,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/baseline-timeout-adapter-parity/verification.json",
+          "sha256": "e6cd074243327914ae597e8c76600fa96b712db96934ffeecb19f6a317190591"
+        },
+        {
+          "bytes": 734,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/complete_oracle.json",
+          "sha256": "8e5c8fb45531215567fbcf1c80836f128414a8fd33aa2eeab6ce0d91395e642f"
+        },
+        {
+          "bytes": 853,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/context.json",
+          "sha256": "33ee003f978edaf728da13cbb2b6784668f71860e9054785aa104e6637251fa1"
+        },
+        {
+          "bytes": 3270,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/evidence.jsonl",
+          "sha256": "21c0d2b18f8cc9b056b43b0467c7c5f459def83a5039a46eef454ee9f60bed3b"
+        },
+        {
+          "bytes": 215,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/instrumentation.json",
+          "sha256": "23e019131b24b0aa35ccff8d8320d49baef0c1b00d5dc9c44031e184ab90eb5d"
+        },
+        {
+          "bytes": 1467,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/manifest.json",
+          "sha256": "b342f9a2c91eba0664fd551c7daaf2cd3a5693d5220070fbd9919ef82c68bde5"
+        },
+        {
+          "bytes": 5212,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/online_noise.jsonl",
+          "sha256": "e4ed4725dfd2975b02e0035867756c0ac5cca494583b4e92fb77de04999c7b08"
+        },
+        {
+          "bytes": 4178,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/provenance.jsonl",
+          "sha256": "f4cbadcd304840a301b46d188e71437208639628cf1376493eb341d38358f3c7"
+        },
+        {
+          "bytes": 901,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/request.json",
+          "sha256": "442da92061a2d1273ee336db6adcb7374615bec1df0ea257378e17946b1ab83d"
+        },
+        {
+          "bytes": 44,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/upstream.log",
+          "sha256": "08d0f82b337064bc2ccc88d7f2d68782eb599e0db3790799112f2fb6e7770348"
+        },
+        {
+          "bytes": 115,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/baseline/upstream_predictions.jsonl",
+          "sha256": "6d4dadacfbc2b446bee16bf9f63f5f31c83abb52cfe59b276077d5d66b112fd6"
+        },
+        {
+          "bytes": 320,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/cases.jsonl",
+          "sha256": "ef4674960355b2a19e4e715a13dfcbd79c8604ae80a1496ceb3b41cad8f62907"
+        },
+        {
+          "bytes": 3318,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/diagnostic.json",
+          "sha256": "e9f36103ca9a64d378a4cb9b7cda8269b7b77a09ceb96b640f7dc45fae5e20d3"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/is_valid_parenthesization/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 7411,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/complete_oracle.json",
+          "sha256": "40d22f1634bde3624326bfa83fef06f08846647a33ea2e7dda7309b356d878d0"
+        },
+        {
+          "bytes": 822,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/context.json",
+          "sha256": "bf22389e5f462b473ea8e3a6e15ad2879be3d0dae68d19ecfcc51a85ee1ae556"
+        },
+        {
+          "bytes": 19415,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/evidence.jsonl",
+          "sha256": "9affcc366ffae66395108c0f9526785b902d6e66e810d9c51e3fcb20aa9acefe"
+        },
+        {
+          "bytes": 215,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/instrumentation.json",
+          "sha256": "23e019131b24b0aa35ccff8d8320d49baef0c1b00d5dc9c44031e184ab90eb5d"
+        },
+        {
+          "bytes": 1440,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/manifest.json",
+          "sha256": "3d734c2c22e404a86847f5c30c8c13a5ffb9edfa86cdf9cdb44a001ffc1d4875"
+        },
+        {
+          "bytes": 32859,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/online_noise.jsonl",
+          "sha256": "9e0650068456fea6162c19e77cd31dc20bfd9b0b17ea5aa4492e4a91deb06fa0"
+        },
+        {
+          "bytes": 26224,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/provenance.jsonl",
+          "sha256": "8481f3e70534c0069a7baed4a928e89637dc990a1dc3807c20263cf8b86f596d"
+        },
+        {
+          "bytes": 871,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/request.json",
+          "sha256": "63024e1fd850d9332f2fc3d4fcce2180f06027b91a734c9361b7e572cceeb5d5"
+        },
+        {
+          "bytes": 30,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/upstream.log",
+          "sha256": "8ade7f29dc5ea906837f9d3446dc9f8d46bd36e6421667c7271bdcf1ab7d9d64"
+        },
+        {
+          "bytes": 445,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/baseline/upstream_predictions.jsonl",
+          "sha256": "7cf942ae510a163d46bea24c4092d31f58fcd606fbd95c11de0bd1cba02b13c6"
+        },
+        {
+          "bytes": 2427,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/cases.jsonl",
+          "sha256": "34da0eba30ae8be830ddcf15d3e4444612de1d4121f622646c1306ec69399ec8"
+        },
+        {
+          "bytes": 3275,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/diagnostic.json",
+          "sha256": "4d25fad3537f5c7928e6270f64c7144dda34c8c1505b4e858a55229ff41df42b"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/lcs_length/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 399,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/levenshtein/baseline/execution_failure.json",
+          "sha256": "c225e3907019507ec90611350cc1be36388b906755be62070cbec51d06e9e45f"
+        },
+        {
+          "bytes": 67,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/levenshtein/baseline/failure.json",
+          "sha256": "350619d0c96f05cd64068dc885d24d31846f4774510a72b7a61d4f3ae162bccc"
+        },
+        {
+          "bytes": 873,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/levenshtein/baseline/request.json",
+          "sha256": "38c684e78576061569bd8daaa5cc435afef2bb413658a4dc12905a6d801f3aab"
+        },
+        {
+          "bytes": 1904,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/levenshtein/baseline/upstream.log",
+          "sha256": "9f27f998ac9653bb0a13636586d03329d0c5ece5b1e397bddd646ffd41e93417"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/levenshtein/cases.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 1651,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/levenshtein/diagnostic.json",
+          "sha256": "55ee08b7e4fca6e0fe8713c644963adc19a21c88b0decd7136628e7f66bc7013"
+        },
+        {
+          "bytes": 664,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/levenshtein/failure.json",
+          "sha256": "26a13ae6386d3db682003c428a35bdd2b34effb1a176367580e9d3ab2dbe3a4a"
+        },
+        {
+          "bytes": 3200,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/complete_oracle.json",
+          "sha256": "fe75762e799b414c00c768c0cf9734309d228eb57dd96eef7553f9aedcfc885c"
+        },
+        {
+          "bytes": 878,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/context.json",
+          "sha256": "9ed438788ca346ca127ef720e49387c6011c71dcac22353ac3033cdb8d1646bb"
+        },
+        {
+          "bytes": 12117,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/evidence.jsonl",
+          "sha256": "b63bb7e84e28e5c3111bd524f156afafba360783190d658523c5d917ff3fcfbe"
+        },
+        {
+          "bytes": 215,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/instrumentation.json",
+          "sha256": "23e019131b24b0aa35ccff8d8320d49baef0c1b00d5dc9c44031e184ab90eb5d"
+        },
+        {
+          "bytes": 1472,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/manifest.json",
+          "sha256": "caa7493ed9375d2ff32421ec3cef80d75c3dafcdb7035cb32b05b8b93daebeef"
+        },
+        {
+          "bytes": 20324,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/online_noise.jsonl",
+          "sha256": "80fadd4cf358f61c75899ff563682d353a6ef2d07e24c3b933a558e7dd72f885"
+        },
+        {
+          "bytes": 16171,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/provenance.jsonl",
+          "sha256": "f90ba50b539bf6fef14a54ac1593b4cc2e08d4cf23fa6268008b0b3ed5a3422a"
+        },
+        {
+          "bytes": 903,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/request.json",
+          "sha256": "b83d7e0ed9326737fd58fe8596f2eebfcc9dcf7a5d14a4c166212e927726e287"
+        },
+        {
+          "bytes": 47,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/upstream.log",
+          "sha256": "75c37c15418d246813bf11bc49476b4f7008340f4ed2280ef76338106e1ca705"
+        },
+        {
+          "bytes": 530,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/baseline/upstream_predictions.jsonl",
+          "sha256": "d9ace00a22d1f5352518d02b256b4949a4342ed4a650946095ffb975899be38b"
+        },
+        {
+          "bytes": 2106,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/cases.jsonl",
+          "sha256": "d056c3a2458d0b3d9ca4dcd3dc96f486012e51c9987b513fbb47131e91101545"
+        },
+        {
+          "bytes": 3433,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/diagnostic.json",
+          "sha256": "b1604a3e457666f845db1bf1178188576913f5da77342623c4eadbbae0691790"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/longest_common_subsequence/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 8010,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17/summary.json",
+          "sha256": "6d17412c50e60721cc608dec0bead93e65db9e82490a5bd5c5d6237731abcad1"
+        },
+        {
+          "bytes": 734,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/complete_oracle.json",
+          "sha256": "8e5c8fb45531215567fbcf1c80836f128414a8fd33aa2eeab6ce0d91395e642f"
+        },
+        {
+          "bytes": 853,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/context.json",
+          "sha256": "33ee003f978edaf728da13cbb2b6784668f71860e9054785aa104e6637251fa1"
+        },
+        {
+          "bytes": 3270,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/evidence.jsonl",
+          "sha256": "21c0d2b18f8cc9b056b43b0467c7c5f459def83a5039a46eef454ee9f60bed3b"
+        },
+        {
+          "bytes": 215,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/instrumentation.json",
+          "sha256": "23e019131b24b0aa35ccff8d8320d49baef0c1b00d5dc9c44031e184ab90eb5d"
+        },
+        {
+          "bytes": 1476,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/manifest.json",
+          "sha256": "70f2f5eb21b9b4d06b95571b7429926e1d072d78b765e76f9bc440c2be8b5cfd"
+        },
+        {
+          "bytes": 5212,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/online_noise.jsonl",
+          "sha256": "e4ed4725dfd2975b02e0035867756c0ac5cca494583b4e92fb77de04999c7b08"
+        },
+        {
+          "bytes": 4178,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/provenance.jsonl",
+          "sha256": "f4cbadcd304840a301b46d188e71437208639628cf1376493eb341d38358f3c7"
+        },
+        {
+          "bytes": 910,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/request.json",
+          "sha256": "95ccdc8effa473cd105638e63a0423ad689a1d005fb9ba0b71fec1b0c098c009"
+        },
+        {
+          "bytes": 44,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/upstream.log",
+          "sha256": "08d0f82b337064bc2ccc88d7f2d68782eb599e0db3790799112f2fb6e7770348"
+        },
+        {
+          "bytes": 115,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/baseline/upstream_predictions.jsonl",
+          "sha256": "6d4dadacfbc2b446bee16bf9f63f5f31c83abb52cfe59b276077d5d66b112fd6"
+        },
+        {
+          "bytes": 320,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/cases.jsonl",
+          "sha256": "ef4674960355b2a19e4e715a13dfcbd79c8604ae80a1496ceb3b41cad8f62907"
+        },
+        {
+          "bytes": 3784,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/diagnostic.json",
+          "sha256": "313a7c186e4b9fceb3dd683f24bdfdca200d557c91fa6940c8ccac7b4915f670"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/is_valid_parenthesization/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 7411,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/complete_oracle.json",
+          "sha256": "40d22f1634bde3624326bfa83fef06f08846647a33ea2e7dda7309b356d878d0"
+        },
+        {
+          "bytes": 822,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/context.json",
+          "sha256": "bf22389e5f462b473ea8e3a6e15ad2879be3d0dae68d19ecfcc51a85ee1ae556"
+        },
+        {
+          "bytes": 19415,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/evidence.jsonl",
+          "sha256": "9affcc366ffae66395108c0f9526785b902d6e66e810d9c51e3fcb20aa9acefe"
+        },
+        {
+          "bytes": 215,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/instrumentation.json",
+          "sha256": "23e019131b24b0aa35ccff8d8320d49baef0c1b00d5dc9c44031e184ab90eb5d"
+        },
+        {
+          "bytes": 1449,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/manifest.json",
+          "sha256": "f5d0d9deb0974c462d9fb4c5fe4757c2bcb5da2ad76890d866f5b718fa0f29c3"
+        },
+        {
+          "bytes": 32859,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/online_noise.jsonl",
+          "sha256": "9e0650068456fea6162c19e77cd31dc20bfd9b0b17ea5aa4492e4a91deb06fa0"
+        },
+        {
+          "bytes": 26224,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/provenance.jsonl",
+          "sha256": "8481f3e70534c0069a7baed4a928e89637dc990a1dc3807c20263cf8b86f596d"
+        },
+        {
+          "bytes": 880,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/request.json",
+          "sha256": "245e0e99147845c0eb6c2b711a14dccd45c352434622f5fea894c5c0ff3bc8c1"
+        },
+        {
+          "bytes": 30,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/upstream.log",
+          "sha256": "8ade7f29dc5ea906837f9d3446dc9f8d46bd36e6421667c7271bdcf1ab7d9d64"
+        },
+        {
+          "bytes": 445,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/baseline/upstream_predictions.jsonl",
+          "sha256": "7cf942ae510a163d46bea24c4092d31f58fcd606fbd95c11de0bd1cba02b13c6"
+        },
+        {
+          "bytes": 2427,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/cases.jsonl",
+          "sha256": "34da0eba30ae8be830ddcf15d3e4444612de1d4121f622646c1306ec69399ec8"
+        },
+        {
+          "bytes": 3742,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/diagnostic.json",
+          "sha256": "2ff49fa5031ba2f2cd5d4715973e5ba027d7cfc2751bfe6edb74c7afe184f479"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/lcs_length/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 431,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/levenshtein/baseline/execution_failure.json",
+          "sha256": "f53f30f597dc6e1505d3122be7d57b402761c4cc3aaf7f117c424c485bb7c856"
+        },
+        {
+          "bytes": 67,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/levenshtein/baseline/failure.json",
+          "sha256": "350619d0c96f05cd64068dc885d24d31846f4774510a72b7a61d4f3ae162bccc"
+        },
+        {
+          "bytes": 882,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/levenshtein/baseline/request.json",
+          "sha256": "1de841c4a24157f44ffea781a1f744bbff6b66dfbc901aac5141cbaeaf47e0c0"
+        },
+        {
+          "bytes": 1936,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/levenshtein/baseline/upstream.log",
+          "sha256": "401101fdb3604e1f4a7f926904ecca509575b5724ddb1611ee70b8a861a4a029"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/levenshtein/cases.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 1750,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/levenshtein/diagnostic.json",
+          "sha256": "443006f59f84b883566bddc198d626a79a2a2fb8cccedecd94a219c7322c1538"
+        },
+        {
+          "bytes": 757,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/levenshtein/failure.json",
+          "sha256": "6d2971d8ae91bb7970d804c795a669400e54607188d26637d9816ef36d91c122"
+        },
+        {
+          "bytes": 3200,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/complete_oracle.json",
+          "sha256": "fe75762e799b414c00c768c0cf9734309d228eb57dd96eef7553f9aedcfc885c"
+        },
+        {
+          "bytes": 878,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/context.json",
+          "sha256": "9ed438788ca346ca127ef720e49387c6011c71dcac22353ac3033cdb8d1646bb"
+        },
+        {
+          "bytes": 12117,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/evidence.jsonl",
+          "sha256": "b63bb7e84e28e5c3111bd524f156afafba360783190d658523c5d917ff3fcfbe"
+        },
+        {
+          "bytes": 215,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/instrumentation.json",
+          "sha256": "23e019131b24b0aa35ccff8d8320d49baef0c1b00d5dc9c44031e184ab90eb5d"
+        },
+        {
+          "bytes": 1481,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/manifest.json",
+          "sha256": "0b5236381d9fb9690bd7c526323ef6d9719574cbbd7c88af970b9267d6d44dba"
+        },
+        {
+          "bytes": 20324,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/online_noise.jsonl",
+          "sha256": "80fadd4cf358f61c75899ff563682d353a6ef2d07e24c3b933a558e7dd72f885"
+        },
+        {
+          "bytes": 16171,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/provenance.jsonl",
+          "sha256": "f90ba50b539bf6fef14a54ac1593b4cc2e08d4cf23fa6268008b0b3ed5a3422a"
+        },
+        {
+          "bytes": 912,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/request.json",
+          "sha256": "1133e4b55750d1aee463345ef700d67c6c1789b6b95e2cc750c42899534934fa"
+        },
+        {
+          "bytes": 47,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/upstream.log",
+          "sha256": "75c37c15418d246813bf11bc49476b4f7008340f4ed2280ef76338106e1ca705"
+        },
+        {
+          "bytes": 530,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/baseline/upstream_predictions.jsonl",
+          "sha256": "d9ace00a22d1f5352518d02b256b4949a4342ed4a650946095ffb975899be38b"
+        },
+        {
+          "bytes": 2106,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/cases.jsonl",
+          "sha256": "d056c3a2458d0b3d9ca4dcd3dc96f486012e51c9987b513fbb47131e91101545"
+        },
+        {
+          "bytes": 3900,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/diagnostic.json",
+          "sha256": "185183ce13d472eb46597ef8fbdee73011e556bb052741515c5d60b7e2806d85"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/longest_common_subsequence/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 8115,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/seed-17-verified/summary.json",
+          "sha256": "f08f1ff5653232295f5c1601addf8861922b658ed6051fe741962b873e4158b4"
+        },
+        {
+          "bytes": 6517,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step3-parenthesization-source-audit/audit_candidates.py",
+          "sha256": "cbbdca01fcc46ddf032c3bd6744ad6fec629a1992c89305d68a1f9a49869963e"
+        },
+        {
+          "bytes": 5087,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step3-parenthesization-source-audit/candidate-audit.jsonl",
+          "sha256": "5db8e3585386e26be4b522d009eefb51d4fee8892e7d27850001abba56797e94"
+        },
+        {
+          "bytes": 2834,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step3-parenthesization-source-audit/source-audit.json",
+          "sha256": "53c711b36486f3997a672b95a4bfe0145eb3649a34caa348855a4ee88d023857"
+        },
+        {
+          "bytes": 10632,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis/lcs_length/false_pass_traces.jsonl",
+          "sha256": "b51bd7a048c6a5d786a257012202a773c8d564d4a291144336676686ea7c89a2"
+        },
+        {
+          "bytes": 4328,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis/lcs_length/step5.json",
+          "sha256": "9574b10221984fff6bcb71cf7e4d525400f3bee9cd4d306982aeafe2a86f1d13"
+        },
+        {
+          "bytes": 5324,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis/lcs_length/step6.json",
+          "sha256": "9c743b1fed3c41bf031c3df2a90ea79ee859e139b3f3206108bc7c515e77f22a"
+        },
+        {
+          "bytes": 4746,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis/longest_common_subsequence/false_pass_traces.jsonl",
+          "sha256": "0082db8e8246d4533544e80ddf1be821883b14dfbb49f341ea4c6c335b9a9736"
+        },
+        {
+          "bytes": 4531,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis/longest_common_subsequence/step5.json",
+          "sha256": "fb20332bded7aeca54b8d1ee2a7356841d6fcdd3b821c0c38a604f0d23f0fc74"
+        },
+        {
+          "bytes": 4136,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis/longest_common_subsequence/step6.json",
+          "sha256": "8062b09119d194660b6710859a31ecdee6e7085eb13b1246fdb6182af75ba47f"
+        },
+        {
+          "bytes": 1107,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis/summary.json",
+          "sha256": "def5adb059400b4499c7fb9483fc54aaffe5d6f8d1fbbe8ad22f6e12e8db4359"
+        },
+        {
+          "bytes": 10632,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis-verified/lcs_length/false_pass_traces.jsonl",
+          "sha256": "b51bd7a048c6a5d786a257012202a773c8d564d4a291144336676686ea7c89a2"
+        },
+        {
+          "bytes": 4522,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis-verified/lcs_length/step5.json",
+          "sha256": "4bcba5cd6ac2f9793e5ff8782a10fc0cdcad58e344a06a49958d533e37302447"
+        },
+        {
+          "bytes": 5324,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis-verified/lcs_length/step6.json",
+          "sha256": "9c743b1fed3c41bf031c3df2a90ea79ee859e139b3f3206108bc7c515e77f22a"
+        },
+        {
+          "bytes": 4746,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis-verified/longest_common_subsequence/false_pass_traces.jsonl",
+          "sha256": "0082db8e8246d4533544e80ddf1be821883b14dfbb49f341ea4c6c335b9a9736"
+        },
+        {
+          "bytes": 4725,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis-verified/longest_common_subsequence/step5.json",
+          "sha256": "f7c388a90ef2a73936fcb478b47002b6bfcb319e760a2d21d994db5968ded66c"
+        },
+        {
+          "bytes": 4136,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis-verified/longest_common_subsequence/step6.json",
+          "sha256": "8062b09119d194660b6710859a31ecdee6e7085eb13b1246fdb6182af75ba47f"
+        },
+        {
+          "bytes": 1303,
+          "mode": 436,
+          "path": "results/raw/clean-detection-smoke/step5-step6-lcs-diagnosis-verified/summary.json",
+          "sha256": "cdb7a5d8da2bba861d00bfb77099a0db68c018e055f9a9a0855fca49a5a85f27"
+        }
+      ],
+      "name": "clean-detection-smoke",
+      "original_bytes": 631836,
+      "path": "results/pilots/clean-detection-smoke.tar.gz",
+      "sha256": "f7739dc3633c4825abb07d9d61ea31cce2f25c6896a6d3e09fdc2e3b78f64abb"
+    },
+    {
+      "bytes": 173114,
+      "derivative": {
+        "excluded_members": [
+          {
+            "bytes": 109436,
+            "mode": 436,
+            "path": "results/raw/ngram_linear_svm-development/grammar2fix.txt",
+            "reason": "Unnecessary extracted research-paper text; replace with verified citations/links",
+            "sha256": "d2338806366754e5e19a92fc436534ec07e604b085a82d1a6797df8e90f3cd1e"
+          },
+          {
+            "bytes": 57801,
+            "mode": 436,
+            "path": "results/raw/ngram_linear_svm-development/isonoise.txt",
+            "reason": "Unnecessary extracted research-paper text; replace with verified citations/links",
+            "sha256": "dd5f358a2cdc801c615021b2b11d0f8769dc6704de62ef8018b72a601507a43f"
+          },
+          {
+            "bytes": 36442,
+            "mode": 436,
+            "path": "results/raw/ngram_linear_svm-development/methodology.txt",
+            "reason": "Non-experimental historical methodology/proposal text; ownership/privacy review; original privately preserved",
+            "sha256": "cbdf7cf630a589298a9a12c027f28ccc192f373bc9a73ba3c37d77d72fd09c0e"
+          },
+          {
+            "bytes": 15592,
+            "mode": 436,
+            "path": "results/raw/ngram_linear_svm-development/proposal.txt",
+            "reason": "Non-experimental historical methodology/proposal text; ownership/privacy review; original privately preserved",
+            "sha256": "3129da30021884df2f0d3fb1654df661a306a84a21a1938b4a5be05545b87190"
+          }
+        ],
+        "historical_artifact_index": "artifact_index.json is unchanged original provenance; references to omitted documents are intentional and are not the public member allowlist. This index.json is the public transport membership.",
+        "historical_execution_boundary": "Original LR/DT gate iterates artifact_index.json, including 4 omitted documents. Public derivative is observation evidence, not complete original gate input; private original required. No guard/index rewritten.",
+        "original_archive_sha256": "2c2bc529f00c381ead4b4513904961a49fa153e8ff5b8baf9d875a1f7ba72bfe",
+        "original_member_count": 81,
+        "retained_member_count": 77,
+        "status": "PUBLIC_DISTRIBUTION_CANDIDATE_NOT_RELEASE_APPROVED"
+      },
+      "file_count": 77,
+      "members": [
+        {
+          "bytes": 189443,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/arbitrary_tx_results.json",
+          "sha256": "68ba376a6e209b8a2f8b2fd7322d47bac4e16961475afb704027a2410e36e5e8"
+        },
+        {
+          "bytes": 9722,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/artifact_index.json",
+          "sha256": "a4744048a647321f0c7e908f6fd55e263cbfaa8c699753abc01ec867103faa39"
+        },
+        {
+          "bytes": 2043,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/configuration.json",
+          "sha256": "2d86bbc0bc444bb4ce42a01c9806f393d06c10357c64abfb2b10d7ccb4c1bc8a"
+        },
+        {
+          "bytes": 45512,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/integrity_before.json",
+          "sha256": "ff86f79f5fe5588d5559b61bb734c3ee66f68a12ecd6a4d5e5299038405a9801"
+        },
+        {
+          "bytes": 46006,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/arbitrary_tx_results.json",
+          "sha256": "1c62a68079463ea838c916fee78c61a374affc75df7e6ec8beb91e22775e9fe2"
+        },
+        {
+          "bytes": 16314,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-1/metrics.json",
+          "sha256": "a45deb52622e980b5d3dc3b72f77a0e3b6c5c42732af25417b38bdbb06a5ee7d"
+        },
+        {
+          "bytes": 9240,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-1/training_cases.jsonl",
+          "sha256": "2eae8c71d43f7c93a1e310784c78e2a3461d072205248d1211fe7b162d548055"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-1/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 16328,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-1-2/metrics.json",
+          "sha256": "c3a7fac2dc3248932999b1a2a17d55df703ac5ceeca0ea386139d3e1fd3bd697"
+        },
+        {
+          "bytes": 9300,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-1-2/training_cases.jsonl",
+          "sha256": "e0114fa3a658627749c6cb1ab2faeb8e2dc40463774748025b42a0b32709074e"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-1-2/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 16330,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-1-3/metrics.json",
+          "sha256": "aaafbc12c087fbf3503f599c00a39136e5865f41a9f4fb887c96e7149cf816c2"
+        },
+        {
+          "bytes": 9300,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-1-3/training_cases.jsonl",
+          "sha256": "d544d664e10a4207098f519bdf061157bb2bad214b955c5883ae3f76f80b5ec6"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-1-3/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 16391,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-2/metrics.json",
+          "sha256": "cb1dc75eed49899dca0a4a8dc116547aa6539b79e90a3fb2d5784a327282dfe6"
+        },
+        {
+          "bytes": 9241,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-2/training_cases.jsonl",
+          "sha256": "10592d409ebd2c45f7b1fd5608dbd3d9d21be8264ab4b60d84a45ebe8cb5bb66"
+        },
+        {
+          "bytes": 307,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-2/training_misclassified.jsonl",
+          "sha256": "22774985b3847ecef8ba25f413295fd0b13347c60d39453c14ba1510433a0a38"
+        },
+        {
+          "bytes": 16384,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-3/metrics.json",
+          "sha256": "01af70bf74f1b627cf0060f0c9c8defc7a4df73ee43d377a24c27a8b7300eae9"
+        },
+        {
+          "bytes": 9242,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-3/training_cases.jsonl",
+          "sha256": "bf7616db86346b0bd4cb45b99653ec71340e77ef2c779852d3e18b2d94bb44b8"
+        },
+        {
+          "bytes": 616,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/char-3/training_misclassified.jsonl",
+          "sha256": "466318002a0c0cd68a282cf42a81b3918ea4408765715d0944febb4bf2dadf50"
+        },
+        {
+          "bytes": 3369,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/data_identity.json",
+          "sha256": "17e22267916851146e455da1946cfd2e4ea0d3302fe6a2fb9a0076a94c7ef7e9"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/known_false_pass_results.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 101043,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/metrics.json",
+          "sha256": "dc56354b9ba50a83aff80bd959012d754dbe7428da448b4a3974840b7314612e"
+        },
+        {
+          "bytes": 4884,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/per_case_predictions.jsonl",
+          "sha256": "f4e483dad9adeffa2201bc7b04eed37006395182aa1a30be1607216623779528"
+        },
+        {
+          "bytes": 37847,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/reproducibility.json",
+          "sha256": "392fbbdef6d57257e53b9a09e15d842724353afd8357e38c34e4c6fa94a212c0"
+        },
+        {
+          "bytes": 8460,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/is_valid_parenthesization/timing.json",
+          "sha256": "5edbf19d9e628600e5ea2725ac09565ceaef79a4dcaf494aa978192f4f1529c3"
+        },
+        {
+          "bytes": 34695,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/known_false_pass_results.jsonl",
+          "sha256": "f67a17f405a8f9d3d263dee4c34c2dc37e0dbb4ffa74e3a20bbd5a7bd79cc67e"
+        },
+        {
+          "bytes": 66425,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/arbitrary_tx_results.json",
+          "sha256": "9610b251538a89cbf4b377f931a7a33923d134e45de31cdd16a348337e471a1a"
+        },
+        {
+          "bytes": 21249,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-1/metrics.json",
+          "sha256": "29ce6d8e3a04344f188aa5f47c219da9456787d6549d232ca7e016184177f9c2"
+        },
+        {
+          "bytes": 50874,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-1/training_cases.jsonl",
+          "sha256": "7ef0c4219161b905b8128eb18817369a8a5063225b4f8c37d7fe6f1312d0fa1d"
+        },
+        {
+          "bytes": 6130,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-1/training_misclassified.jsonl",
+          "sha256": "60101753fe05ea833775d4660912ef7d9e67051f0792b36179fc117c81069fce"
+        },
+        {
+          "bytes": 21281,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-1-2/metrics.json",
+          "sha256": "a0450d6231d792d5a5d8f7fe16e37188f3b176ff5298ada6546670ad0960e343"
+        },
+        {
+          "bytes": 51190,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-1-2/training_cases.jsonl",
+          "sha256": "6ad984258061ec58af2a07f7e98d8da757d5a228fd82cad9db6568f059f6ccc4"
+        },
+        {
+          "bytes": 606,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-1-2/training_misclassified.jsonl",
+          "sha256": "994a6bf019c51dcba131048554a5a4078a46a845c6ea672a169fc7057b1ffca0"
+        },
+        {
+          "bytes": 21159,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-1-3/metrics.json",
+          "sha256": "4351881aacb6097a93f58867c4f820f6724fc0f381bfe5d7bb5c723072d1c8e6"
+        },
+        {
+          "bytes": 51188,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-1-3/training_cases.jsonl",
+          "sha256": "e599eb977f86d511fec3cc4286510d2e08e21582d86c4ebeb2b70abe78206c56"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-1-3/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 21195,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-2/metrics.json",
+          "sha256": "fadacb56457590d809a20ce5c78b85d610fee81636c3ebb3325192b17c4d6133"
+        },
+        {
+          "bytes": 50857,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-2/training_cases.jsonl",
+          "sha256": "6ae1865b0605e8b72209c6d6c78eec52a2586852d42ad3e26c73a2d8f8766914"
+        },
+        {
+          "bytes": 905,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-2/training_misclassified.jsonl",
+          "sha256": "52ab96f626ab2a30caf266b9bb28850f162440ddc290f9cc2e0f8796b986d96a"
+        },
+        {
+          "bytes": 21197,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-3/metrics.json",
+          "sha256": "38d57cc54df2f4525f9a6c06afd49e1231cb2c5ab42c63bc9888ade8b05d21be"
+        },
+        {
+          "bytes": 50856,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-3/training_cases.jsonl",
+          "sha256": "294b6639d13d4fc96760af31bfd3abe274775be3aae004719b385daca2a8cd38"
+        },
+        {
+          "bytes": 604,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/char-3/training_misclassified.jsonl",
+          "sha256": "6c92eba30c2babc3038ec6c36f7e9be9780fa8bfe572eadd16d07bcdf75601b1"
+        },
+        {
+          "bytes": 3191,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/data_identity.json",
+          "sha256": "99d04c26d015d245896f0d226f89596dd5c508d39c2ebfed63af7476e660594b"
+        },
+        {
+          "bytes": 23860,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/known_false_pass_results.jsonl",
+          "sha256": "e7a9a9366017f4d236d9defb0b1c1b62b6abb1a651250214682cf9494910131a"
+        },
+        {
+          "bytes": 132117,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/metrics.json",
+          "sha256": "dcd72da2e3bf3a1d5f4b0bc5cce05dd451ccb86d666ae907bec58c736b865650"
+        },
+        {
+          "bytes": 19575,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/per_case_predictions.jsonl",
+          "sha256": "0614b5a9db49bd5908e47c3166b1783ff781469347b4ba2fdf4925504fa05576"
+        },
+        {
+          "bytes": 90923,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/reproducibility.json",
+          "sha256": "5358215068ce812ecd8dbf0dd8f3897ff00fe4d01b7441458a99c23ac7ecb499"
+        },
+        {
+          "bytes": 8324,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/lcs_length/timing.json",
+          "sha256": "2ccad322d572b046fb4a1552f7b05b5e6a4b8a2b0d49646e86445af6ff4227e1"
+        },
+        {
+          "bytes": 58821,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/arbitrary_tx_results.json",
+          "sha256": "4d6cccf306e1e9fd6831f66dbf6f8e09ddd6cd34ab2665702e5a843220ae3d05"
+        },
+        {
+          "bytes": 19498,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-1/metrics.json",
+          "sha256": "07e09d5355e50ad18bbd480f7ca3d96bbf5d94fd40c05f37db865dea080c227c"
+        },
+        {
+          "bytes": 33394,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-1/training_cases.jsonl",
+          "sha256": "21a7042feb9c35b2f66f9b013b7464e3b8fa0c88758ee3dcf0c3de5846745cae"
+        },
+        {
+          "bytes": 2584,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-1/training_misclassified.jsonl",
+          "sha256": "b63d193ce65ae7e661e755bce9cc2290354c761d5677805e5b1e432e68ed7598"
+        },
+        {
+          "bytes": 19435,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-1-2/metrics.json",
+          "sha256": "a28ad9359d65227138ebf6d27b35d0fb5963906f325624bf5da446f6c469a9fb"
+        },
+        {
+          "bytes": 33594,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-1-2/training_cases.jsonl",
+          "sha256": "a82845326ef953e212363c15cfb8ac7a29f1851f8028405dd39467dbbe74fb7c"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-1-2/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 19438,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-1-3/metrics.json",
+          "sha256": "fa78129806b6ad97d1ab5cf9a5cd551d0503a77069b3f6b8f6101f0fda9a141b"
+        },
+        {
+          "bytes": 33594,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-1-3/training_cases.jsonl",
+          "sha256": "a3e2ec36e28257820797a191ea5460ae4e9242793fb4a10cbffc46eb45fa6be4"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-1-3/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 19389,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-2/metrics.json",
+          "sha256": "a005b3131c30582924cc043ed35794b6e2b3db8dfe83d1549653fd09ea2c501c"
+        },
+        {
+          "bytes": 33386,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-2/training_cases.jsonl",
+          "sha256": "a8e3310a787d5b88fff5ed22496f5a31d118f78d41c04ada56b2a78de0f710c8"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-2/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 19393,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-3/metrics.json",
+          "sha256": "915647797dfebb43c01edf99769f0c54e315db8d4d7f34202f390b5aa5e73656"
+        },
+        {
+          "bytes": 33386,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-3/training_cases.jsonl",
+          "sha256": "fdb7335eadf84465c968ce21b39b8931df796726a1c573664e144ecaed4497f1"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/char-3/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 3407,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/data_identity.json",
+          "sha256": "56de0a736cecff8cdbf9a1def168f77463181fcfd33792c487bb517dcff3ecd0"
+        },
+        {
+          "bytes": 10835,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/known_false_pass_results.jsonl",
+          "sha256": "765618ae5279d7581d3a45b8ec8160c98457face754858969213aa18872e21da"
+        },
+        {
+          "bytes": 120703,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/metrics.json",
+          "sha256": "af2497c0b31d1dccceb5712444a31ba6b6f0e4ea7a3f1b79b318fea9641fb055"
+        },
+        {
+          "bytes": 23190,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/per_case_predictions.jsonl",
+          "sha256": "1679b5824c72377ffa86055cbf361d34ba94f7e3ab7c7adb797b4a240ffc9169"
+        },
+        {
+          "bytes": 70318,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/reproducibility.json",
+          "sha256": "7553d96b65ce026d930bf2d384e856118dd7702c595c6dcf5588eae2e3b3888c"
+        },
+        {
+          "bytes": 8418,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/longest_common_subsequence/timing.json",
+          "sha256": "928f62448d12e28bd0b4b9e13a739d64eda7203f602df32f523fee3bd918c73b"
+        },
+        {
+          "bytes": 522,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/naming_migration.json",
+          "sha256": "50bad10293100d9dbc03ccc6c28e543216a041876278840ad1509c6a25c5d200"
+        },
+        {
+          "bytes": 47649,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/per_case_predictions.jsonl",
+          "sha256": "2dcf07a67ddd9aa101a2e16bf417148923bba7908f6d85ee5591ad39db21438c"
+        },
+        {
+          "bytes": 218519,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/reproducibility.json",
+          "sha256": "d13ee7ccd389f004c7075653e51e586705b721396a4f6e44ced441512a03750d"
+        },
+        {
+          "bytes": 914,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/sources.json",
+          "sha256": "79409f0ba5b68436e090345ee95417e1134b44bed7ff3c900067688be7718d04"
+        },
+        {
+          "bytes": 411135,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/summary.json",
+          "sha256": "c2196d4770cec648488334e9d55be93ed6f3b3e070a43f8e12997ae0083b1291"
+        },
+        {
+          "bytes": 26985,
+          "mode": 436,
+          "path": "results/raw/ngram_linear_svm-development/timing.json",
+          "sha256": "17c1fc5d06bc14a32d201bfd409a396f40c2b2d86b8dee12e1e34d5f6bc5db87"
+        }
+      ],
+      "name": "ngram_linear_svm-development",
+      "original_bytes": 2813501,
+      "path": "results/pilots/ngram_linear_svm-development-public-v1.tar.gz",
+      "sha256": "1d9a5ceab4d1d5b3bca76a0ac670d2a145497206f59269429ed18eef2f330f71"
+    },
+    {
+      "bytes": 351539,
+      "file_count": 114,
+      "members": [
+        {
+          "bytes": 271347,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/all_fit_records.json",
+          "sha256": "ba5663d573ab6a423b9b4e4923dd5a3a4f33beca5a6175e8aa30729ef02a5278"
+        },
+        {
+          "bytes": 240326,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/arbitrary_tx_results.json",
+          "sha256": "084d224a24fb742a6c115902ed3feb73f1f8c4dd2de0993afda0b5e964040281"
+        },
+        {
+          "bytes": 13435,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/artifact_index.json",
+          "sha256": "207fe43cd82432efcbf9a8bfaaae927ace2ecb21e00c934eb0beed9d7972a1c9"
+        },
+        {
+          "bytes": 295,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/completion_status.json",
+          "sha256": "aa421db4bbdf143d65353e462043e5127ef088e36f174885bb751014c4c5d07e"
+        },
+        {
+          "bytes": 2441,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/configuration.json",
+          "sha256": "dec3b0f9958339c22a0837df1e187dd3192e93e369bd89a5d643b8b9b3ff0da9"
+        },
+        {
+          "bytes": 175,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/convergence.json",
+          "sha256": "4f1e36c0b8bdd656be2fd98493cc98fbcf73fa29dfce8b24ee2163944dc61da8"
+        },
+        {
+          "bytes": 793754,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/direct_comparison.json",
+          "sha256": "08af96789cbd35663cc6a4b2990ee16f94dcde0e42dafc497185c753dc45c822"
+        },
+        {
+          "bytes": 63379,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/feature_size.json",
+          "sha256": "bcf0d5ee4423f4b6edc490395a3bf8b0634807901d0cc2f9497c684585b5aab8"
+        },
+        {
+          "bytes": 13979,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/held_out_metrics.json",
+          "sha256": "072e28697d3cb820b6e3546890295f312e86e65c59fd6fa887e42ecff57bf778"
+        },
+        {
+          "bytes": 72625,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/integrity_before.json",
+          "sha256": "0e539fc86e7336a673028b0b652dc58ce240473324c777e27931ebd4a1a986e3"
+        },
+        {
+          "bytes": 1236,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/integrity_verification.json",
+          "sha256": "ac1c415f8b281f152d8950d205bcf7d61015ef1ad31a450bfaeb714ab7126da2"
+        },
+        {
+          "bytes": 83850,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/all_fit_records.json",
+          "sha256": "029a4472a8f86d4f56955ce1a97153726f4008c9993b9f704817a4d57a625bf5"
+        },
+        {
+          "bytes": 61744,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/arbitrary_tx_results.json",
+          "sha256": "aaf7b175f92aa908b970839e59cebd3c246e1dc4de47393953d3c70e492ae643"
+        },
+        {
+          "bytes": 19080,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-1/metrics.json",
+          "sha256": "41262c6265d9a1e1fb13b301379c59bf0b73f13b43105943035e45069319af48"
+        },
+        {
+          "bytes": 16951,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-1/training_cases.jsonl",
+          "sha256": "a11fc3e621b8179ce9797c9f107f00a906529abb6b32e86f1ea328b59d787bc5"
+        },
+        {
+          "bytes": 564,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-1/training_misclassified.jsonl",
+          "sha256": "72724c6f4ad8e8dfb5810c4e0b663995fff7b10dd2705cfa912c523795fdfdf7"
+        },
+        {
+          "bytes": 19093,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-1-2/metrics.json",
+          "sha256": "21298eb02daa806fafd68332c325c3be3feeac508a2c56f5e57430e31e309773"
+        },
+        {
+          "bytes": 17011,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-1-2/training_cases.jsonl",
+          "sha256": "02d386505cae69b3f9bc1023929fe794ce782fd44d40dbad7019f95dffc7fb11"
+        },
+        {
+          "bytes": 566,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-1-2/training_misclassified.jsonl",
+          "sha256": "5d3b26fef7a9b68013b903f456012daeeccb012ef91615fce25a3efa1279a6ba"
+        },
+        {
+          "bytes": 19097,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-1-3/metrics.json",
+          "sha256": "527324a2b0a45e477aac3f96fbd3c0d13bf793641638510f57f27b3c1316ab03"
+        },
+        {
+          "bytes": 17011,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-1-3/training_cases.jsonl",
+          "sha256": "56a4aa48edbd95e79d566517536a2c5c8518427436618c198da4d0b2890761d3"
+        },
+        {
+          "bytes": 566,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-1-3/training_misclassified.jsonl",
+          "sha256": "7477534f8bbffccd9c62117b01a94f25091957bdcffdf310bd65df52bfc22dad"
+        },
+        {
+          "bytes": 19070,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-2/metrics.json",
+          "sha256": "443b4f60ca0e05697a54a599653a7a258a46550f90a9e79f4a6e10b719ec0b95"
+        },
+        {
+          "bytes": 16952,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-2/training_cases.jsonl",
+          "sha256": "ccce0e25f1f9282d495374f1051e56ffc3e2f358c99be36401c989f2a901e7d7"
+        },
+        {
+          "bytes": 1130,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-2/training_misclassified.jsonl",
+          "sha256": "487c6d64971c08d0d869266d2bb2a0c3968eb95c403c3b856efb8d6a18890293"
+        },
+        {
+          "bytes": 19011,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-3/metrics.json",
+          "sha256": "d3af996398c45d9db104f0b61943cd49a8e754a949981a780619ac8beec893da"
+        },
+        {
+          "bytes": 16953,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-3/training_cases.jsonl",
+          "sha256": "023b8e6e6b8e24c3dc0dd940c15b846d11f3fcd6497a1c47e8d5a02af628f934"
+        },
+        {
+          "bytes": 1698,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/char-3/training_misclassified.jsonl",
+          "sha256": "510bf883d6b490cc0a6d0a6122b71c10852877645a7bc5f4ad95c4f6d8810ea7"
+        },
+        {
+          "bytes": 3660,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/data_identity.json",
+          "sha256": "c9b17ba08c84ab14a8ad6b0af380c8b9874312650010300352cf8fc532a9fc4c"
+        },
+        {
+          "bytes": 212050,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/direct_comparison.json",
+          "sha256": "3845f201064a2a340ce0f24bd3fe2e344fca491241a5b158a4ab92a70fdfab6d"
+        },
+        {
+          "bytes": 18495,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/feature_size.json",
+          "sha256": "cb3e3e2548ee728f754e726f53969e21682641e1de64e0f59cd66082f016c665"
+        },
+        {
+          "bytes": 4097,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/held_out_metrics.json",
+          "sha256": "1fef27b5e9b8ab3856e440a01f686ff00e954377481a5b09eff2565cac2ca181"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/known_false_pass_results.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 116113,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/metrics.json",
+          "sha256": "3e72f5fcc2d8feb6460e4873647802d5633128688326b3894c46f8a3e7aa3192"
+        },
+        {
+          "bytes": 9107,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/one_class_boundary_results.json",
+          "sha256": "3a82c003d4762856cacb2b7b959e0059df08a1575c215afd477d035fa2e1377f"
+        },
+        {
+          "bytes": 7896,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/per_case_predictions.jsonl",
+          "sha256": "babff5ffab3ff63a193722b3638daef1a4d159f660f0ad70057e0c3c97c3a82e"
+        },
+        {
+          "bytes": 18899,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/reproducibility.json",
+          "sha256": "9b2078852aa51dd37e57b4924294a4b52310b7cb19f75b6b3f528fe95e83b2f9"
+        },
+        {
+          "bytes": 13711,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/temporary_ti_results.json",
+          "sha256": "a9ff2cf52b455c89661e282680b2244be214045dc2dc3bd544497cba11c6d575"
+        },
+        {
+          "bytes": 20289,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/timing.json",
+          "sha256": "b2749ff04495b4ca1b0f943304feaa6ba77d7b857e0f7ff11e7ac2abbf3c70cd"
+        },
+        {
+          "bytes": 4375,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/training_metrics.json",
+          "sha256": "75c97320f35a7fff55a56ba7a61067f0e9f5061261e6447117cce2169f481512"
+        },
+        {
+          "bytes": 3537,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/is_valid_parenthesization/warnings.json",
+          "sha256": "83c343601b338520503df3d87370ad0c19bbf520377cf80ad10cbe5c05370759"
+        },
+        {
+          "bytes": 55581,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/known_false_pass_results.jsonl",
+          "sha256": "e1d0a4f48bba7b11f42f5b3bd03c892d6c206af7bb51fb0477c69c0955128087"
+        },
+        {
+          "bytes": 83975,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/all_fit_records.json",
+          "sha256": "1205e429791cf193446a8860074a3cf5d2ef18b78eccb57d5246b0d0aa20c76b"
+        },
+        {
+          "bytes": 82450,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/arbitrary_tx_results.json",
+          "sha256": "e98b42e10879db0e776a77d42906bf89d9dda98f1c1b697fce94e3c84c7699e4"
+        },
+        {
+          "bytes": 23932,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-1/metrics.json",
+          "sha256": "e3546d8aa68f037beba9ad11b90bf736228d48419065089b8b9735580702ae6f"
+        },
+        {
+          "bytes": 91294,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-1/training_cases.jsonl",
+          "sha256": "25b30641470b11962f2bf8ad5172198791df32763e5d5e8a21ff2625e0c9b4e6"
+        },
+        {
+          "bytes": 14356,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-1/training_misclassified.jsonl",
+          "sha256": "6f88d9d328c3b3f535e34a4378c569e5e98146140051dea5a46b245ca2590588"
+        },
+        {
+          "bytes": 23986,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-1-2/metrics.json",
+          "sha256": "edf55da02c9e0b4a63825e12f556f6eb84e753b8f571edf20653caa575f9ec1a"
+        },
+        {
+          "bytes": 91612,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-1-2/training_cases.jsonl",
+          "sha256": "f4096f55b695cddb764378d21b8eae6e484788e880c6876270b4c9794bdbf90a"
+        },
+        {
+          "bytes": 5484,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-1-2/training_misclassified.jsonl",
+          "sha256": "67379936d7de9746f3cb9e348878f5b141c35c73e185cfeabb2e38e43636e2e8"
+        },
+        {
+          "bytes": 23954,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-1-3/metrics.json",
+          "sha256": "6da7212ee0760bbccdf8458dfe9c28335a880ea26113101a58d35e9df5316d5b"
+        },
+        {
+          "bytes": 91609,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-1-3/training_cases.jsonl",
+          "sha256": "18c0fd237db7c26f902a83e97da31128308340e4f4e1e5e06b61fc3d76e2abc4"
+        },
+        {
+          "bytes": 3831,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-1-3/training_misclassified.jsonl",
+          "sha256": "6c12ddd4738f731dc1bcacb1fab0ee05d6ddaffc12e447000dd30261e0f8a696"
+        },
+        {
+          "bytes": 23956,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-2/metrics.json",
+          "sha256": "aa73f8a108494c69d515784f900aa747fe720bcc2700aee05710d00dcf25d063"
+        },
+        {
+          "bytes": 91283,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-2/training_cases.jsonl",
+          "sha256": "d78cef6eb8330315f008c83a388271785fb479927b058764b878cb231b1a32cd"
+        },
+        {
+          "bytes": 8225,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-2/training_misclassified.jsonl",
+          "sha256": "cc709f5f27e15c0ffe8be0f24b1f725e22612001713b055e5a1f5117a5e0ae23"
+        },
+        {
+          "bytes": 23960,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-3/metrics.json",
+          "sha256": "a2bd6d6ee26c278095f1e6ab1e2889f4f73374c09ac483ed2faeacadbe3bf900"
+        },
+        {
+          "bytes": 91282,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-3/training_cases.jsonl",
+          "sha256": "e134049079a4dee96144abe39e70374af3eae9794ff9d0409f0bed7918668ffa"
+        },
+        {
+          "bytes": 7676,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/char-3/training_misclassified.jsonl",
+          "sha256": "bc1a3638e55967a40d9bd6782d731be83308b65bc90c26be71ff3f1063530ddd"
+        },
+        {
+          "bytes": 3467,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/data_identity.json",
+          "sha256": "a90697ab4c9bd2bf0627e86226aa4356e5d528aff670fa75ca7e41a6f014336a"
+        },
+        {
+          "bytes": 274570,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/direct_comparison.json",
+          "sha256": "be616c4a065d12e8011621e9528013fa83f30f4456eb697b39155b6b4967cd85"
+        },
+        {
+          "bytes": 19395,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/feature_size.json",
+          "sha256": "3344dca3ba75860d420998a3d644155513b2502e1ae1c9539b676fa79adfbaba"
+        },
+        {
+          "bytes": 4092,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/held_out_metrics.json",
+          "sha256": "475977fa5acb0cf28386c0a7c1a79fac95ab2aebdcdfe48654934a9e8204b571"
+        },
+        {
+          "bytes": 38341,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/known_false_pass_results.jsonl",
+          "sha256": "4df540731ee03ebbd1bbad05526987168cb05e1d8c7a7f6412f7d1436fdbd671"
+        },
+        {
+          "bytes": 147331,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/metrics.json",
+          "sha256": "c9255ab8278e4769e86ea5cb0973b9c18531a1ed40e6d3286438f47ecf9cd623"
+        },
+        {
+          "bytes": 28062,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/one_class_boundary_results.json",
+          "sha256": "cb6daeb4c59ad898c012202ffaf18196abceaa1944538e936e8dc5b9594fe02c"
+        },
+        {
+          "bytes": 31060,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/per_case_predictions.jsonl",
+          "sha256": "6a6ae2ae0492a2f100f0b6ff300407673dace51f04ee2e2a71064578c7ae735c"
+        },
+        {
+          "bytes": 71265,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/reproducibility.json",
+          "sha256": "94f5ab53fc126b21bb997ab022ba70566c805ba90761987737a7f1220142c72a"
+        },
+        {
+          "bytes": 14088,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/temporary_ti_results.json",
+          "sha256": "05fea2f397c70500b9cd5a4270e932b910a440843ff09b368668f4c0114b3f54"
+        },
+        {
+          "bytes": 19974,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/timing.json",
+          "sha256": "a6966124f8b8570fd7af6e5ca2597cb6a4232bc5e13c73b54427a6a332f83d6f"
+        },
+        {
+          "bytes": 4629,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/training_metrics.json",
+          "sha256": "9cb4a45eed91b0b9cd24c4f90f937741a62cd49c2eabb4d1f334e445e3edaeca"
+        },
+        {
+          "bytes": 3397,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/lcs_length/warnings.json",
+          "sha256": "a9d587a7d35a5b3b0fa99130ed0db2cb0b3b728fb8584a342acf6b1dca539949"
+        },
+        {
+          "bytes": 85521,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/all_fit_records.json",
+          "sha256": "81a22447b6266dfd096d54fbf95e72d1c15690a545a7fdc316a898e846259587"
+        },
+        {
+          "bytes": 75251,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/arbitrary_tx_results.json",
+          "sha256": "40c30a67e147cceea7ec25be6e852cb0d25b0706a25b91222881e371d55c433f"
+        },
+        {
+          "bytes": 22300,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-1/metrics.json",
+          "sha256": "5f8928181894d857162dcb8fb8dd8e0a76c57bff440122dadd9a331165fa7d67"
+        },
+        {
+          "bytes": 60233,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-1/training_cases.jsonl",
+          "sha256": "fc5929e264ba65308065fd24bed4a1709fb345ef2c4f05c42cfef7002d0e3c1b"
+        },
+        {
+          "bytes": 8767,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-1/training_misclassified.jsonl",
+          "sha256": "a4704bee4f6d52271262243bad397ffd0bf96b3c0a3e161e32d572d94c1eff14"
+        },
+        {
+          "bytes": 22326,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-1-2/metrics.json",
+          "sha256": "661fde58f84054e04b2b6609e794f77c7d92772006fd436fcd7c82c83ac14dca"
+        },
+        {
+          "bytes": 60431,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-1-2/training_cases.jsonl",
+          "sha256": "75f06f1d44e506743ff267e2389a091580de86e5851929108a3cd98f9a35b473"
+        },
+        {
+          "bytes": 2927,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-1-2/training_misclassified.jsonl",
+          "sha256": "fd9a632849f9afe3faf168fe62843f6636d56a5ade1b0f6511386c9b6bd77bf9"
+        },
+        {
+          "bytes": 22313,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-1-3/metrics.json",
+          "sha256": "6706438a58378b37f229fbb9ebef49539a9ac273ebc8243f152d361928449c97"
+        },
+        {
+          "bytes": 60427,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-1-3/training_cases.jsonl",
+          "sha256": "d633ed1b95898075fc0759a8aed65f479d0ce021e704fa9969904d6b1b65a8d4"
+        },
+        {
+          "bytes": 579,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-1-3/training_misclassified.jsonl",
+          "sha256": "d35dba818e57e3365cf58b4a1b78706ddea3e742427ca0db53d671c58578f556"
+        },
+        {
+          "bytes": 22269,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-2/metrics.json",
+          "sha256": "57850aff57cd7a1b4720eaddf2d440627131d829377b43957b5d95df697c3b31"
+        },
+        {
+          "bytes": 60224,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-2/training_cases.jsonl",
+          "sha256": "d4cc760ddf999fbff7513fed45827a2b29ec4526df1c98f7e47049d9cd0c9e9a"
+        },
+        {
+          "bytes": 3494,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-2/training_misclassified.jsonl",
+          "sha256": "0287d66d314ca8db006f085695799b03d65043c2a1aafc4a197a35896b1b05ab"
+        },
+        {
+          "bytes": 22272,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-3/metrics.json",
+          "sha256": "bf6bccba5f93782cb07054011060e32cc444f1725a30a7122a437e29a78b5c48"
+        },
+        {
+          "bytes": 60221,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-3/training_cases.jsonl",
+          "sha256": "520485e95cfcd75b2ceee857d12966da00e114a42499554eab26f10f1dfb66cc"
+        },
+        {
+          "bytes": 1751,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/char-3/training_misclassified.jsonl",
+          "sha256": "60b2f6359f6171ba241887689c31b3a9c295875c87d952bb173ac9282f67fe45"
+        },
+        {
+          "bytes": 3699,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/data_identity.json",
+          "sha256": "cb44a09f12f6c57bdf843e1da3adf2f9a45f4daccd1de77b923ca72caa95eca3"
+        },
+        {
+          "bytes": 251923,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/direct_comparison.json",
+          "sha256": "2de72bdc115e15a8235abaa315b80bb1c4354abf9f079b391d2f12c298e3a59b"
+        },
+        {
+          "bytes": 20088,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/feature_size.json",
+          "sha256": "13fbe3a53631ccb13087303be5243f80066b5f494aeb8d2dcaa24ca7e041f999"
+        },
+        {
+          "bytes": 4289,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/held_out_metrics.json",
+          "sha256": "0515f8b8c85ed1a9681c87928807f30d58f1fef72fe23b53ca577678e39952d8"
+        },
+        {
+          "bytes": 17240,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/known_false_pass_results.jsonl",
+          "sha256": "9218e3fbd28955421d24eb8e03c6b61e06908d5519d2c432c9a718c0cfebe692"
+        },
+        {
+          "bytes": 136549,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/metrics.json",
+          "sha256": "47b6c556186177b1d86c8fb045cd0d5d697ce4710fdeef02a8f87d77751dd465"
+        },
+        {
+          "bytes": 20412,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/one_class_boundary_results.json",
+          "sha256": "27170e25ab2e2aba6ec1e4557fc7134e27ddb3fd56847e27e1d937cd07b52de1"
+        },
+        {
+          "bytes": 36860,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/per_case_predictions.jsonl",
+          "sha256": "c128562e50165a43d7139c3c03a223e6aa18473c6e9bb425def84badab3b6425"
+        },
+        {
+          "bytes": 50763,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/reproducibility.json",
+          "sha256": "2dc6ff207048c2122607a7423cfc4cdcdd6cb76860c3925367fafe60a47a97ca"
+        },
+        {
+          "bytes": 14228,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/temporary_ti_results.json",
+          "sha256": "ff7ab663987430d23e57210365bf02f95b3947db6309002ca49f4259715b16d0"
+        },
+        {
+          "bytes": 20120,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/timing.json",
+          "sha256": "20d5db540e0ee815a7f06c6111e428c46dc8b548dc986cfd1217435a7035d70f"
+        },
+        {
+          "bytes": 4560,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/training_metrics.json",
+          "sha256": "e53bbc3aac982e3300c375d41a42c5927b909453e845f625a2397e7485ff8f7f"
+        },
+        {
+          "bytes": 3557,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/longest_common_subsequence/warnings.json",
+          "sha256": "28c8751c562a23a61105e3075404f4b60519b6b7de41323ec49d265003214d89"
+        },
+        {
+          "bytes": 66072,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/one_class_boundary_results.json",
+          "sha256": "12e9ce68c002ef1f3aacdc37b4602fda1f318b1cb9e71a9723d6d7767f5674fc"
+        },
+        {
+          "bytes": 75816,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/per_case_predictions.jsonl",
+          "sha256": "308f90674a9e843741e131b0060182a85ee0acb00facd36bb53688c4587d9806"
+        },
+        {
+          "bytes": 572,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/protocol_frozen.json",
+          "sha256": "6669fd8bc4a0b883f5721e3a04b7c168e57d6a9820c3df1680901434bca0a40f"
+        },
+        {
+          "bytes": 24321,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/report.md",
+          "sha256": "4e33cd6647c5ac2c43126675553b9611f06b105338d1dfa662bfd29fabb6126f"
+        },
+        {
+          "bytes": 156248,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/reproducibility.json",
+          "sha256": "09ae23fb0c89ebb9378a4930241224220701471fdae33720f3bcc099f211c700"
+        },
+        {
+          "bytes": 914,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/sources.json",
+          "sha256": "79409f0ba5b68436e090345ee95417e1134b44bed7ff3c900067688be7718d04"
+        },
+        {
+          "bytes": 461400,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/summary.json",
+          "sha256": "4a274f477c80bd2b9c683234efde5413dc65490cb28edc2b2c9a4273c00593ba"
+        },
+        {
+          "bytes": 45308,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/temporary_ti_results.json",
+          "sha256": "b3c3d73e3b0c6022d10945df838f59cac4ef07d73705be0a3945d17c30b25fec"
+        },
+        {
+          "bytes": 632,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/test_results.json",
+          "sha256": "4697bd7d95fcd6fd1c917c31ca0263f733dfd032a19750107a9662c54101287f"
+        },
+        {
+          "bytes": 64434,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/timing.json",
+          "sha256": "b6d99a0494f5c6f4b4f5f5ac5ad701ea0da3f1a9c197953adf8bc1c4bd602ca5"
+        },
+        {
+          "bytes": 15065,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/training_metrics.json",
+          "sha256": "3fc72b8aa4df2e95699bd566a581f0d5913017363d78ab81e93ca9f346cf8289"
+        },
+        {
+          "bytes": 11032,
+          "mode": 436,
+          "path": "results/raw/ngram_logistic_regression-development/warnings.json",
+          "sha256": "518322f4d06a5e5c16f1e070bea5929431ae66400e2f0df0595f3fd3216c7a11"
+        }
+      ],
+      "name": "ngram_logistic_regression-development",
+      "original_bytes": 5831093,
+      "path": "results/pilots/ngram_logistic_regression-development.tar.gz",
+      "sha256": "d2baee8d1df14aebc91fb12f83452378c865a239a7654e05e4f85c5577db8923"
+    },
+    {
+      "bytes": 626594,
+      "file_count": 123,
+      "members": [
+        {
+          "bytes": 759454,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/all_fit_records.json",
+          "sha256": "329405c229732ec4e30d334b63152e8aa3e9884deb2c2da550c4bfab927d67ad"
+        },
+        {
+          "bytes": 480705,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/arbitrary_tx_results.json",
+          "sha256": "238f58b329f90761088052ffab39a1935a7fd8456d9609047d324487d6797940"
+        },
+        {
+          "bytes": 14433,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/artifact_index.json",
+          "sha256": "d96b9d21cebcf577595d0107f319b24636427eb670db351f13e05fdb863e9dae"
+        },
+        {
+          "bytes": 369,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/artifact_verification.json",
+          "sha256": "1c161da7551284d2557e4b1320c526cecd3a99a4d25fad67bb5373ecaed46a48"
+        },
+        {
+          "bytes": 368,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/completion_status.json",
+          "sha256": "8e7d16024bc9bf10bf808d31e69ff714893d9ea4567b3e24446fa37bac9d6414"
+        },
+        {
+          "bytes": 3149,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/configuration.json",
+          "sha256": "0e14ada5db0029e4093c054c03796f31157282fd5b3498671aed0e5863cbdf5b"
+        },
+        {
+          "bytes": 1591254,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/direct_comparison.json",
+          "sha256": "fbdb6fdd7d98f44b6f544cb9c69b3fac0a8411ac68bf753c2f4e0b97c75f4419"
+        },
+        {
+          "bytes": 421078,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/feature_importance.json",
+          "sha256": "a783fd0a42dd2dfa340fba9ec520d00898f994da60272cf0f12d4c159427a51d"
+        },
+        {
+          "bytes": 77824,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/feature_size.json",
+          "sha256": "c1f76872084f3133eedb91c4f0263f578b2b358dcf85a628d2a471a78854eadc"
+        },
+        {
+          "bytes": 14299,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/held_out_metrics.json",
+          "sha256": "9956c26abc7e40896745011a324baa9b59f245a546d4f91ed168d7fe6c840248"
+        },
+        {
+          "bytes": 93674,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/integrity_before.json",
+          "sha256": "a4a86b42ba646d0d56c85d1f4121c774714a35a5c495db2165f4c6e8a92668ff"
+        },
+        {
+          "bytes": 1572,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/integrity_verification.json",
+          "sha256": "cd08cc47eeccc61d442f4501b167300971bed21e2a52e7d510812438fab9e208"
+        },
+        {
+          "bytes": 168039,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/all_fit_records.json",
+          "sha256": "91241c8af26484de7619485402624021878ae112f2b1ed9187e6c20d2438f8f0"
+        },
+        {
+          "bytes": 86621,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/arbitrary_tx_results.json",
+          "sha256": "b73f97719f5168a7cd47d11ae85771ef08581aa6fb450d4b51fa847261bb6204"
+        },
+        {
+          "bytes": 25959,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-1/metrics.json",
+          "sha256": "9c097e53323779497f0ae3c8bb647f31ede040aef9884951b90c69ba53aca585"
+        },
+        {
+          "bytes": 15240,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-1/training_cases.jsonl",
+          "sha256": "32751aa929fa7477ae5a04b2a6e04c95a83eee4db46005acb66f51bae2e58fd6"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-1/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 26285,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-1-2/metrics.json",
+          "sha256": "52fd3e410171a42554302912bfa55c2d95b0fd77a6746c5f15afea26ee0a62f1"
+        },
+        {
+          "bytes": 15300,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-1-2/training_cases.jsonl",
+          "sha256": "d8967572c0ecd8970b5d327fa3e4ad98268a3dc301b23e85693fd5fccc624b84"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-1-2/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 25994,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-1-3/metrics.json",
+          "sha256": "b18790e6d641cfe7ec37be395d1937e6329bb97d4546bdb25a44942be26e7735"
+        },
+        {
+          "bytes": 15300,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-1-3/training_cases.jsonl",
+          "sha256": "c5a3717246c756c3a53f5d41643baec7494fe14d0f819887de3c9691387e3f90"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-1-3/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 26230,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-2/metrics.json",
+          "sha256": "f91db33416af6095df25657f1573f6108c56aec9aecc37af70a97d8e8767e85a"
+        },
+        {
+          "bytes": 15241,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-2/training_cases.jsonl",
+          "sha256": "0c10498ef3c1ce7eb36e513bbb367c6bf734158aeb82dd489504a7fc6593d1a3"
+        },
+        {
+          "bytes": 507,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-2/training_misclassified.jsonl",
+          "sha256": "75c5a28db898c1f61f7b28dfdd4115cfc30316232f99b10beb67c661771523fd"
+        },
+        {
+          "bytes": 26042,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-3/metrics.json",
+          "sha256": "77018de9b68383fd397c7154a72b559af8f41377ff9e2e9a82d9651525e2f5b7"
+        },
+        {
+          "bytes": 15241,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-3/training_cases.jsonl",
+          "sha256": "5515a384abe35ec5bd6323677a5f41a9e51c0cb8521ac9103a7735e308cdc1fb"
+        },
+        {
+          "bytes": 507,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/char-3/training_misclassified.jsonl",
+          "sha256": "4946cc18ef661f30ad1cc8f8567e774cbe0258608ac86989965218493fb13d6c"
+        },
+        {
+          "bytes": 3853,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/data_identity.json",
+          "sha256": "a58a18ef7157b0b50faa64f8b4c3b5853f9965220ae033307a9049d3ba58bdd2"
+        },
+        {
+          "bytes": 364884,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/direct_comparison.json",
+          "sha256": "eba8661cddd153850d1b54abba3c5697b6001746b86f7afed83f17dcceea209e"
+        },
+        {
+          "bytes": 63219,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/feature_importance.json",
+          "sha256": "2945af918f7e31066670ec6c66c90cac5f0db1ad308ef83e0c7187f58b9ce615"
+        },
+        {
+          "bytes": 22728,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/feature_size.json",
+          "sha256": "0fa2ca23a1487f4421ccdb62afeeaecec33ecd7b285be6e57dd8b0d0cddc1b3a"
+        },
+        {
+          "bytes": 4182,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/held_out_metrics.json",
+          "sha256": "0b0e41babca086b3ccb706c9bb08a3440698bc7d1dc82e1593521789befab252"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/known_false_pass_results.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 158753,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/metrics.json",
+          "sha256": "f15c17bcb9913cd8df163fd869a7103e894e23f8e50a84d308e7473bd3690edc"
+        },
+        {
+          "bytes": 41544,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/one_class_results.json",
+          "sha256": "6de910c3cdd85df21e52f8e45f51dcc03210fa16b9a865340c14de5c37890679"
+        },
+        {
+          "bytes": 9709,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/per_case_predictions.jsonl",
+          "sha256": "1cf7f1cbe568bf1378cb5155bdeb61c086af6dc81aca15c16a35efa9880d2d6b"
+        },
+        {
+          "bytes": 20974,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/reproducibility.json",
+          "sha256": "71586db70eaf176a313739dbf0e90d0cceb464df998d96f59a5e0460d061533f"
+        },
+        {
+          "bytes": 11799,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/temporary_ti_results.json",
+          "sha256": "e75bd4c2d69b1ca8c85df2387fa9c26fe9d5ea34c4431418855f544b5ee89402"
+        },
+        {
+          "bytes": 28931,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/timing.json",
+          "sha256": "59e1418fbfa5c03f38a86bb0c8170fb5e684bdb124898c6b39ff3a19d2a989e2"
+        },
+        {
+          "bytes": 4242,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/training_metrics.json",
+          "sha256": "c7f59fb0971e3e940309bdcf8d178e7a598e219627bccecab32970e82790b072"
+        },
+        {
+          "bytes": 14792,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/tree_complexity.json",
+          "sha256": "dbe5b12b6045a4650339837711b78d2baf218d9c926bfd7f43ee939bd5d1ad61"
+        },
+        {
+          "bytes": 3,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/is_valid_parenthesization/warnings.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        {
+          "bytes": 64111,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/known_false_pass_results.jsonl",
+          "sha256": "edd0ec4d148fef1fac385f5c5d679f713fea8a04f5fee9ddc907928e366f5af0"
+        },
+        {
+          "bytes": 285888,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/all_fit_records.json",
+          "sha256": "9e5e6058c5760939ec1b51a83a1b714c645bde451562cd39c68d229e65b6d169"
+        },
+        {
+          "bytes": 192961,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/arbitrary_tx_results.json",
+          "sha256": "66af35411d8915c2d5c84fd6b5c620229080d5a79d06d48dd08d2ce9df966f86"
+        },
+        {
+          "bytes": 52731,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-1/metrics.json",
+          "sha256": "a2585d26748c58cd42999409590c4acfee9b44ea766c86797228d6746f56d1a5"
+        },
+        {
+          "bytes": 81749,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-1/training_cases.jsonl",
+          "sha256": "b6129710be5167ebff48aceeb61c940c2d6ece3375fb87422f5ac403747a167f"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-1/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 52800,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-1-2/metrics.json",
+          "sha256": "1b6497749644db615c7c6cbcbaa68a2ed1df20ef47dffb5d8c6a9627a98c4c47"
+        },
+        {
+          "bytes": 82083,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-1-2/training_cases.jsonl",
+          "sha256": "6939857d5388611fab986fdc640a93151cabbe7fca756e5b4742366f67030c16"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-1-2/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 53135,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-1-3/metrics.json",
+          "sha256": "920d24be0f6cd0d09c34b76a214123b8d4fbe1b573fcf1546df11510d7e8db8c"
+        },
+        {
+          "bytes": 82083,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-1-3/training_cases.jsonl",
+          "sha256": "43f640c44769d93019386f0a34305344100331af2febfd527808ffe7e39769ca"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-1-3/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 53683,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-2/metrics.json",
+          "sha256": "ceb0de34135668adf8bd2d78ac98e51415eb306db81b0e237dcf2173dc4ac444"
+        },
+        {
+          "bytes": 81749,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-2/training_cases.jsonl",
+          "sha256": "733e8305242d1aad3d5ea6f4e7ffa35c4be122bb05254c4811791873f9b58d06"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-2/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 53909,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-3/metrics.json",
+          "sha256": "d98499bf57e1ec0c95f5b3e151aa959d310e9784b2f9acbb819b0bd30928ab6e"
+        },
+        {
+          "bytes": 81749,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-3/training_cases.jsonl",
+          "sha256": "e3600b806e86769e30e7c40ef094b4031c590da52a8e31bf29f636a234a62fff"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/char-3/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 3645,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/data_identity.json",
+          "sha256": "8123ea29698a2324fdd9affded46b17140d239818436e3b1c546a32ab72fdd74"
+        },
+        {
+          "bytes": 600808,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/direct_comparison.json",
+          "sha256": "39377011bb9cd0242b66029bbd960d425da93aebb3a7acd39c5cb30538b03435"
+        },
+        {
+          "bytes": 179800,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/feature_importance.json",
+          "sha256": "4e15b8b1bd4ffc7d248c87b2257c7e20eb5a9676f7a137f2dbc8383a8ba3cb69"
+        },
+        {
+          "bytes": 23840,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/feature_size.json",
+          "sha256": "c82de8fe52c704febca20f05e19af7c11379d1bf959513581c541d742e2a7eff"
+        },
+        {
+          "bytes": 4217,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/held_out_metrics.json",
+          "sha256": "20b486706e4082d40158fa9f970e033d325fbfb6e6eb8f04ff9f980eefdfd6e9"
+        },
+        {
+          "bytes": 44260,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/known_false_pass_results.jsonl",
+          "sha256": "c42ff1d44723f679c7fa23d0eb01482cd323694a3bfe828e64d027eb2d498a8f"
+        },
+        {
+          "bytes": 331923,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/metrics.json",
+          "sha256": "d35dc8dc7964583deee59f748b419d74e487773d3a4e0d037f888d6273ffd831"
+        },
+        {
+          "bytes": 146866,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/one_class_results.json",
+          "sha256": "3b562a57c7dbf1b3879d7fd2e2c9f986f3324a03e19d1fe9c6af0aa3b72ac1a8"
+        },
+        {
+          "bytes": 38129,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/per_case_predictions.jsonl",
+          "sha256": "52754eda84897ac2a26e5fc4c2ed0542d1a830061ad3f3e923014b959b048990"
+        },
+        {
+          "bytes": 73340,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/reproducibility.json",
+          "sha256": "10cdcf95bb552ee812589cb8f3dbcfb1a300891ee343b7438569bc0fe21efadb"
+        },
+        {
+          "bytes": 11987,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/temporary_ti_results.json",
+          "sha256": "86248e1f90755f387010930c2f9f65e400afeac30513cec88a331a5b41d96fca"
+        },
+        {
+          "bytes": 28575,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/timing.json",
+          "sha256": "90d5148d56def49927215c073630036d43bb7902c335faa06df6e581907b1fe0"
+        },
+        {
+          "bytes": 4177,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/training_metrics.json",
+          "sha256": "a296356252a3e3052e176cbae30ab120d56aefe6445c172b57858dc898b7eaed"
+        },
+        {
+          "bytes": 14195,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/tree_complexity.json",
+          "sha256": "3c26be4f6e30c3bd324d63df2ce53ecca8645c3b6538de3c9abd52f4ef4b18d8"
+        },
+        {
+          "bytes": 3,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/lcs_length/warnings.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        {
+          "bytes": 253086,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/all_fit_records.json",
+          "sha256": "444888f56b7363fd6df265c21adc480b443242a72ca0b50c3a91e9c2a646597c"
+        },
+        {
+          "bytes": 148782,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/arbitrary_tx_results.json",
+          "sha256": "b089784751f47e3fc4702cb6a9be98b1f615724963a5a86b8c6d395fd04ec454"
+        },
+        {
+          "bytes": 41796,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-1/metrics.json",
+          "sha256": "357297ade1addfb5b3a36b656a60bc661236e8d7969fa4a55fee1b3ac324d851"
+        },
+        {
+          "bytes": 54290,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-1/training_cases.jsonl",
+          "sha256": "8d6047bead27ae0ce44d6d90058dea704c0ac672cba2709efeaa517b24a51c83"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-1/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 41510,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-1-2/metrics.json",
+          "sha256": "171941adb807c7e2dd4e009fa127bea6031be2c47fad7dc9bf51c1db3c274997"
+        },
+        {
+          "bytes": 54498,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-1-2/training_cases.jsonl",
+          "sha256": "18988afa071501c7b940ff817e21d21c97f831dc9b12edac94a00b10c64ce1b6"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-1-2/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 41635,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-1-3/metrics.json",
+          "sha256": "cc6ed1cc55a293ff8388f47ea92fcef9f54b368891099b1940bfccfd867eb347"
+        },
+        {
+          "bytes": 54498,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-1-3/training_cases.jsonl",
+          "sha256": "7f55b0c7a023f883f07c9c79e76a31aebc87635d2ae01e051a4a15f712da3e6f"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-1-3/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 42635,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-2/metrics.json",
+          "sha256": "6cf961de69346cd9566f25863801c8c6d88ca79d9f6f673c1e353a325e2a4df6"
+        },
+        {
+          "bytes": 54290,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-2/training_cases.jsonl",
+          "sha256": "bcb538854499ad91e6a1b40d3715030eb6bce0ee6ce4b03b8f41c5ef8c149181"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-2/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 43802,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-3/metrics.json",
+          "sha256": "c23994e7c68b1f9de4a15c639755d4cfd783383e54abe52ca7f6edb73d4a9193"
+        },
+        {
+          "bytes": 54290,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-3/training_cases.jsonl",
+          "sha256": "7d71790e4296485fb8aa15b3887006b923ddfbd045ca52d6e0110c307ed77c05"
+        },
+        {
+          "bytes": 0,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/char-3/training_misclassified.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 3893,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/data_identity.json",
+          "sha256": "781e69432c1e3c72a707261375b6b06dc51696c1ed0716b6cb4f3c4799c0526f"
+        },
+        {
+          "bytes": 507293,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/direct_comparison.json",
+          "sha256": "5c7c6081af6d698f6da4054e96aa42839715e1a6244c7d95fb087c629900ca6c"
+        },
+        {
+          "bytes": 146238,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/feature_importance.json",
+          "sha256": "574f077d87b220390d58ead8453e97dcdbbbe67c7d35ffa4b8306c74a0d019de"
+        },
+        {
+          "bytes": 24675,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/feature_size.json",
+          "sha256": "ed0e53714e1577af789e682e24043bff593b47b176cc313bd34767f5f18eb7ba"
+        },
+        {
+          "bytes": 4399,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/held_out_metrics.json",
+          "sha256": "d2565b0e3dfaa79774b4667a0c185317c0fcca4a3de45684b9ba432bd4c1f7c7"
+        },
+        {
+          "bytes": 19851,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/known_false_pass_results.jsonl",
+          "sha256": "4d08d8abd28ababcaabf9459a7678d27b4537edf8bb4ac99948937d2599646f6"
+        },
+        {
+          "bytes": 261397,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/metrics.json",
+          "sha256": "434b4ab3854bf485a1f8e279b14e79093f1142e4fad769c0c0968f5b236fc610"
+        },
+        {
+          "bytes": 102221,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/one_class_results.json",
+          "sha256": "eb1395810bfd217aa03a8902ff8002921e63e02c73d0b7bd2e85a2e00682f9df"
+        },
+        {
+          "bytes": 44939,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/per_case_predictions.jsonl",
+          "sha256": "c81430f0d3d563d051868a11f0c539c1848b0f09ab8ba5a190f5c55c59b99158"
+        },
+        {
+          "bytes": 52838,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/reproducibility.json",
+          "sha256": "08138e1ff839e5a85dac3a614d0ea6e0756e7e8e7c756a5a615b6cd5fb06a247"
+        },
+        {
+          "bytes": 12134,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/temporary_ti_results.json",
+          "sha256": "8f760a4c79b079d4dcf1238ddc57a6a52a68048197df1d37964256f9a9bba25e"
+        },
+        {
+          "bytes": 28719,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/timing.json",
+          "sha256": "7041452630d67084ecdf3f42c5d8942e8b8bb4e7c2a5db3781a0bf10d073b075"
+        },
+        {
+          "bytes": 4152,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/training_metrics.json",
+          "sha256": "f21cec59890011f508a70fc31c6dd8bce21754d1d25f6a821053288afc4b332a"
+        },
+        {
+          "bytes": 15022,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/tree_complexity.json",
+          "sha256": "56fd90795b5168159b4716b0cc8e1bdfcb7f056443f5ffe32d4c172cb32571b9"
+        },
+        {
+          "bytes": 3,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/longest_common_subsequence/warnings.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        {
+          "bytes": 333062,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/one_class_results.json",
+          "sha256": "ad74f09daa64754625e3bd7a2442fe7958427f445238ced023015cbbd7f11ace"
+        },
+        {
+          "bytes": 92777,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/per_case_predictions.jsonl",
+          "sha256": "9185ac65481d998d0584d9b82411214b1a4fbdb4d5d18e22862a682a7ed548eb"
+        },
+        {
+          "bytes": 863,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/protocol_frozen.json",
+          "sha256": "05ff549d36585d586eea5b74b9e5c9d96733e67692ca3d5b6bbebb11160d3c62"
+        },
+        {
+          "bytes": 29792,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/report.md",
+          "sha256": "1bf53fbfaf362705fb861915b1e3ee01bb86f29796e229a038bc0c9aee38e944"
+        },
+        {
+          "bytes": 162743,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/reproducibility.json",
+          "sha256": "b8b3232ac458a773828eee329d056895474100cfb9fc29d2ffac1fc077be87b5"
+        },
+        {
+          "bytes": 914,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/sources.json",
+          "sha256": "79409f0ba5b68436e090345ee95417e1134b44bed7ff3c900067688be7718d04"
+        },
+        {
+          "bytes": 883561,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/summary.json",
+          "sha256": "84f3bc25aff8fedddeb060d5b8a41b51ad3a065abcdad160774cddf802674798"
+        },
+        {
+          "bytes": 38581,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/temporary_ti_results.json",
+          "sha256": "196dca74e231e04e13b07f65d059c3511d1fa1145bcc95c619678b7227563f99"
+        },
+        {
+          "bytes": 703,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/test_results.json",
+          "sha256": "d9824db747fcc5ffe2bbdec72a2e655828aa8dbc72279abd777d43fabda8f5e8"
+        },
+        {
+          "bytes": 91926,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/timing.json",
+          "sha256": "ff2c147c582e62687f7e292624f8936c67e6f28775e3a49e115348e12237ec56"
+        },
+        {
+          "bytes": 14072,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/training_metrics.json",
+          "sha256": "73cc1ec5b885de507bd07a7e91c61c89ad40e12d239042089d96664b8fe80b77"
+        },
+        {
+          "bytes": 47730,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/tree_complexity.json",
+          "sha256": "400939f8238debbd6ff9eb301acf6b2ebb40b0d2cd2fd7f49a36da075eb67bf6"
+        },
+        {
+          "bytes": 1940,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/tree_source_investigation.json",
+          "sha256": "44b971917a71db098d4d48bfa00e346b68707fb0b51e817f1582053788935e3d"
+        },
+        {
+          "bytes": 94,
+          "mode": 436,
+          "path": "results/raw/ngram_decision_tree-development/warnings.json",
+          "sha256": "dbe979810601fc9d194e7071431ef9aaeb8d3a829ed343941774e5ba4d2de296"
+        }
+      ],
+      "name": "ngram_decision_tree-development",
+      "original_bytes": 11206338,
+      "path": "results/pilots/ngram_decision_tree-development.tar.gz",
+      "sha256": "774b248841c25f3be8e94916220880d019b670bafe82fe5ed82912b413ceb4bc"
+    }
+  ],
+  "public_release_approved": false,
+  "review_required_excluded": [
+    "BG mixed staging outputs; verified directory absent",
+    "EDSM recorded historical evaluator/learner source incomplete"
+  ],
+  "scope": "456 published original-byte members in four collections. The SVM public-v1 derivative intentionally excludes four non-experimental text documents; its unchanged historical artifact_index.json may name excluded documents. Original complete bundles are privately preserved. No scientific observations filtered."
+}

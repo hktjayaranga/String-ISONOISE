@@ -1,0 +1,57 @@
+% Table fragments; require \usepackage{booktabs,graphicx}. Units and denominators match PUBLICATION_TABLES.md.
+\begin{table}[tbp]
+\centering
+\small
+\caption{Run-level oracle effectiveness on the fixed IVP validation population.}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllll}
+\toprule
+Arm & Verified / attempted & Accuracy \%: mean $\pm$ SD & FAIL recall \%: mean $\pm$ SD & FAIL precision \% (defined n) & FAIL F1 \% (defined n) \\
+\midrule
+CLEAN & 30/30 & 80.83 $\pm$ 16.52 & 20.00 $\pm$ 33.73 & 13.85 $\pm$ 0.00 (n=8) & 23.38 $\pm$ 0.00 (n=8) \\
+5\% noise & 30/30 & 79.61 $\pm$ 17.11 & 22.50 $\pm$ 34.96 & 13.85 $\pm$ 0.00 (n=9) & 23.38 $\pm$ 0.00 (n=9) \\
+10\% noise & 29/30 & 69.91 $\pm$ 29.96 & 32.04 $\pm$ 42.36 & 11.92 $\pm$ 2.24 (n=11) & 20.68 $\pm$ 3.13 (n=11) \\
+20\% noise & 29/30 & 69.41 $\pm$ 31.59 & 28.02 $\pm$ 41.38 & 10.08 $\pm$ 2.56 (n=10) & 17.79 $\pm$ 4.23 (n=10) \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Mean $\pm$ sample SD across verified runs. Accuracy and recall use all verified runs; precision/F1 use only the reported defined subset. Undefined values are not imputed as zero.\end{minipage}
+\end{table}
+
+\begin{table}[tbp]
+\centering
+\small
+\caption{Paired noisy-minus-CLEAN accuracy differences; all-30 missing-pair bounds are not confidence intervals.}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+Noise & Complete / intended & Mean delta pp & SD pp & Median pp & Range pp & All-30 mean bounds pp \\
+\midrule
+5\% noise & 30/30 & -1.224 & 6.704 & 0.000 & [-36.719, 0.000] & [-1.224, -1.224] \\
+10\% noise & 29/30 & -10.587 & 27.765 & 0.000 & [-81.250, 36.719] & [-13.568, -6.901] \\
+20\% noise & 29/30 & -11.086 & 33.257 & 0.000 & [-81.250, 36.719] & [-14.049, -7.383] \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Differences and SD are in percentage points. Missing-pair bounds retain all 30 intended pairs and use the precommitted [-1,1] accuracy-difference range; they are not confidence intervals.\end{minipage}
+\end{table}
+
+\begin{table}[tbp]
+\centering
+\small
+\caption{Online-label and runtime diagnostics across all attempted worker logs.}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllll}
+\toprule
+Arm & Realized noise \%: mean $\pm$ SD & Flips/eligible & Logical queries: mean $\pm$ SD & Physical executions: mean $\pm$ SD & Worker seconds: mean $\pm$ SD \\
+\midrule
+CLEAN & 0.00 $\pm$ 0.00 & 0/889 & 31.47 $\pm$ 2.52 & 65.27 $\pm$ 2.49 & 4.92 $\pm$ 0.61 \\
+5\% noise & 4.74 $\pm$ 3.80 & 43/910 & 32.57 $\pm$ 6.08 & 66.67 $\pm$ 9.50 & 4.99 $\pm$ 0.72 \\
+10\% noise & 10.52 $\pm$ 5.71 & 106/1020 & 36.57 $\pm$ 12.23 & 74.00 $\pm$ 21.97 & 5.47 $\pm$ 1.75 \\
+20\% noise & 18.05 $\pm$ 6.53 & 182/1026 & 37.23 $\pm$ 11.16 & 74.40 $\pm$ 19.37 & 5.53 $\pm$ 1.43 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize All 30 complete worker logs per arm, including the two post-learning failures. Physical executions count buggy/reference roles. Worker time excludes evaluation, independent verification and controller overhead.\end{minipage}
+\end{table}
+

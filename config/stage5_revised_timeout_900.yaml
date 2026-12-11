@@ -1,0 +1,9 @@
+# Timeout-only preparation. This is not an executable or approved pilot protocol.
+status: timeout_only_pending_revised_protocol
+historical_config: config/pilot.yaml
+subjects: config/subjects_stage5_g2f600_pilot.yaml
+output: results/stage5/g2f600/revised-pilot-experiment
+timeout_seconds: 900
+oracle_execution_timeout_seconds: 2
+c_kill_grace_seconds: 2
+execution_identity: stage5-revised-timeout-900-v1

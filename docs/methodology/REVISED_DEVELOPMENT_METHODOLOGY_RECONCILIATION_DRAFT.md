@@ -1,0 +1,38 @@
+# DRAFT — revised Stage 5 development methodology reconciliation
+
+**Status:** DRAFT for researcher review; no approval, protocol freeze, or execution authority is created by this document. This is an additive account of the completed *development* campaign. Preserve the original [algorithm-design LaTeX](STRING_ISONOISE_UNCAPPED.tex) and its PDF unchanged.
+
+## Historical identity and interpretation
+
+The original `STRING_ISONOISE_UNCAPPED.tex` has SHA-256 `669edc9a21ec08690a89fa4cf169b61bc098d1674e6fc6bb0cb844dc26f86a11`; its PDF has SHA-256 `0694d78fd3e93f8b50e767900b2358578984c5c60b0ac07999726a771d034954`. Both are recorded in `results/stage5/g2f600/uncapped-pilot-preparation/tooling-receipt.json` (SHA-256 `aaf2fc1c4c30c1e7b6df87bbf529dd6f8f3206182baeec3fa50afa10ea42b482`). The historical workflow verifies those hashes. Later approval of a revised development campaign did not rewrite that historical document or its receipt. The current scientific `source_identity()` hashes Python files under `src/string_isonoise`, not this LaTeX document.
+
+## Algorithm statements that remain valid
+
+The original LaTeX §§ “Notation and Symbols,” “Algorithm 1,” “Algorithm 2,” “String-Neighbour Generation,” and “Feature-Based Detection-Oracle Operations” remain the algorithm specification implemented by `src/string_isonoise/core/`:
+
+- The fixed labelled input set and protected trusted initial failing input `f` and stored input serializing to `fmin`; corruption and suspiciousness exclude those protected inputs. Grammar2Fix learning provenance is retained separately from detection features.
+- The query-free detection oracle uses raw character 1–2 gram counts plus component and serialized lengths, with the frozen Decision Tree configuration and fresh training-set-only vocabulary. `O_D`, `O_N`, and `O_T` are detection oracles; `O_G` denotes the separate complete Grammar2Fix oracle.
+- `N` usable string neighbours per target, Delete/Insert/Shuffle mutation, the 64-character insertion alphabet, 1–19 stacked operations per component, at most 1,000 attempts per neighbour, and explicit mutation-exhaustion failure. Suspiciousness is strictly `d(t) > D`; equal scores use serialized-input lexical order.
+- The verified-label cache prevents duplicate trusted calls. `Q_R` counts actual new trusted relabelling calls, without a scientific query cap. RND samples distinct eligible inputs from the same noisy suite using an independent reproducible stream and matches actual SISON `Q_R`; zero SISON queries imply zero RND queries. FULL is a clean-label reference, not zero human effort.
+- NC, RND, SISON, and FULL use the same fixed input set and the same detection learner. Detection ground truth is withheld from suspiciousness and model fitting. Primary recovery metrics evaluate a rebuilt **feature-based detection oracle** on held-out labels. They do not measure complete Grammar2Fix grammar or DFA recovery. RQ1's full Grammar2Fix noise-impact experiment and the optional full-oracle evidence-replay study remain separate; this development campaign did not authorize them.
+
+These claims are supported by `src/string_isonoise/core/{algorithm,disagreement,mutation,detection_oracle,trusted_set}.py`, `src/string_isonoise/experiment/{runner,noise_injection,random_relabelling,no_correction,full_relabelling}.py`, and `src/string_isonoise/evaluation/{detection_metrics,recovery_metrics,query_metrics}.py`. This reconciliation changes none of those implementations.
+
+## Superseded paragraph in the historical document
+
+Line 35 of the original LaTeX describes the **historical 600-second development pilot**. The following later decisions govern the separately identified, completed revised development campaign only:
+
+| Historical line-35 statement | Later approved revised-development rule | Supporting frozen evidence |
+|---|---|---|
+| Whole unit limited to 600 seconds | Whole unit limited to **900 seconds**. C executable remains at 2 seconds with 2-second termination grace. Revised live C calls use the approved GNU executable; historical C training evidence retains its genuine uutils watchdog provenance. | `config/stage5_revised_benchmark_timeout_900.yaml` SHA-256 `642cb6cbfc5196047551e4a20d03102bb53924256212ec4e649a47984455b8c8`; P2 approval SHA-256 `f180752652f128e4a89f77d90ec964f8cfe9f3df3fa53e496372c58042e54b7a`. |
+| Any unsuccessful one of 108 units excludes an N/D pair | At least `ceil(0.90 × 108) = 98` verified completed units **per candidate**, with at least one completion in every subject/requested-rate group. The intersection of exact completed cases across *all eligible* candidates must include at least 98 cases and all **36** groups. Otherwise the primary selection is inconclusive. Unsuccessful units are separately classified, never imputed as zero F1. | `config/stage5_revised_selection_policy.yaml` SHA-256 `357374fddaa7540247d2bdac338da0eb84e563eda08c6231f8c3cb5b02c8ead1`; P1 approval SHA-256 `edbe17e6edb820c7d78f9d37de2dd24f62b584ff1a0c186efe944b64d634ad58`; `docs/STAGE5_REVISED_PARAMETER_SELECTION_POLICY.md`. |
+| Mean detection F1 over fully successful pairs | On the identical matched common cases, average each metric across seeds within requested rate, then requested rates equally within subject, then the 12 development subjects equally. This balanced F1 is not recomputed from mean precision and recall. | Same P1 policy and independent selection auditor `tools/stage5/audit_revised_selection.py`. |
+| Candidates within 0.01 of best F1 use fewer mean actual SISON queries; unresolved ties go to researcher | The **0.01 absolute F1 near-tie threshold** and actual trusted-query secondary criterion remain. Queries use the same seed → requested-rate → subject weighting as F1. Exact unresolved query ties are inconclusive. | Same P1 policy and `tools/stage5/revised_selection.py`. |
+
+The 25 N/D candidates, 12 development subjects, requested rates 0.05/0.10/0.20, seeds 101/202/303, 108 cases per candidate, 2,700 planned units, and union-of-suspicious detection set remain the development design. The revised preparation freeze is SHA-256 `0ad9776569eca72788c585708409f6b01720fd680f735c52674e93a0a4eb1ba0`; its combined approval is SHA-256 `02e70520523deb0d5e073a23388939d4ce68d622a82c539502f76760074b8809`. The revised scientific source identity is `a14e42ca6dffc19abd9e537642ba1c6daa6fb99fea24b66aa14824e9a170567d`.
+
+## Completed development decision and boundary
+
+The completed 2,700-unit scientific audit (SHA-256 `94235cd21edf5aa2fe07aff347336b565172c31e1460e9cdb6aafbb71fa829f8`) and independently audited selection report (SHA-256 `030dfa79f9bd9ba15c80d76ae0851d46bd646b77ace22b7c60e6a59620c704db`) led to **N=30, D=22** under the approved primary policy. The development-only parameter freeze, SHA-256 `a86b93ad058f921ac76dd5180d1427239eecdceefd0d67f60a1288eba465dc55`, records balanced detection F1 `0.6358534676065858` and balanced actual SISON trusted-query mean `6.138888888888889`; researcher freeze approval SHA-256 is `63c86081d0f85e2738f404987f38b5d789ae3e4940834bd47136d30d1046f616`.
+
+Interpretation cautions remain: 24 zero-detection-F1 selected units; five SISON one-class recovery collapses; related IntroClass subjects with identical F1 vectors; five checksum subjects with collapsed realized rates; and a supplementary family-weighted preference for N=10/D=7. The approved equal-subject primary decision remains N=30/D=22. These are **development-selected parameters**, not results validated on the 44 reserved-final subjects. Neither the development freeze nor this draft authorizes reserved-final execution, RQ1, or the optional complete Grammar2Fix recovery study.

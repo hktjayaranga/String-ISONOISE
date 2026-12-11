@@ -1,0 +1,18 @@
+# Wiring demonstration only. These small N/D values are NOT approved research parameters.
+ND_candidates: [[2, 0]]
+seeds: [17]
+noise_rates: [0.05, 0.10, 0.20]
+clean_acceptance: {policy: noncollapse_only}
+predicted_set: confirmed_corrections
+selection: {metric: f1, aggregation: mean, effective_tie_tolerance: 0.0}
+output: ${C_SMOKE_OUTPUT}
+noise_manifests: ${C_SMOKE_OUTPUT}/noise
+oracle_execution_timeout_seconds: 2
+timeout_seconds: 180
+rq1:
+  online_sampling: bernoulli_first_unique_learning_input_cached
+  seeds: [17]
+  rates: [0.10]
+  timeout_seconds: 180
+  oracle_execution_timeout_seconds: 2
+  output: ${C_SMOKE_OUTPUT}/rq1

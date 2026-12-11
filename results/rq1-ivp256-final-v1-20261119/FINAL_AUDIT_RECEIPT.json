@@ -1,0 +1,35 @@
+{
+  "completed_at_utc": "2026-11-19T08:05:28.207826+00:00",
+  "consumed_namespace_guard": "EXPECTED_REFUSAL_REPRODUCED_READ_ONLY",
+  "controller_service_and_session": "SUCCESS_VERIFIED",
+  "counts": {
+    "attempted": 120,
+    "complete_pairs": 88,
+    "failures": 2,
+    "intended": 120,
+    "intended_pairs": 90,
+    "stranded": 0,
+    "unattempted": 0,
+    "verified": 118
+  },
+  "dissertation_ready": "YES_WITH_EXPLICIT_ONE_SUBJECT_SCOPE_AND_REPORTED_LIMITATIONS",
+  "existing_input_files_rehashed_unchanged": 43035,
+  "failed_statuses_preserved": true,
+  "final_checkpoint_sha256": "16c78df5687a27ba5b929112f0b4b2641ab202e143a029bc08b11afe7e97eb6d",
+  "independent_metric_and_pair_recomputation": "PASS",
+  "independent_read_only_verifiers": "PASS",
+  "learning_or_subject_program_executions_during_audit": 0,
+  "native_code_source_data_approvals_and_historical_records_unchanged": true,
+  "original_checkpoint_sha256": "5e9aac236a5713966e0b8d07851922806f55c32e67328183ef9eb41e38446440",
+  "pdf_visual_inspection": {
+    "all_pages_reviewed": true,
+    "embedded_fonts": true,
+    "overlap_or_clipping": false,
+    "pages": 8,
+    "tables_and_figures_legible": true
+  },
+  "reported_later_workflow_exact_transcript": "UNAVAILABLE_NOT_INFERRED",
+  "scientific_integrity_blockers": [],
+  "status": "RQ1_FINAL_EVIDENCE_AUDITED",
+  "tests_rerun": 0
+}

@@ -1,0 +1,2234 @@
+{
+  "audit_method": "Independent stdlib receipt/artifact hashing and set arithmetic; no revised selector/auditor imports; saved scientific audit is cross-checked, not rerun",
+  "common_case_count": 98,
+  "common_cases": [
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "codeflaws:281-A-bug-18132658-18132720"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "codeflaws:281-A-bug-18132658-18132720"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "codeflaws:281-A-bug-18132658-18132720"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "codeflaws:281-A-bug-18132658-18132720"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "codeflaws:281-A-bug-18132658-18132720"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "codeflaws:281-A-bug-18132658-18132720"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "codeflaws:281-A-bug-18132658-18132720"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "codeflaws:281-A-bug-18132658-18132720"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "codeflaws:281-A-bug-18132658-18132720"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "codeflaws:41-C-bug-10643130-10643148"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "codeflaws:41-C-bug-10643130-10643148"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "codeflaws:41-C-bug-10643130-10643148"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "codeflaws:41-C-bug-10643130-10643148"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "codeflaws:41-C-bug-10643130-10643148"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "codeflaws:41-C-bug-10643130-10643148"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "codeflaws:41-C-bug-10643130-10643148"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/010"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/010"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/010"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/010"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/010"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/010"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/010"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/010"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/010"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/011"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/011"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/011"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/011"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/011"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/011"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/011"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/011"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/011"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/013"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/013"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/013"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/013"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/013"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/013"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/013"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/013"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "introclass:checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/013"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/001"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/001"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/001"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/001"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/001"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/001"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/001"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/001"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/001"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/002"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/002"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/002"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/002"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/002"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/002"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/002"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/002"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "introclass:checksum/d5cc7acaad4f01271abd8e5e7aecd52ad0fd82b2ea0c14dec8df934c2339b522dd2ed9549605a6405048bcbd89256e7ec818001899fecaa1ec147265783608f9/002"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/001"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/001"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/001"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/001"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/001"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/001"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/001"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/001"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/001"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/002"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/002"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/002"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/002"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/002"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/002"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/002"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/002"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "introclass:syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/002"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "quixbugs:lcs_length"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "quixbugs:lcs_length"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "quixbugs:lcs_length"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "quixbugs:lcs_length"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "quixbugs:lcs_length"
+    },
+    {
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "quixbugs:lcs_length"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "quixbugs:longest_common_subsequence"
+    },
+    {
+      "requested_noise_rate": 0.05,
+      "seed": 202,
+      "subject": "quixbugs:longest_common_subsequence"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "quixbugs:longest_common_subsequence"
+    },
+    {
+      "requested_noise_rate": 0.1,
+      "seed": 202,
+      "subject": "quixbugs:longest_common_subsequence"
+    }
+  ],
+  "common_groups": 35,
+  "common_missing_cases": [
+    {
+      "blockers": [
+        {
+          "D": 29,
+          "N": 30,
+          "outcome": "timeout"
+        }
+      ],
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "codeflaws:41-C-bug-10643130-10643148"
+    },
+    {
+      "blockers": [
+        {
+          "D": 29,
+          "N": 30,
+          "outcome": "timeout"
+        }
+      ],
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "codeflaws:41-C-bug-10643130-10643148"
+    },
+    {
+      "blockers": [
+        {
+          "D": 29,
+          "N": 30,
+          "outcome": "OracleExecutionTimeout"
+        }
+      ],
+      "requested_noise_rate": 0.05,
+      "seed": 101,
+      "subject": "quixbugs:lcs_length"
+    },
+    {
+      "blockers": [
+        {
+          "D": 29,
+          "N": 30,
+          "outcome": "OracleExecutionTimeout"
+        }
+      ],
+      "requested_noise_rate": 0.1,
+      "seed": 101,
+      "subject": "quixbugs:lcs_length"
+    },
+    {
+      "blockers": [
+        {
+          "D": 24,
+          "N": 25,
+          "outcome": "timeout"
+        },
+        {
+          "D": 29,
+          "N": 30,
+          "outcome": "timeout"
+        }
+      ],
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "quixbugs:lcs_length"
+    },
+    {
+      "blockers": [
+        {
+          "D": 2,
+          "N": 10,
+          "outcome": "OracleExecutionTimeout"
+        },
+        {
+          "D": 7,
+          "N": 10,
+          "outcome": "OracleExecutionTimeout"
+        }
+      ],
+      "requested_noise_rate": 0.05,
+      "seed": 303,
+      "subject": "quixbugs:longest_common_subsequence"
+    },
+    {
+      "blockers": [
+        {
+          "D": 2,
+          "N": 10,
+          "outcome": "OracleExecutionTimeout"
+        }
+      ],
+      "requested_noise_rate": 0.1,
+      "seed": 303,
+      "subject": "quixbugs:longest_common_subsequence"
+    },
+    {
+      "blockers": [
+        {
+          "D": 7,
+          "N": 10,
+          "outcome": "OracleExecutionTimeout"
+        },
+        {
+          "D": 9,
+          "N": 10,
+          "outcome": "OracleExecutionTimeout"
+        },
+        {
+          "D": 14,
+          "N": 15,
+          "outcome": "OracleExecutionTimeout"
+        }
+      ],
+      "requested_noise_rate": 0.2,
+      "seed": 101,
+      "subject": "quixbugs:longest_common_subsequence"
+    },
+    {
+      "blockers": [
+        {
+          "D": 2,
+          "N": 10,
+          "outcome": "OracleExecutionTimeout"
+        },
+        {
+          "D": 19,
+          "N": 20,
+          "outcome": "OracleExecutionTimeout"
+        }
+      ],
+      "requested_noise_rate": 0.2,
+      "seed": 202,
+      "subject": "quixbugs:longest_common_subsequence"
+    },
+    {
+      "blockers": [
+        {
+          "D": 2,
+          "N": 10,
+          "outcome": "OracleExecutionTimeout"
+        },
+        {
+          "D": 7,
+          "N": 10,
+          "outcome": "OracleExecutionTimeout"
+        },
+        {
+          "D": 9,
+          "N": 10,
+          "outcome": "OracleExecutionTimeout"
+        },
+        {
+          "D": 14,
+          "N": 15,
+          "outcome": "OracleExecutionTimeout"
+        },
+        {
+          "D": 19,
+          "N": 20,
+          "outcome": "OracleExecutionTimeout"
+        },
+        {
+          "D": 29,
+          "N": 30,
+          "outcome": "OracleExecutionTimeout"
+        }
+      ],
+      "requested_noise_rate": 0.2,
+      "seed": 303,
+      "subject": "quixbugs:longest_common_subsequence"
+    }
+  ],
+  "configurations": 25,
+  "configurations_detail": [
+    {
+      "D": 0,
+      "N": 10,
+      "completed": 108,
+      "eligible": true,
+      "meets_count": true,
+      "missing_groups": [],
+      "outcomes": {
+        "completed": 108
+      },
+      "planned": 108
+    },
+    {
+      "D": 2,
+      "N": 10,
+      "completed": 104,
+      "eligible": true,
+      "meets_count": true,
+      "missing_groups": [],
+      "outcomes": {
+        "OracleExecutionTimeout": 4,
+        "completed": 104
+      },
+      "planned": 108
+    },
+    {
+      "D": 5,
+      "N": 10,
+      "completed": 103,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 5,
+        "completed": 103
+      },
+      "planned": 108
+    },
+    {
+      "D": 7,
+      "N": 10,
+      "completed": 105,
+      "eligible": true,
+      "meets_count": true,
+      "missing_groups": [],
+      "outcomes": {
+        "OracleExecutionTimeout": 3,
+        "completed": 105
+      },
+      "planned": 108
+    },
+    {
+      "D": 9,
+      "N": 10,
+      "completed": 106,
+      "eligible": true,
+      "meets_count": true,
+      "missing_groups": [],
+      "outcomes": {
+        "OracleExecutionTimeout": 2,
+        "completed": 106
+      },
+      "planned": 108
+    },
+    {
+      "D": 0,
+      "N": 15,
+      "completed": 105,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 3,
+        "completed": 105
+      },
+      "planned": 108
+    },
+    {
+      "D": 3,
+      "N": 15,
+      "completed": 104,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 4,
+        "completed": 104
+      },
+      "planned": 108
+    },
+    {
+      "D": 7,
+      "N": 15,
+      "completed": 104,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 4,
+        "completed": 104
+      },
+      "planned": 108
+    },
+    {
+      "D": 11,
+      "N": 15,
+      "completed": 105,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 3,
+        "completed": 105
+      },
+      "planned": 108
+    },
+    {
+      "D": 14,
+      "N": 15,
+      "completed": 106,
+      "eligible": true,
+      "meets_count": true,
+      "missing_groups": [],
+      "outcomes": {
+        "OracleExecutionTimeout": 2,
+        "completed": 106
+      },
+      "planned": 108
+    },
+    {
+      "D": 0,
+      "N": 20,
+      "completed": 102,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 4,
+        "completed": 102,
+        "timeout": 2
+      },
+      "planned": 108
+    },
+    {
+      "D": 5,
+      "N": 20,
+      "completed": 102,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 4,
+        "completed": 102,
+        "timeout": 2
+      },
+      "planned": 108
+    },
+    {
+      "D": 10,
+      "N": 20,
+      "completed": 103,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 4,
+        "completed": 103,
+        "timeout": 1
+      },
+      "planned": 108
+    },
+    {
+      "D": 15,
+      "N": 20,
+      "completed": 104,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 3,
+        "completed": 104,
+        "timeout": 1
+      },
+      "planned": 108
+    },
+    {
+      "D": 19,
+      "N": 20,
+      "completed": 106,
+      "eligible": true,
+      "meets_count": true,
+      "missing_groups": [],
+      "outcomes": {
+        "OracleExecutionTimeout": 2,
+        "completed": 106
+      },
+      "planned": 108
+    },
+    {
+      "D": 0,
+      "N": 25,
+      "completed": 99,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "codeflaws:41-C-bug-10643130-10643148"
+        },
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:lcs_length"
+        },
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 3,
+        "completed": 99,
+        "timeout": 6
+      },
+      "planned": 108
+    },
+    {
+      "D": 6,
+      "N": 25,
+      "completed": 101,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 3,
+        "completed": 101,
+        "timeout": 4
+      },
+      "planned": 108
+    },
+    {
+      "D": 12,
+      "N": 25,
+      "completed": 101,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 5,
+        "completed": 101,
+        "timeout": 2
+      },
+      "planned": 108
+    },
+    {
+      "D": 18,
+      "N": 25,
+      "completed": 102,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 3,
+        "completed": 102,
+        "timeout": 3
+      },
+      "planned": 108
+    },
+    {
+      "D": 24,
+      "N": 25,
+      "completed": 107,
+      "eligible": true,
+      "meets_count": true,
+      "missing_groups": [],
+      "outcomes": {
+        "completed": 107,
+        "timeout": 1
+      },
+      "planned": 108
+    },
+    {
+      "D": 0,
+      "N": 30,
+      "completed": 98,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "codeflaws:41-C-bug-10643130-10643148"
+        },
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:lcs_length"
+        },
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 3,
+        "completed": 98,
+        "timeout": 7
+      },
+      "planned": 108
+    },
+    {
+      "D": 7,
+      "N": 30,
+      "completed": 98,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "codeflaws:41-C-bug-10643130-10643148"
+        },
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:lcs_length"
+        },
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 4,
+        "completed": 98,
+        "timeout": 6
+      },
+      "planned": 108
+    },
+    {
+      "D": 15,
+      "N": 30,
+      "completed": 98,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "codeflaws:41-C-bug-10643130-10643148"
+        },
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:lcs_length"
+        },
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 4,
+        "completed": 98,
+        "timeout": 6
+      },
+      "planned": 108
+    },
+    {
+      "D": 22,
+      "N": 30,
+      "completed": 98,
+      "eligible": false,
+      "meets_count": true,
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:lcs_length"
+        },
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "outcomes": {
+        "OracleExecutionTimeout": 6,
+        "completed": 98,
+        "timeout": 4
+      },
+      "planned": 108
+    },
+    {
+      "D": 29,
+      "N": 30,
+      "completed": 102,
+      "eligible": true,
+      "meets_count": true,
+      "missing_groups": [],
+      "outcomes": {
+        "OracleExecutionTimeout": 3,
+        "completed": 102,
+        "timeout": 3
+      },
+      "planned": 108
+    }
+  ],
+  "crosscheck_saved_feasibility": {
+    "common_count_match": true,
+    "common_manifest_match": true,
+    "decision_match": true,
+    "eligible_match": true,
+    "missing_groups_match": true
+  },
+  "decision": "INCONCLUSIVE",
+  "eligible_configurations": [
+    {
+      "D": 0,
+      "N": 10
+    },
+    {
+      "D": 2,
+      "N": 10
+    },
+    {
+      "D": 7,
+      "N": 10
+    },
+    {
+      "D": 9,
+      "N": 10
+    },
+    {
+      "D": 14,
+      "N": 15
+    },
+    {
+      "D": 19,
+      "N": 20
+    },
+    {
+      "D": 24,
+      "N": 25
+    },
+    {
+      "D": 29,
+      "N": 30
+    }
+  ],
+  "evidence_sha256": {
+    "config/pilot.yaml": "a4a9dac6552adec745bb09b8eea454025188ce9543e2b8d8ee98b9ad3dc6611e",
+    "config/stage5_revised_selection_policy.yaml": "e7ea8f3af59ea509e9edd059cbe959c788624a6b29c067976f309dd7747fd0fa",
+    "docs/STAGE5_REVISED_SELECTION_HISTORICAL_FEASIBILITY.json": "f2c87c0165e303cae9fb8eeeedadffcab19b6b4419bc5307eccac5761b96e263",
+    "results/stage5/g2f600/corpus-report/clean-accepted-subjects.json": "0bdcc1c3f9e8ae3e1bad6caac19015f40ee677b39d8f7c9b020e9a074cc84f3d",
+    "results/stage5/g2f600/uncapped-pilot-preparation/experiment-plan.json": "9495d2a8095b3af669231b43c6b817df6bd1540bdb75d5d184335ccc44bdc49e",
+    "results/stage5/g2f600/uncapped-pilot-preparation/noise-preflight.json": "94debfdef5798dd3999210e8b18ad4bf9ec94359e7fabb19c4195b085e503c8c",
+    "results/stage5/g2f600/uncapped-recovery/original-independent-audit.json": "c288cf60cc24c22ce4bd37a8d9cb6fc0a2c96c90acd4d1a7aafc3c41a2a6d208"
+  },
+  "minimum_common_cases": 98,
+  "minimum_completed": 98,
+  "missing_groups": [
+    {
+      "requested_noise_rate": 0.2,
+      "subject": "quixbugs:longest_common_subsequence"
+    }
+  ],
+  "outcomes": {
+    "OracleExecutionTimeout": 81,
+    "completed": 2571,
+    "timeout": 48
+  },
+  "planned_cases_per_configuration": 108,
+  "planned_units": 2700,
+  "required_groups": 36,
+  "sensitivity": {
+    "0.95": {
+      "common_case_count": 102,
+      "common_groups": 35,
+      "eligible": [
+        {
+          "D": 0,
+          "N": 10
+        },
+        {
+          "D": 2,
+          "N": 10
+        },
+        {
+          "D": 7,
+          "N": 10
+        },
+        {
+          "D": 9,
+          "N": 10
+        },
+        {
+          "D": 14,
+          "N": 15
+        },
+        {
+          "D": 19,
+          "N": 20
+        },
+        {
+          "D": 24,
+          "N": 25
+        }
+      ],
+      "missing_groups": [
+        {
+          "requested_noise_rate": 0.2,
+          "subject": "quixbugs:longest_common_subsequence"
+        }
+      ],
+      "required_completed": 103,
+      "target_seed_blockers": {
+        "101": [
+          {
+            "D": 7,
+            "N": 10,
+            "outcome": "OracleExecutionTimeout"
+          },
+          {
+            "D": 9,
+            "N": 10,
+            "outcome": "OracleExecutionTimeout"
+          },
+          {
+            "D": 14,
+            "N": 15,
+            "outcome": "OracleExecutionTimeout"
+          }
+        ],
+        "202": [
+          {
+            "D": 2,
+            "N": 10,
+            "outcome": "OracleExecutionTimeout"
+          },
+          {
+            "D": 19,
+            "N": 20,
+            "outcome": "OracleExecutionTimeout"
+          }
+        ],
+        "303": [
+          {
+            "D": 2,
+            "N": 10,
+            "outcome": "OracleExecutionTimeout"
+          },
+          {
+            "D": 7,
+            "N": 10,
+            "outcome": "OracleExecutionTimeout"
+          },
+          {
+            "D": 9,
+            "N": 10,
+            "outcome": "OracleExecutionTimeout"
+          },
+          {
+            "D": 14,
+            "N": 15,
+            "outcome": "OracleExecutionTimeout"
+          },
+          {
+            "D": 19,
+            "N": 20,
+            "outcome": "OracleExecutionTimeout"
+          }
+        ]
+      }
+    }
+  },
+  "source_identity": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+  "target_matrix": [
+    {
+      "D": 0,
+      "N": 10,
+      "group_covered_individually": true,
+      "seeds": {
+        "101": {
+          "D": 0,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c7afbc7d35fc157b41137c13f46b5a31a4f516b66d930f5d018e5f4ce3758bd4.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "8e51a55ed3419acc4546e23c0d008d9b85a64aa8a0b98bc390239d09342b585d",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 164.53931169200223,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/efe2fcd5af4b2993bc8a0d3203f205184ea1e6236948ac07eb39f66800293e67/receipt.json",
+          "receipt_sha256": "9f0b2628d629b738810307d673cfa9b5b5e0ab103fbca3ed2c865b7be6e41116",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/efe2fcd5af4b2993bc8a0d3203f205184ea1e6236948ac07eb39f66800293e67/result.json",
+          "result_runtime_seconds": 163.6886912220507,
+          "result_sha256": "a50a73e1f2bc2d11e50adb2c41b6e1249b4993c2ee373307894b361e01e1128f",
+          "scientific_audit_consistency": "PASS",
+          "seed": 101,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "efe2fcd5af4b2993bc8a0d3203f205184ea1e6236948ac07eb39f66800293e67",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/efe2fcd5af4b2993bc8a0d3203f205184ea1e6236948ac07eb39f66800293e67"
+        },
+        "202": {
+          "D": 0,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/a984ce99685e55442d3a20c7881e86392a911c242467a320756eccb61d39469b.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "27c3e50ab6e0a62aca757e49a47e1d2cf32ef2223699f5c21902037f725cac9f",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 157.32312066998566,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/db1a02284ef66a5d24d615477ea535dbc198329ad0007363074b4359cd88d827/receipt.json",
+          "receipt_sha256": "d0718887b3ba08f737bb862af635e883ebec72739477ae2bc393cbc5282b7cbe",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/db1a02284ef66a5d24d615477ea535dbc198329ad0007363074b4359cd88d827/result.json",
+          "result_runtime_seconds": 156.48487628798466,
+          "result_sha256": "427be9d57be900d299619eac9da73990322068572f7f31d9b1042d4b6a46698d",
+          "scientific_audit_consistency": "PASS",
+          "seed": 202,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "db1a02284ef66a5d24d615477ea535dbc198329ad0007363074b4359cd88d827",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/db1a02284ef66a5d24d615477ea535dbc198329ad0007363074b4359cd88d827"
+        },
+        "303": {
+          "D": 0,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c0602cb5798fe5a60cc81860bfa3ce646fbb546872fc080a7d1493e503a9e3ef.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "20a2bdbcc559c7be5ed9db42b5986393af438c7550a35953568642d4c8d8d9d8",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 160.4553775669774,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e935da992049d537f968d5bc9b126f939dfe16eb7908372dad552be42f41e863/receipt.json",
+          "receipt_sha256": "9b3829304237c14c998c004e46fd3fb0cf80d05402ba9949c72a01e590f6d03e",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e935da992049d537f968d5bc9b126f939dfe16eb7908372dad552be42f41e863/result.json",
+          "result_runtime_seconds": 159.66355338296853,
+          "result_sha256": "d76a9c82201b8b0a9ef9f5b97c5e25774379ef8782d6a7df5127b24415804624",
+          "scientific_audit_consistency": "PASS",
+          "seed": 303,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "e935da992049d537f968d5bc9b126f939dfe16eb7908372dad552be42f41e863",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e935da992049d537f968d5bc9b126f939dfe16eb7908372dad552be42f41e863"
+        }
+      }
+    },
+    {
+      "D": 2,
+      "N": 10,
+      "group_covered_individually": true,
+      "seeds": {
+        "101": {
+          "D": 2,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c7afbc7d35fc157b41137c13f46b5a31a4f516b66d930f5d018e5f4ce3758bd4.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "8e51a55ed3419acc4546e23c0d008d9b85a64aa8a0b98bc390239d09342b585d",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 161.48187985498225,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/8db6e6e6ca2579ba2c353b63a5a10fd0da35438cb0bcb9fddeee15019d4109ec/receipt.json",
+          "receipt_sha256": "4ec0faa9ac0d622240fcbdebc74ffce43ca423ec7e0d71fda6219fac9918631a",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/8db6e6e6ca2579ba2c353b63a5a10fd0da35438cb0bcb9fddeee15019d4109ec/result.json",
+          "result_runtime_seconds": 160.66229228500742,
+          "result_sha256": "cc147804e35a5c5869804d886b3faa2c0bf4de6b2cb0bed8fcf17016af3a8221",
+          "scientific_audit_consistency": "PASS",
+          "seed": 101,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "8db6e6e6ca2579ba2c353b63a5a10fd0da35438cb0bcb9fddeee15019d4109ec",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/8db6e6e6ca2579ba2c353b63a5a10fd0da35438cb0bcb9fddeee15019d4109ec"
+        },
+        "202": {
+          "D": 2,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('ABCBA', '')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/a984ce99685e55442d3a20c7881e86392a911c242467a320756eccb61d39469b.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "27c3e50ab6e0a62aca757e49a47e1d2cf32ef2223699f5c21902037f725cac9f",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 161.0851015279768,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/174f0cacc255d0194a17e89a9ec415883183101602978dc1c5b7376cf2cea694/receipt.json",
+          "receipt_sha256": "1d2d11abdf6df4ffd583d794aa338cb8afa01abbf4dedd20b4585340d6fa51a0",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/174f0cacc255d0194a17e89a9ec415883183101602978dc1c5b7376cf2cea694/result.json",
+          "result_runtime_seconds": 159.92008683801396,
+          "result_sha256": "9d5e6f2a5b08567e1d812a3182ab482b3148c420d06c068b55c285b73e3609b8",
+          "scientific_audit_consistency": "PASS",
+          "seed": 202,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "ABCBA",
+            ""
+          ],
+          "unit_id": "174f0cacc255d0194a17e89a9ec415883183101602978dc1c5b7376cf2cea694",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/174f0cacc255d0194a17e89a9ec415883183101602978dc1c5b7376cf2cea694"
+        },
+        "303": {
+          "D": 2,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('yYxNsLBeT4BgaCABT', 'rp4AgDzB(')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c0602cb5798fe5a60cc81860bfa3ce646fbb546872fc080a7d1493e503a9e3ef.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "20a2bdbcc559c7be5ed9db42b5986393af438c7550a35953568642d4c8d8d9d8",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 204.46343230904313,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e6084a81e2f44bb5d6100f2443f9bbcfd4c4257620a3805946ed6b64d8149d35/receipt.json",
+          "receipt_sha256": "04bf2dfc81db4d59647f987bdc3174803be875eaf2e58e94a54458cb28a9f69f",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e6084a81e2f44bb5d6100f2443f9bbcfd4c4257620a3805946ed6b64d8149d35/result.json",
+          "result_runtime_seconds": 202.63010255497647,
+          "result_sha256": "eb8e8755ae12d68c605abf05d2d76e2086f5c45d06580982e73d7e68fae9b57e",
+          "scientific_audit_consistency": "PASS",
+          "seed": 303,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "yYxNsLBeT4BgaCABT",
+            "rp4AgDzB("
+          ],
+          "unit_id": "e6084a81e2f44bb5d6100f2443f9bbcfd4c4257620a3805946ed6b64d8149d35",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e6084a81e2f44bb5d6100f2443f9bbcfd4c4257620a3805946ed6b64d8149d35"
+        }
+      }
+    },
+    {
+      "D": 7,
+      "N": 10,
+      "group_covered_individually": true,
+      "seeds": {
+        "101": {
+          "D": 7,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('yYxNsLBeT4BgaCABT', 'rp4AgDzB(')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c7afbc7d35fc157b41137c13f46b5a31a4f516b66d930f5d018e5f4ce3758bd4.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "8e51a55ed3419acc4546e23c0d008d9b85a64aa8a0b98bc390239d09342b585d",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 240.35989641101332,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e34495e126a911125a44a54d0e4dc576a19259169b7c662cd33f10d6e9ce5c3d/receipt.json",
+          "receipt_sha256": "f1a91a7e7ffcfd26cba34a64773c26183b0b1b25547497fec8ee5363b0e05ddb",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e34495e126a911125a44a54d0e4dc576a19259169b7c662cd33f10d6e9ce5c3d/result.json",
+          "result_runtime_seconds": 238.58312843897147,
+          "result_sha256": "97513b0cb728cde282e37cbb7334daec7595353eb2640bd8f2e205e0ba173b7f",
+          "scientific_audit_consistency": "PASS",
+          "seed": 101,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "yYxNsLBeT4BgaCABT",
+            "rp4AgDzB("
+          ],
+          "unit_id": "e34495e126a911125a44a54d0e4dc576a19259169b7c662cd33f10d6e9ce5c3d",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e34495e126a911125a44a54d0e4dc576a19259169b7c662cd33f10d6e9ce5c3d"
+        },
+        "202": {
+          "D": 7,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/a984ce99685e55442d3a20c7881e86392a911c242467a320756eccb61d39469b.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "27c3e50ab6e0a62aca757e49a47e1d2cf32ef2223699f5c21902037f725cac9f",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 310.8610270349891,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/90bed491334d83f6b1ca13c4942bf005154fa99ca160d51b44f8fb986ab07e5c/receipt.json",
+          "receipt_sha256": "eebccef9e0c16a9ecae79906a8d2c84554c47f7bd126437bead5afd53b57cfc2",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/90bed491334d83f6b1ca13c4942bf005154fa99ca160d51b44f8fb986ab07e5c/result.json",
+          "result_runtime_seconds": 309.0790273929597,
+          "result_sha256": "19d12ebf4120416e57f0bdb68f919a473c2269208d903547b0f8d5a074375950",
+          "scientific_audit_consistency": "PASS",
+          "seed": 202,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "90bed491334d83f6b1ca13c4942bf005154fa99ca160d51b44f8fb986ab07e5c",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/90bed491334d83f6b1ca13c4942bf005154fa99ca160d51b44f8fb986ab07e5c"
+        },
+        "303": {
+          "D": 7,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('yYxNsLBeT4BgaCABT', 'rp4AgDzB(')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c0602cb5798fe5a60cc81860bfa3ce646fbb546872fc080a7d1493e503a9e3ef.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "20a2bdbcc559c7be5ed9db42b5986393af438c7550a35953568642d4c8d8d9d8",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 202.27884361997712,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/b977ef2ebfa9d0e0ceaf19656480061eeb0694427b5336b109a4de75c5383d8c/receipt.json",
+          "receipt_sha256": "167e3f82a3a9f5141a916d889283f2a0d26ec10d778a5c86cd8e64f0dca3b4c1",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/b977ef2ebfa9d0e0ceaf19656480061eeb0694427b5336b109a4de75c5383d8c/result.json",
+          "result_runtime_seconds": 200.48884693096625,
+          "result_sha256": "2c941f9c40fda99abbd9619694662c1240e99af8bc30736e823294e9b74133f9",
+          "scientific_audit_consistency": "PASS",
+          "seed": 303,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "yYxNsLBeT4BgaCABT",
+            "rp4AgDzB("
+          ],
+          "unit_id": "b977ef2ebfa9d0e0ceaf19656480061eeb0694427b5336b109a4de75c5383d8c",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/b977ef2ebfa9d0e0ceaf19656480061eeb0694427b5336b109a4de75c5383d8c"
+        }
+      }
+    },
+    {
+      "D": 9,
+      "N": 10,
+      "group_covered_individually": true,
+      "seeds": {
+        "101": {
+          "D": 9,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('yYxNsLBeT4BgaCABT', 'rp4AgDzB(')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c7afbc7d35fc157b41137c13f46b5a31a4f516b66d930f5d018e5f4ce3758bd4.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "8e51a55ed3419acc4546e23c0d008d9b85a64aa8a0b98bc390239d09342b585d",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 242.7705188380205,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e67a4c7d564f9f116ba88938098f6a2b77749b1e8f60fe037b31acb741788535/receipt.json",
+          "receipt_sha256": "74d720ade27b06349b7b06f77e731ba4af1a0ed2d93897a0f7a081c713202b37",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e67a4c7d564f9f116ba88938098f6a2b77749b1e8f60fe037b31acb741788535/result.json",
+          "result_runtime_seconds": 240.95170895394403,
+          "result_sha256": "f8b40b06a48b943dda8be27e82b864bdfb35bb43d8601d044684c03c03e90c5a",
+          "scientific_audit_consistency": "PASS",
+          "seed": 101,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "yYxNsLBeT4BgaCABT",
+            "rp4AgDzB("
+          ],
+          "unit_id": "e67a4c7d564f9f116ba88938098f6a2b77749b1e8f60fe037b31acb741788535",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e67a4c7d564f9f116ba88938098f6a2b77749b1e8f60fe037b31acb741788535"
+        },
+        "202": {
+          "D": 9,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/a984ce99685e55442d3a20c7881e86392a911c242467a320756eccb61d39469b.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "27c3e50ab6e0a62aca757e49a47e1d2cf32ef2223699f5c21902037f725cac9f",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 310.3780248800176,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/0915bda4b03eb75171962451d5e27d9cc0bac67fd37a55e7bb440b4caae279cf/receipt.json",
+          "receipt_sha256": "7d254443719d21123bd8026d474606764f32dda4212d46f27a3edb3597f3ee05",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/0915bda4b03eb75171962451d5e27d9cc0bac67fd37a55e7bb440b4caae279cf/result.json",
+          "result_runtime_seconds": 308.53722717799246,
+          "result_sha256": "1b547b1a0fff60ded887b9f3ec8c1d1c652d64ffd4183c66e3495b6527df7e76",
+          "scientific_audit_consistency": "PASS",
+          "seed": 202,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "0915bda4b03eb75171962451d5e27d9cc0bac67fd37a55e7bb440b4caae279cf",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/0915bda4b03eb75171962451d5e27d9cc0bac67fd37a55e7bb440b4caae279cf"
+        },
+        "303": {
+          "D": 9,
+          "N": 10,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('yYxNsLBeT4BgaCABT', 'rp4AgDzB(')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c0602cb5798fe5a60cc81860bfa3ce646fbb546872fc080a7d1493e503a9e3ef.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "20a2bdbcc559c7be5ed9db42b5986393af438c7550a35953568642d4c8d8d9d8",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 201.86405885597924,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e7700c5f5886d668dcf237c330858de2466cc4ddc6e7a9e686617d1b0f8c818c/receipt.json",
+          "receipt_sha256": "91c526b4b93d581c6b4c8785246370cd6cc8fec29baf7a1ac615aaf8ddbf2d4e",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e7700c5f5886d668dcf237c330858de2466cc4ddc6e7a9e686617d1b0f8c818c/result.json",
+          "result_runtime_seconds": 200.09811880002962,
+          "result_sha256": "13eb0267519aad81abe1e719e3d28c85cfde18a658a2cb99293c08b23e20086c",
+          "scientific_audit_consistency": "PASS",
+          "seed": 303,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "yYxNsLBeT4BgaCABT",
+            "rp4AgDzB("
+          ],
+          "unit_id": "e7700c5f5886d668dcf237c330858de2466cc4ddc6e7a9e686617d1b0f8c818c",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/e7700c5f5886d668dcf237c330858de2466cc4ddc6e7a9e686617d1b0f8c818c"
+        }
+      }
+    },
+    {
+      "D": 14,
+      "N": 15,
+      "group_covered_individually": true,
+      "seeds": {
+        "101": {
+          "D": 14,
+          "N": 15,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('yYxNsLBeT4BgaCABT', 'rp4AgDzB(')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c7afbc7d35fc157b41137c13f46b5a31a4f516b66d930f5d018e5f4ce3758bd4.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "8e51a55ed3419acc4546e23c0d008d9b85a64aa8a0b98bc390239d09342b585d",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 315.2570149420062,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/203e9c59dd2c27fad337bf43c27219bd7528e332d29c8fbf138217b53c4eaec3/receipt.json",
+          "receipt_sha256": "d5640afefb1d7e89257296b97a6c73c002c6019884a21ac3cbc5a3060bfd74ec",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/203e9c59dd2c27fad337bf43c27219bd7528e332d29c8fbf138217b53c4eaec3/result.json",
+          "result_runtime_seconds": 313.5391014839988,
+          "result_sha256": "862e26f30a642edea7ebb59dacfb28f1f92cbe11bd7ee7e48d06164bb47dc863",
+          "scientific_audit_consistency": "PASS",
+          "seed": 101,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "yYxNsLBeT4BgaCABT",
+            "rp4AgDzB("
+          ],
+          "unit_id": "203e9c59dd2c27fad337bf43c27219bd7528e332d29c8fbf138217b53c4eaec3",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/203e9c59dd2c27fad337bf43c27219bd7528e332d29c8fbf138217b53c4eaec3"
+        },
+        "202": {
+          "D": 14,
+          "N": 15,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/a984ce99685e55442d3a20c7881e86392a911c242467a320756eccb61d39469b.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "27c3e50ab6e0a62aca757e49a47e1d2cf32ef2223699f5c21902037f725cac9f",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 378.45175800897414,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/263f84aa59d3df911ecbeae5e66203d9ff3098b7316b9549146a68a0590a2831/receipt.json",
+          "receipt_sha256": "dc585c3856c23ced166a875310e2e0a60f7db9f65ae218df04175b8090ed3533",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/263f84aa59d3df911ecbeae5e66203d9ff3098b7316b9549146a68a0590a2831/result.json",
+          "result_runtime_seconds": 376.6835256880149,
+          "result_sha256": "441282784c167106f2bd71a17bc24c108be9c14c4e4e5480ef90a97502cd5de2",
+          "scientific_audit_consistency": "PASS",
+          "seed": 202,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "263f84aa59d3df911ecbeae5e66203d9ff3098b7316b9549146a68a0590a2831",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/263f84aa59d3df911ecbeae5e66203d9ff3098b7316b9549146a68a0590a2831"
+        },
+        "303": {
+          "D": 14,
+          "N": 15,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('yYxNsLBeT4BgaCABT', 'rp4AgDzB(')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c0602cb5798fe5a60cc81860bfa3ce646fbb546872fc080a7d1493e503a9e3ef.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "20a2bdbcc559c7be5ed9db42b5986393af438c7550a35953568642d4c8d8d9d8",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 270.6098376750015,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/8e817fd6207c5df72b51fa7e3b22947e9636cfbfb722501a00366df59ba71ecd/receipt.json",
+          "receipt_sha256": "cfee04383f12ce266dd4577d833a96c466c71e49a9d094f4868a9d6af5b6ccce",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/8e817fd6207c5df72b51fa7e3b22947e9636cfbfb722501a00366df59ba71ecd/result.json",
+          "result_runtime_seconds": 268.756965573004,
+          "result_sha256": "eb749fd291c8fc457197a865648c2eb3e8332e8bdc0a183453d009a8d48ed663",
+          "scientific_audit_consistency": "PASS",
+          "seed": 303,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "yYxNsLBeT4BgaCABT",
+            "rp4AgDzB("
+          ],
+          "unit_id": "8e817fd6207c5df72b51fa7e3b22947e9636cfbfb722501a00366df59ba71ecd",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/8e817fd6207c5df72b51fa7e3b22947e9636cfbfb722501a00366df59ba71ecd"
+        }
+      }
+    },
+    {
+      "D": 19,
+      "N": 20,
+      "group_covered_individually": true,
+      "seeds": {
+        "101": {
+          "D": 19,
+          "N": 20,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c7afbc7d35fc157b41137c13f46b5a31a4f516b66d930f5d018e5f4ce3758bd4.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "8e51a55ed3419acc4546e23c0d008d9b85a64aa8a0b98bc390239d09342b585d",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 441.1540550700156,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/2ea8ff903b785bf3d72ca9591965e25e8d2f0ad4d7424189907588f93b4e4561/receipt.json",
+          "receipt_sha256": "7c6783db9980946c0f6a97856dbd3efe94a801077035e13fb64d3168ef936104",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/2ea8ff903b785bf3d72ca9591965e25e8d2f0ad4d7424189907588f93b4e4561/result.json",
+          "result_runtime_seconds": 439.47555168997496,
+          "result_sha256": "246e12ebcfcde1e596c13991210c968e762f1058c6d8af8dc8f61adf1bd937a7",
+          "scientific_audit_consistency": "PASS",
+          "seed": 101,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "2ea8ff903b785bf3d72ca9591965e25e8d2f0ad4d7424189907588f93b4e4561",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/2ea8ff903b785bf3d72ca9591965e25e8d2f0ad4d7424189907588f93b4e4561"
+        },
+        "202": {
+          "D": 19,
+          "N": 20,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('yYxNsLBeT4BgaCABT', 'rp4AgDzB(')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/a984ce99685e55442d3a20c7881e86392a911c242467a320756eccb61d39469b.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "27c3e50ab6e0a62aca757e49a47e1d2cf32ef2223699f5c21902037f725cac9f",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 412.21903822402237,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/667a9381a546300092301cf9a7aaa30c42d0284ed4e89816957dc368cea902a5/receipt.json",
+          "receipt_sha256": "303972b4a075b86c1606101d26408c5d9acd26e4fce6366b149ddb73ed820e6c",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/667a9381a546300092301cf9a7aaa30c42d0284ed4e89816957dc368cea902a5/result.json",
+          "result_runtime_seconds": 410.4501623290125,
+          "result_sha256": "ee5a9a6a3d32780db152d36d1b0a8a79c5b5a623989bf1534ca6f2437f5352df",
+          "scientific_audit_consistency": "PASS",
+          "seed": 202,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "yYxNsLBeT4BgaCABT",
+            "rp4AgDzB("
+          ],
+          "unit_id": "667a9381a546300092301cf9a7aaa30c42d0284ed4e89816957dc368cea902a5",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/667a9381a546300092301cf9a7aaa30c42d0284ed4e89816957dc368cea902a5"
+        },
+        "303": {
+          "D": 19,
+          "N": 20,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('yYxNsLBeT4BgaCABT', 'rp4AgDzB(')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c0602cb5798fe5a60cc81860bfa3ce646fbb546872fc080a7d1493e503a9e3ef.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "20a2bdbcc559c7be5ed9db42b5986393af438c7550a35953568642d4c8d8d9d8",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 341.44669588899706,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/eb0b6d2bd9b1e09a5ffeeee82b9cbadac236f3f32cd820c9671dcecb197d7ce5/receipt.json",
+          "receipt_sha256": "b94931f5ed9b316ee91cb6e8f3c97fb37647f6e8b7942d5ed4f7ce34f6f3c422",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/eb0b6d2bd9b1e09a5ffeeee82b9cbadac236f3f32cd820c9671dcecb197d7ce5/result.json",
+          "result_runtime_seconds": 339.6592438920052,
+          "result_sha256": "2d23a5e9dd1631970a74e3e62084b12f77aca2db04645fbae4e9cb05b860113c",
+          "scientific_audit_consistency": "PASS",
+          "seed": 303,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "yYxNsLBeT4BgaCABT",
+            "rp4AgDzB("
+          ],
+          "unit_id": "eb0b6d2bd9b1e09a5ffeeee82b9cbadac236f3f32cd820c9671dcecb197d7ce5",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/eb0b6d2bd9b1e09a5ffeeee82b9cbadac236f3f32cd820c9671dcecb197d7ce5"
+        }
+      }
+    },
+    {
+      "D": 24,
+      "N": 25,
+      "group_covered_individually": true,
+      "seeds": {
+        "101": {
+          "D": 24,
+          "N": 25,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c7afbc7d35fc157b41137c13f46b5a31a4f516b66d930f5d018e5f4ce3758bd4.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "8e51a55ed3419acc4546e23c0d008d9b85a64aa8a0b98bc390239d09342b585d",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 546.624484384025,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/55ff4f9cbeda6f7d778a63a5660e907cc523555ee4169f12804af24190751d2a/receipt.json",
+          "receipt_sha256": "26ac81eaa7504b25a39d8879439b0634672aa74d78b2a39fcd1e11a7f355407c",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/55ff4f9cbeda6f7d778a63a5660e907cc523555ee4169f12804af24190751d2a/result.json",
+          "result_runtime_seconds": 544.8819250960369,
+          "result_sha256": "a11d5892732eb8cfddd18e90009e60fa16ffde6eca23198339f0463bfba96a4a",
+          "scientific_audit_consistency": "PASS",
+          "seed": 101,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "55ff4f9cbeda6f7d778a63a5660e907cc523555ee4169f12804af24190751d2a",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/55ff4f9cbeda6f7d778a63a5660e907cc523555ee4169f12804af24190751d2a"
+        },
+        "202": {
+          "D": 24,
+          "N": 25,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/a984ce99685e55442d3a20c7881e86392a911c242467a320756eccb61d39469b.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "27c3e50ab6e0a62aca757e49a47e1d2cf32ef2223699f5c21902037f725cac9f",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 517.5446253130212,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/925acdfdeaa601ab9c2298a9f5a457abafbecbb0bc39311119ce64208394b9cb/receipt.json",
+          "receipt_sha256": "51bdfbc3e66db4ff29488f3ae2dff2a2c67347d633e2426362482c86cb2eb54e",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/925acdfdeaa601ab9c2298a9f5a457abafbecbb0bc39311119ce64208394b9cb/result.json",
+          "result_runtime_seconds": 515.8404423400061,
+          "result_sha256": "1b76ff3b37e493f74198bf0bb503bcad0741e266a90be02df23f41d90ed9a5f2",
+          "scientific_audit_consistency": "PASS",
+          "seed": 202,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "925acdfdeaa601ab9c2298a9f5a457abafbecbb0bc39311119ce64208394b9cb",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/925acdfdeaa601ab9c2298a9f5a457abafbecbb0bc39311119ce64208394b9cb"
+        },
+        "303": {
+          "D": 24,
+          "N": 25,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c0602cb5798fe5a60cc81860bfa3ce646fbb546872fc080a7d1493e503a9e3ef.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "20a2bdbcc559c7be5ed9db42b5986393af438c7550a35953568642d4c8d8d9d8",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 460.89454017201206,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/716c73010fce37c0db8291307a5da73319370630589751e9f8bf16a1b787fbde/receipt.json",
+          "receipt_sha256": "eb4d0d580e3175f07b0eb055464f9818df8b94f7352d93fcfe55fe5a2c7c110f",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/716c73010fce37c0db8291307a5da73319370630589751e9f8bf16a1b787fbde/result.json",
+          "result_runtime_seconds": 459.0883937170147,
+          "result_sha256": "606eceba65841db119e60cc8327509037c627a02421601e83c7d52e3347e4d96",
+          "scientific_audit_consistency": "PASS",
+          "seed": 303,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "716c73010fce37c0db8291307a5da73319370630589751e9f8bf16a1b787fbde",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/716c73010fce37c0db8291307a5da73319370630589751e9f8bf16a1b787fbde"
+        }
+      }
+    },
+    {
+      "D": 29,
+      "N": 30,
+      "group_covered_individually": true,
+      "seeds": {
+        "101": {
+          "D": 29,
+          "N": 30,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c7afbc7d35fc157b41137c13f46b5a31a4f516b66d930f5d018e5f4ce3758bd4.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "8e51a55ed3419acc4546e23c0d008d9b85a64aa8a0b98bc390239d09342b585d",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 579.3313306199852,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/db3fa679d2e070fe55bcc61e2c63e1cc8d1e5cbb33b06534de8a79357c61446d/receipt.json",
+          "receipt_sha256": "f860ca7b144d714247d91ec2bb7deac49d3dedaf85932f8a92f9967386adf4aa",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/db3fa679d2e070fe55bcc61e2c63e1cc8d1e5cbb33b06534de8a79357c61446d/result.json",
+          "result_runtime_seconds": 577.6118206480169,
+          "result_sha256": "ba130aab830676b4deb1923be6e1e20025aa003a97b87c2e7256962a8258b4ab",
+          "scientific_audit_consistency": "PASS",
+          "seed": 101,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "db3fa679d2e070fe55bcc61e2c63e1cc8d1e5cbb33b06534de8a79357c61446d",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/db3fa679d2e070fe55bcc61e2c63e1cc8d1e5cbb33b06534de8a79357c61446d"
+        },
+        "202": {
+          "D": 29,
+          "N": 30,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": null,
+          "implementation_role": null,
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/a984ce99685e55442d3a20c7881e86392a911c242467a320756eccb61d39469b.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "27c3e50ab6e0a62aca757e49a47e1d2cf32ef2223699f5c21902037f725cac9f",
+          "outcome": "completed",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": 0.19230769230769232,
+          "receipt_elapsed_seconds": 585.7586668080185,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/8c8564ea2c33f069608e7080f50390867b74466a959901a3bb942c6daa6267be/receipt.json",
+          "receipt_sha256": "39bf03fb20f3c2645c66a195ce2f6e8cb3509fce5ac1c087c1a7c9675ea0f5cf",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": null,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/8c8564ea2c33f069608e7080f50390867b74466a959901a3bb942c6daa6267be/result.json",
+          "result_runtime_seconds": 584.0604817940039,
+          "result_sha256": "7ddb6ae3f737b4db8281cdfe7942625add9000916b9193ed3d2c40663f9ec2f1",
+          "scientific_audit_consistency": "PASS",
+          "seed": 202,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": null,
+          "unit_id": "8c8564ea2c33f069608e7080f50390867b74466a959901a3bb942c6daa6267be",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/8c8564ea2c33f069608e7080f50390867b74466a959901a3bb942c6daa6267be"
+        },
+        "303": {
+          "D": 29,
+          "N": 30,
+          "configured_whole_unit_timeout_seconds": 600,
+          "evidence_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage4/campaigns/full-gi-seed17-g2f600/subjects/quixbugs-646fec495c79c2f577048c9d/attempts/0001/evidence",
+          "failure_reason": "longest_common_subsequence buggy execution timed out after 2.0 seconds for input ('Be', 'rAgDzB')",
+          "implementation_role": "buggy",
+          "individual_oracle_timeout_seconds": 2,
+          "noise_manifest_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-noise-manifests/c0602cb5798fe5a60cc81860bfa3ce646fbb546872fc080a7d1493e503a9e3ef.json",
+          "noise_manifest_recorded_in_result": true,
+          "noise_manifest_sha256": "20a2bdbcc559c7be5ed9db42b5986393af438c7550a35953568642d4c8d8d9d8",
+          "outcome": "OracleExecutionTimeout",
+          "realized_eligible_noise_rate": 0.19607843137254902,
+          "realized_total_noise_rate": null,
+          "receipt_elapsed_seconds": 349.13322767202044,
+          "receipt_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/0331154b0a0948e9a7a00a8f1679829dc3d02b5de6c340e2b0e2c53709ec0483/receipt.json",
+          "receipt_sha256": "1b9ab17e38c83588b350e406c124d8723151fc31eacb066d45a17ce84c251d0d",
+          "receipt_validation": "PASS",
+          "reported_oracle_timeout_seconds": 2.0,
+          "requested_noise_rate": 0.2,
+          "result_path": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/0331154b0a0948e9a7a00a8f1679829dc3d02b5de6c340e2b0e2c53709ec0483/result.json",
+          "result_runtime_seconds": 347.2247712719836,
+          "result_sha256": "72a89fc0d93736e5c58b8e0e205fe2d686c8720aa89cdb478ba55ac4624fd070",
+          "scientific_audit_consistency": "PASS",
+          "seed": 303,
+          "source_sha256": "9defea127a02c87e62fac8b9f300d620ce7ddcf8a6e36d12130ae9ff50982176",
+          "subject": "quixbugs:longest_common_subsequence",
+          "timed_out_input": [
+            "Be",
+            "rAgDzB"
+          ],
+          "unit_id": "0331154b0a0948e9a7a00a8f1679829dc3d02b5de6c340e2b0e2c53709ec0483",
+          "unit_output": "/home/thilina-jayaranga/Documents/string-isonoise/results/stage5/g2f600/uncapped-pilot-experiment/raw/0331154b0a0948e9a7a00a8f1679829dc3d02b5de6c340e2b0e2c53709ec0483"
+        }
+      }
+    }
+  ],
+  "target_oracle_timeouts_by_requested_rate": {
+    "0.05": 13,
+    "0.1": 2,
+    "0.2": 61
+  },
+  "target_oracle_timeouts_by_seed": {
+    "101": 22,
+    "202": 18,
+    "303": 36
+  },
+  "target_outcomes_by_requested_rate": {
+    "0.05": {
+      "OracleExecutionTimeout": 13,
+      "completed": 62
+    },
+    "0.1": {
+      "OracleExecutionTimeout": 2,
+      "completed": 73
+    },
+    "0.2": {
+      "OracleExecutionTimeout": 61,
+      "completed": 13,
+      "timeout": 1
+    }
+  },
+  "target_seed_blockers": {
+    "101": [
+      {
+        "D": 7,
+        "N": 10,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "e34495e126a911125a44a54d0e4dc576a19259169b7c662cd33f10d6e9ce5c3d"
+      },
+      {
+        "D": 9,
+        "N": 10,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "e67a4c7d564f9f116ba88938098f6a2b77749b1e8f60fe037b31acb741788535"
+      },
+      {
+        "D": 14,
+        "N": 15,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "203e9c59dd2c27fad337bf43c27219bd7528e332d29c8fbf138217b53c4eaec3"
+      }
+    ],
+    "202": [
+      {
+        "D": 2,
+        "N": 10,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "174f0cacc255d0194a17e89a9ec415883183101602978dc1c5b7376cf2cea694"
+      },
+      {
+        "D": 19,
+        "N": 20,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "667a9381a546300092301cf9a7aaa30c42d0284ed4e89816957dc368cea902a5"
+      }
+    ],
+    "303": [
+      {
+        "D": 2,
+        "N": 10,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "e6084a81e2f44bb5d6100f2443f9bbcfd4c4257620a3805946ed6b64d8149d35"
+      },
+      {
+        "D": 7,
+        "N": 10,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "b977ef2ebfa9d0e0ceaf19656480061eeb0694427b5336b109a4de75c5383d8c"
+      },
+      {
+        "D": 9,
+        "N": 10,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "e7700c5f5886d668dcf237c330858de2466cc4ddc6e7a9e686617d1b0f8c818c"
+      },
+      {
+        "D": 14,
+        "N": 15,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "8e817fd6207c5df72b51fa7e3b22947e9636cfbfb722501a00366df59ba71ecd"
+      },
+      {
+        "D": 19,
+        "N": 20,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "eb0b6d2bd9b1e09a5ffeeee82b9cbadac236f3f32cd820c9671dcecb197d7ce5"
+      },
+      {
+        "D": 29,
+        "N": 30,
+        "outcome": "OracleExecutionTimeout",
+        "unit_id": "0331154b0a0948e9a7a00a8f1679829dc3d02b5de6c340e2b0e2c53709ec0483"
+      }
+    ]
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,23 @@
+# Engineering smoke subjects, not the published population or final allocation.
+benchmark_type: IntroClass
+benchmark_path: ${INTROCLASS_PATH}
+c_build_root: ${STRING_ISONOISE_C_BUILD_ROOT}
+candidate_subjects:
+  ? checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/006
+  : arity: 1
+    fixed_f: null
+    allowed_characters: null
+  ? syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000
+  : arity: 1
+    fixed_f: null
+    allowed_characters: null
+pilot_subjects:
+- syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000
+final_subjects: []
+runs:
+  ? checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/006
+  : - evidence: results/c-integration-20261012/release-checksum/baseline
+      validation: null
+  ? syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000
+  : - evidence: results/c-integration-20261012/release-syllables/baseline
+      validation: null

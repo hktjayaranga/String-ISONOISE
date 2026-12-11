@@ -1,0 +1,19 @@
+{
+  "embedded_fonts": {
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf": "b4c632e3cdf9acc7f28758fb5a323c8524d7fc6660d46904d9b6cbe2809c419c",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf": "a54dca07c76d6289e717e75e0a58c0128f6d7269ef3faf76417c9d7d3bba37ab"
+  },
+  "figure_formats": [
+    "PDF",
+    "SVG",
+    "PNG preview"
+  ],
+  "generation_method": "Standard-library arithmetic from saved evidence; ReportLab vector graphics and paginated PDF; no inference test or new experiment.",
+  "no_packages_installed": true,
+  "pdf_pages": 8,
+  "reporting_python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "reporting_runtime_only": true,
+  "reportlab_version": "4.4.9",
+  "scientific_execution_environment_unchanged": true
+}

@@ -1,0 +1,14 @@
+{
+  "version": "stage5-noise-rate-analysis-v1",
+  "status": "APPROVED_RESEARCHER",
+  "primary_denominator": "eligible_labels",
+  "secondary_denominator": "total_training_labels",
+  "primary_analysis": "THREE_DISTINCT_REALIZED_LEVELS",
+  "secondary_analysis": "collapsed_realized_levels",
+  "selection_population": "all_frozen_development_subjects",
+  "selection_groups": "all_frozen_subject_requested_rate_groups",
+  "minimum_eligible_labels": null,
+  "maximum_error_percentage_points": null,
+  "preserve_frozen_noise_assignments": true,
+  "supplementary_checksum_nd_ranking_sensitivity": "diagnostic_only"
+}

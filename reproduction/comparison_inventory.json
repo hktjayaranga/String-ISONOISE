@@ -1,0 +1,708 @@
+{
+  "PDF_method": "Strict logical-object fingerprint ignores creation/modification dates and derived compressed lengths/xref offsets only; all drawing/font objects are retained. Unexpected differences fail closed and require restored references/visual review.",
+  "artifact_count": 76,
+  "artifacts": [
+    {
+      "bytes": 729,
+      "method": "exact_csv_bytes",
+      "path": "tables/coverage.csv",
+      "records": 19,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "73ab46270b6b3bec4b8f64e894ac43d7b8bd4128b9d072c9101bc34e2eb48251"
+    },
+    {
+      "bytes": 116007,
+      "method": "exact_csv_bytes",
+      "path": "tables/defined_seed_denominators.csv",
+      "records": 1152,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "ac2b099da85145b1d8eb656275fa6e9dea86f7dc56a93e96c40a2de2df6c7e41"
+    },
+    {
+      "bytes": 86627,
+      "method": "exact_csv_bytes",
+      "path": "tables/environment_epoch_summary.csv",
+      "records": 576,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "e201a31f03553d2a5689fa97de27306c0721091b16e5943e7c2c998a7aacd5d8"
+    },
+    {
+      "bytes": 510,
+      "method": "exact_csv_bytes",
+      "path": "tables/failure_classifications.csv",
+      "records": 8,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "9d2553631eb677e7c457328a84d6bb801f48a3745fbe4db3a4b743bbda4e48ed"
+    },
+    {
+      "bytes": 750691,
+      "method": "exact_csv_bytes",
+      "path": "tables/family_metric_summary.csv",
+      "records": 4608,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "c24a80a0c9ba47e5e3e5a080d4adbddc8ace627fc100e80e19790f7abd023ab9"
+    },
+    {
+      "bytes": 5575,
+      "method": "exact_csv_bytes",
+      "path": "tables/figure_manifest.csv",
+      "records": 18,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "2ca6606a6f222ca07d08655883a79b42095c30fe627e91a9361cf9caa33dfb46"
+    },
+    {
+      "bytes": 429,
+      "method": "exact_csv_bytes",
+      "path": "tables/incomplete_query_effort.csv",
+      "records": 7,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "32a699b380d5fae0d19b3d36d59e77d7b3bfc50f872c00a8ab4309eab1df8e4c"
+    },
+    {
+      "bytes": 357098,
+      "method": "exact_csv_bytes",
+      "path": "tables/overall_metric_summary.csv",
+      "records": 2304,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "fd26467c447b539033792950c57dbcc290dbc35028bab79fb998f8b6705dab1e"
+    },
+    {
+      "bytes": 308495,
+      "method": "exact_csv_bytes",
+      "path": "tables/paired_gains_ties_regressions.csv",
+      "records": 3620,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "056d14722214db822b9716d7d9fda61342dee2400cf41c6bce8df172fe08b840"
+    },
+    {
+      "bytes": 4549,
+      "method": "exact_csv_bytes",
+      "path": "tables/population_coverage.csv",
+      "records": 72,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "fd63d3dd5ca662ea4d9fb735cff8107619af36e8a8f3413e9ec6b6c638319ebe"
+    },
+    {
+      "bytes": 9805,
+      "method": "exact_csv_bytes",
+      "path": "tables/publication_primary_summary.csv",
+      "records": 60,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "56341013bcd6d768b56a96900261fcdb35d7e31b554d8a663b5655a0c5ff9250"
+    },
+    {
+      "bytes": 5019,
+      "method": "exact_csv_bytes",
+      "path": "tables/rq1_paired_summary.csv",
+      "records": 24,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "46faf735f6d4dd2fc8a7442cce26dfe3a3d7a25538475a20a8ae614632158e34"
+    },
+    {
+      "bytes": 951,
+      "method": "exact_csv_bytes",
+      "path": "tables/runtime_complete_and_incomplete.csv",
+      "records": 8,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "0a8706af5c51e413165d07f39e7979edd9b2aa0234e5ffab94f3b0480a9ae224"
+    },
+    {
+      "bytes": 39634,
+      "method": "exact_csv_bytes",
+      "path": "tables/secondary_coverage.csv",
+      "records": 195,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "99fcb756e22ebeecc8b91ca0092e994139bb09789bbbca045f45605d50c52bfd"
+    },
+    {
+      "bytes": 1980388,
+      "method": "exact_csv_bytes",
+      "path": "tables/secondary_family_summary.csv",
+      "records": 14553,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "b4082f6f9ae4e8f2ebe6266fa8bafb7ea8ddf8dce09028b1aaa98be5603eac38"
+    },
+    {
+      "bytes": 1190071,
+      "method": "exact_csv_bytes",
+      "path": "tables/secondary_overall_summary.csv",
+      "records": 7938,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "7137f35e141d185cbd123e4a43896eb4c283fca7c25d58b4452927ce40acc6f8"
+    },
+    {
+      "bytes": 376936,
+      "method": "exact_csv_bytes",
+      "path": "tables/secondary_paired_outcomes.csv",
+      "records": 4948,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "adb026531167026017b88ecb8cc877b45cab1936bdb75db7974db668a201d375"
+    },
+    {
+      "bytes": 34106,
+      "logical_sha256": "578d12ade1ed6941afd4bb588976a8aa2ea008c691fe6ff8dc4213c2e4fad1e0",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/01_rq1_completion.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "ee52b98edde662438bdc86d554c3020e9e766f2dbcc31b4cd94438f240b78b7e"
+    },
+    {
+      "bytes": 199454,
+      "dimensions": [
+        3600,
+        2800
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/01_rq1_completion.png",
+      "records": 10080000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "0be4b8e8df71117d62b12e0bfc993df40ef9e056c136a587464ef2d4ec4d950f"
+    },
+    {
+      "bytes": 33975,
+      "logical_sha256": "9ef16b38ca0d6e2e2f855ab4c8d80d0a8e52bcdb161553647814e08ee5011f45",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/02_rq1_matched_quality.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "1837a207af1be6f12766fffa72c6442e32eb10772bcf56c9be6ef5b305010cd1"
+    },
+    {
+      "bytes": 165229,
+      "dimensions": [
+        3600,
+        2800
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/02_rq1_matched_quality.png",
+      "records": 10080000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "52f095f9fc2a6e689acd23eb3f6b2cf888fbc6bb1a3c4fc510901493ec31224b"
+    },
+    {
+      "bytes": 32706,
+      "logical_sha256": "6d1c0a6f06a63fd92bd2a32d5c7bef35648edbbe456f7fab30f2033f25018428",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/03_rq1_ivp_case_study.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "f1b4b180260a3634bb628db19e34c62303368c267c16e37585d291bb37366109"
+    },
+    {
+      "bytes": 79453,
+      "dimensions": [
+        3200,
+        1880
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/03_rq1_ivp_case_study.png",
+      "records": 6016000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "80a77b7b684c8fd6f706ba7c6d142970c7f58ac69db50e76ed91362a3a8b8cd7"
+    },
+    {
+      "bytes": 30352,
+      "logical_sha256": "41265b24cde4d02a9fadd5a6d02682d098baf2003c1f734dd4c76989e0f7ab13",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/04_rq2_detection.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "0dc46cb76257d84c6a982957102f24880d5fadbd248be83853bf51ee53706100"
+    },
+    {
+      "bytes": 94093,
+      "dimensions": [
+        3200,
+        1880
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/04_rq2_detection.png",
+      "records": 6016000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "728860823eeea58c361503a90b13671c63e745ed875533bb3ce21bec947c45e1"
+    },
+    {
+      "bytes": 34030,
+      "logical_sha256": "d41d5efa804ccc5a35c2ca2c80476b28aacfa693a765da3657f8ffa7217ab912",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/05_rq2_benchmark_detection.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "433170c8abfc02486638891759de198f806b93220079c0e491bb1f3a103b9644"
+    },
+    {
+      "bytes": 157581,
+      "dimensions": [
+        3600,
+        3200
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/05_rq2_benchmark_detection.png",
+      "records": 11520000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "6d6d8fd1ee6f45585c69ddeffd80362d17b01d0dd90eee9a33eee83de0c877c6"
+    },
+    {
+      "bytes": 32472,
+      "logical_sha256": "bf735797ebec0040bddf0f8072db2507ab76064c66d720087061ae65bcbc2faf",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/06_rq2_corruption_directions.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "e9fa0b515ed6018a3553259aaabeabdee5a432d77766478f62c6810e949cf207"
+    },
+    {
+      "bytes": 134567,
+      "dimensions": [
+        3600,
+        2400
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/06_rq2_corruption_directions.png",
+      "records": 8640000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "41b35c3fe97a63f5c579a8052a06f7214e9f2476014a4dad23f835fd814d5795"
+    },
+    {
+      "bytes": 33131,
+      "logical_sha256": "c7f599b01262d1c87baf59751d0e1c9a431e523c829d7c5ca5e3ed6a2c8b7cb7",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/07_rq2_flagged_and_corrected.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "9b567f4cfb6301a910d96f78a1cd8f32c890da3f8e9f84abe3ce8de98d489d82"
+    },
+    {
+      "bytes": 97046,
+      "dimensions": [
+        4000,
+        1600
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/07_rq2_flagged_and_corrected.png",
+      "records": 6400000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "4bcda8586982f8fd8c3d39580cfbc34dbf490c8beb4f169751cbe8b0a15a08cd"
+    },
+    {
+      "bytes": 36318,
+      "logical_sha256": "a77c0857725ada95db511b1bd24637a67fcb181c7f42a5a22a6c325e80cedaf2",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/08_rq3_equal_budget.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "9a56b3806a6d98337a2e570ce3f522ab8be68227f5ea45275f52af57339a0046"
+    },
+    {
+      "bytes": 125074,
+      "dimensions": [
+        4000,
+        1920
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/08_rq3_equal_budget.png",
+      "records": 7680000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "24df716798104d017631e137e2b885bde0a92fb75a4380c002138146c0ddba3e"
+    },
+    {
+      "bytes": 31534,
+      "logical_sha256": "292a77f27cd36ec32025d6a028dfab0b07e95d6d26b7000d4c543a9ed57d592e",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/09_rq3_paired_efficiency.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "b48abcf239a21af796bed8baf9e7a522aab1634fb664f870aafc50a383f94a06"
+    },
+    {
+      "bytes": 93467,
+      "dimensions": [
+        3200,
+        1880
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/09_rq3_paired_efficiency.png",
+      "records": 6016000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "0dab3765b87cb4d7da64734fad37287fad70fa8b2302f68b367604ebdd4dd433"
+    },
+    {
+      "bytes": 28516,
+      "logical_sha256": "f6ebce33ad841ce5ee488f433373c00e74ea84234d6daf7fe0eb01373edde211",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/10_rq3_gains_ties_regressions.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "96c78ec81e9a93aa2b7c82357f0dad526195da911f00e15fb6614369a369f0b9"
+    },
+    {
+      "bytes": 95746,
+      "dimensions": [
+        3200,
+        1880
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/10_rq3_gains_ties_regressions.png",
+      "records": 6016000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "a955191cee73934cf55f8e3ed8b72dca0a754d9cae5445053d4803a9557935ed"
+    },
+    {
+      "bytes": 35648,
+      "logical_sha256": "633203dcd111c00264a1431f947949fe07fbbd1746e8bda5e3c09d118e8135a3",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/11_rq4_predictive_quality.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "e6b00315238a671c3607753bc90295d74bc218f7225ccdb1ec9c3342f9aa183f"
+    },
+    {
+      "bytes": 155259,
+      "dimensions": [
+        3600,
+        2800
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/11_rq4_predictive_quality.png",
+      "records": 10080000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "9229355bf92b4d1138588463bf0c2182b248593bbb6fdb545ffff2600d1c7fea"
+    },
+    {
+      "bytes": 37004,
+      "logical_sha256": "0cd11068045c1bc0582d0c9c201ff9ed207bcdc996ccc1c7293b9f8b4258a58f",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/12_rq4_pass_class.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "f050f8028ad6936f2fa473a4ce429d235717a99f3578025abdb58c3b95084cfc"
+    },
+    {
+      "bytes": 125375,
+      "dimensions": [
+        4000,
+        1920
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/12_rq4_pass_class.png",
+      "records": 7680000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "0d26c9d08852cbe96413067e0364f98fef336702379c9d8dab96db4b8b940296"
+    },
+    {
+      "bytes": 33963,
+      "logical_sha256": "51eef155328cd6ff6f9b6de7b3bdd3a94d00fa840037326d5f41edb8d0c6360f",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/13_rq4_paired_recovery.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "5979fd78d8bc6dacaf439f18baad5780efe6119d9e9d826356686a6ad0bc1492"
+    },
+    {
+      "bytes": 94326,
+      "dimensions": [
+        3200,
+        1880
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/13_rq4_paired_recovery.png",
+      "records": 6016000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "8c80caaac1e1c2b47ae3feb90f837e274d11c22f34d91ca6d3fd519911dc3a9e"
+    },
+    {
+      "bytes": 33072,
+      "logical_sha256": "b54c174f108bd3d1e8540888753da64d3670c5cd1e1d2c9b07ef32a0a6dd70d9",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/14_rq4_benchmark_recovery.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "74f2aabd8e7866a109cd8d2a126600648d7f49e2a0642669031d8f2803361ffe"
+    },
+    {
+      "bytes": 117673,
+      "dimensions": [
+        3600,
+        2800
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/14_rq4_benchmark_recovery.png",
+      "records": 10080000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "4ba47625ce687fc9efd2561f5176a6701f158032545e24e9f013c4bfc7b4bd2d"
+    },
+    {
+      "bytes": 32697,
+      "logical_sha256": "0b3c603c28b87eb9ac0cdafd726d6e857505d61359fdd7203d8dbd1e8e693315",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/15_experimental_coverage.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "51317a1057a9404557cbb40de279d5d9f106bb71c2e586275efc00ac19dbfb13"
+    },
+    {
+      "bytes": 129062,
+      "dimensions": [
+        3600,
+        2400
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/15_experimental_coverage.png",
+      "records": 8640000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "b86a6f435c4e1528d3203df82e1f818a69f20624f5cfd54671840880d14e9962"
+    },
+    {
+      "bytes": 33671,
+      "logical_sha256": "a99c138bf79f9eaf809bd6a0c1588a1daa48e2403b9b4f5175e2d1e7bf1c0b1e",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/16_computational_runtime.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "67a86d65a36fb8ffc8bab1a6f62d35cc31d216921ba209e40f717addd5beb18e"
+    },
+    {
+      "bytes": 133439,
+      "dimensions": [
+        3600,
+        2400
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/16_computational_runtime.png",
+      "records": 8640000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "ba0e460300ffedcec97ea6f022b7e57e40fef62f20d9781dd63ff7e2b99edf67"
+    },
+    {
+      "bytes": 28833,
+      "logical_sha256": "34c1382498480070f396cee599a5a10d21538079dbfd5e0de77b9eb7a74f852f",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/17_worker_runtime_and_timeouts.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "e3164ed76ce66fde349ceb4054c5bdfffe6b8de43e69549f264cbf4ce2ece90f"
+    },
+    {
+      "bytes": 71109,
+      "dimensions": [
+        3600,
+        1920
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/17_worker_runtime_and_timeouts.png",
+      "records": 6912000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "6e917c9a3c2c557421591cf9243dfcb2225ec1b581d5a2d7ad50f7acf544a470"
+    },
+    {
+      "bytes": 33508,
+      "logical_sha256": "c0e1f3159b03a757df7d5606a37a97e09bc6a528022a2aae7363c60b49b027e0",
+      "method": "cairo_pdf_logical_fingerprint",
+      "path": "figures/18_population_sensitivity.pdf",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "031ede4c49175377b006d0a5a8ffbb26e676b282cc92d346fecbac64914c9156"
+    },
+    {
+      "bytes": 152685,
+      "dimensions": [
+        4400,
+        2000
+      ],
+      "method": "exact_png_bytes",
+      "path": "figures/18_population_sensitivity.png",
+      "records": 8800000,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "b562af5081edd1199a81beadcb28a42139d3214fe6e658ef322142a5ec11f7dd"
+    },
+    {
+      "bytes": 23468,
+      "method": "scientific_report_section",
+      "path": "FINAL_REPORT.md",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "scientific_section_sha256": "7ce6a2a6b38697bffcd20ceafc42d250d9bf5fa21a3b103af1bc7c13dd40b74b",
+      "sha256": "4b417d83bb77a67aa24520a6d27c6fd78d3204f8f27c0d8e1f9b74c670b72e42"
+    },
+    {
+      "bytes": 7629,
+      "method": "exact_bytes",
+      "path": "FIGURE_CAPTIONS.md",
+      "records": 1,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "6b5bd5117d0e7b6d7911fbec4563a8c73e260c34e8c46b09a60d6273e5225ce2"
+    },
+    {
+      "bytes": 20948676,
+      "method": "exact_csv_bytes",
+      "path": "tables/configuration_rate_metric_summary.csv",
+      "records": 103680,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "b10d639e1ab7a361cab7c871e6940dd49e35ad69c9dd6008c47c2970e23cc1b9"
+    },
+    {
+      "bytes": 30622627,
+      "method": "exact_csv_bytes",
+      "path": "tables/secondary_configuration_summary.csv",
+      "records": 168168,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "93b6efc9cf4e637e35ca9d571ae86ecd1332a7dd75cbcc367914ae19ec0f5b85"
+    },
+    {
+      "bytes": 25714901,
+      "method": "exact_csv_bytes",
+      "path": "tables/subject_rate_metric_summary.csv",
+      "records": 106560,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "5688d5ee5aa355576ceb809c0955bf38bfd3d63f424984edec6cf45617df314d"
+    },
+    {
+      "bytes": 5661,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/01_rq1_completion.csv",
+      "records": 28,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "e8f68beb8bdb62bbef9680e0a32f083cc90fe9c50fabeb76f5c0e2651e6b059f"
+    },
+    {
+      "bytes": 136048,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/02_rq1_matched_quality.csv",
+      "records": 624,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "019267a71d7d2947a30b8b696d91ac9a69cafd5a3866c0fadd2a0bc0ee2ea391"
+    },
+    {
+      "bytes": 8906,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/03_rq1_ivp_case_study.csv",
+      "records": 90,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "462193760848ddaa25b94403406f77ac22d7fe42edbe38dcd509819e4e6f4224"
+    },
+    {
+      "bytes": 159952,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/04_rq2_detection.csv",
+      "records": 810,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "eaeee1d0d7b2ba4a25d1abbf09f170592a85b8a1588cfcb4421d8268b29d0333"
+    },
+    {
+      "bytes": 159952,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/05_rq2_benchmark_detection.csv",
+      "records": 810,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "eaeee1d0d7b2ba4a25d1abbf09f170592a85b8a1588cfcb4421d8268b29d0333"
+    },
+    {
+      "bytes": 371610,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/06_rq2_corruption_directions.csv",
+      "records": 1620,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "fb8a4f0c640ddfccbb0418187fe5dc47be807ca5a9220e48f4e82cb715836c09"
+    },
+    {
+      "bytes": 215426,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/07_rq2_flagged_and_corrected.csv",
+      "records": 1080,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "8f1cf8b011cffe3a840174cea216e7e90299b6133899bcdcef659a3ac4f9a27c"
+    },
+    {
+      "bytes": 390460,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/08_rq3_equal_budget.csv",
+      "records": 1620,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "c643704d2d928126cf2825ce29e7b6e628be905bfb43e9763feaf49928e259e1"
+    },
+    {
+      "bytes": 112458,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/09_rq3_paired_efficiency.csv",
+      "records": 540,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "89e2cf2efd2e866d9543f37c4ddec94a54fa0780a8fd8c2b68427626af83d71f"
+    },
+    {
+      "bytes": 808,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/10_rq3_gains_ties_regressions.csv",
+      "records": 20,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "39116a935e08d99526d33630ab4a595219cde188d0c1734486fa71b86a363924"
+    },
+    {
+      "bytes": 1011846,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/11_rq4_predictive_quality.csv",
+      "records": 4320,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "779c330afc54aa915654573fb880e4e8c380d261d0eab43d7a9635301059fd71"
+    },
+    {
+      "bytes": 756244,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/12_rq4_pass_class.csv",
+      "records": 3240,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "b504b278b08cabdecf1542593ef35a4fa3a94464894247d8efaa5b081914a82f"
+    },
+    {
+      "bytes": 398671,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/13_rq4_paired_recovery.csv",
+      "records": 1620,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "63fcead0b180b84574ea621474b7b14e00c0c4ee89ff11d7a2903668758d4fcd"
+    },
+    {
+      "bytes": 127305,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/14_rq4_benchmark_recovery.csv",
+      "records": 540,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "ed22b9d64962e5a5435ef4d538ae697931ef4aa170f2a08701f87a6b73b1d9d0"
+    },
+    {
+      "bytes": 845,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/15_experimental_coverage.csv",
+      "records": 19,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "8dae7ea78baecf9210d28a909cfc869f87b833a15cdd418745fef7029d36c2b4"
+    },
+    {
+      "bytes": 260938,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/16_computational_runtime.csv",
+      "records": 1080,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "7824e20df1da3d6588f71c6aad615ba3ca8df4104df1eeb865b220ff7e7b34b7"
+    },
+    {
+      "bytes": 8856009,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/17_worker_runtime_and_timeouts.csv",
+      "records": 8549,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "768308b58835b18f2f879d6c823dcdf7940a850551526f434d6ef4d9c4faff3a"
+    },
+    {
+      "bytes": 6380,
+      "method": "exact_csv_bytes",
+      "path": "figure_data/18_population_sensitivity.csv",
+      "records": 36,
+      "reference_provenance": "Verified Phase 3 historical reference; full original available in private baseline/external analysis-evidence plan.",
+      "sha256": "407993cf134f639dbb81987a9b82ec2c242295b6f215937932097f2f1a5ccc61"
+    }
+  ],
+  "baseline": "Completed Phase 3: all 76 verified references passed. No baseline artifact is regenerated to create its own reference.",
+  "external_restoration": "Full original figures/tables/reporting receipts are preserved in Phase 4 baseline and Phase 3 evidence, not deposited publicly. No DOI or URL exists.",
+  "schema_version": 2
+}

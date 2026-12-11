@@ -1,0 +1,18 @@
+[
+  {
+    "benchmark": "codeflaws",
+    "subject_id": "113-A-bug-683826-683913"
+  },
+  {
+    "benchmark": "introclass",
+    "subject_id": "checksum/08c7ea4ac39aa6a5ab206393bb4412de9d2c365ecdda9c1b391be963c1811014ed23d2722d7433b8e8a95305eee314d39da4950f31e01f9147f90af91a5c433a/006"
+  },
+  {
+    "benchmark": "introclass",
+    "subject_id": "syllables/0cea42f9680f35f5a84c724c396d4d588b65c303453f9585562f2e2af8db74f5096a83a70b17c5126538222b111a0795a34e9fb6db95d62d771d01592abe3ff6/000"
+  },
+  {
+    "benchmark": "quixbugs",
+    "subject_id": "is_valid_parenthesization"
+  }
+]

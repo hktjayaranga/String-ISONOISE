@@ -1,0 +1,45 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+.mypy_cache/
+.ruff_cache/
+dist/
+/results/c-integration-20261012/*
+results/archives/*
+results/raw/*
+results/stage4/*
+results/stage5/*
+results/summaries/*
+data/grammar2fix/*
+data/validation/*
+data/noise_manifests/*
+!.gitkeep
+
+# Phase 2B: local saved-result reproduction products and environment
+/reproduction-output/
+/.reporting-env/
+
+# Retained final parameter-selection evidence; raw Stage 5 campaign data stay ignored.
+!/results/stage5/g2f600/
+/results/stage5/g2f600/*
+!/results/stage5/g2f600/revised-benchmark-timeout-pilot/
+/results/stage5/g2f600/revised-benchmark-timeout-pilot/*
+!/results/stage5/g2f600/revised-benchmark-timeout-pilot/development-parameter-freeze.json
+!/results/stage5/g2f600/revised-benchmark-timeout-pilot/selection-report.json
+
+# Phase 7B: narrowly scoped local byproducts; explicit allowlist staging remains required.
+/*.tmp
+/*.temp
+*~
+.*.swp
+.*.swo
+.DS_Store
+/core
+!/core/
+/core.[0-9]*
+/local-env/
+/venv/
+/env/

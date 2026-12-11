@@ -1,0 +1,16 @@
+# Engineering smoke subjects, not the published population or final allocation.
+benchmark_type: Codeflaws
+benchmark_path: ${CODEFLAWS_PATH}
+c_build_root: ${STRING_ISONOISE_C_BUILD_ROOT}
+candidate_subjects:
+  113-A-bug-683826-683913:
+    arity: 1
+    fixed_f: null
+    allowed_characters: null
+pilot_subjects:
+- 113-A-bug-683826-683913
+final_subjects: []
+runs:
+  113-A-bug-683826-683913:
+  - evidence: results/c-integration-20261012/release-codeflaws/baseline
+    validation: null

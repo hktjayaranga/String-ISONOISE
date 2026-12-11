@@ -1,0 +1,9 @@
+# Only these development bindings differ from the audited Stage 4 handoff.
+# YAML null means no independent QuixBugs executable deadline.
+historical_subjects: config/subjects_stage5_g2f600_pilot.yaml
+historical_subjects_sha256: 824e7af0819fb7609c0e739b4ab3a4a0bebee9d8aece49922bc998f4907b4aec
+pilot_subject_overrides:
+  quixbugs:lcs_length:
+    oracle_execution_timeout_seconds: null
+  quixbugs:longest_common_subsequence:
+    oracle_execution_timeout_seconds: null
