@@ -136,3 +136,8 @@ Recorded Phase 4 reproduction passed **76/76 references**, with zero numerical d
 Full scientific reproduction needs original raw runs, frozen clean/validation packages, noise/trusted-call/failure evidence, native RQ1 records, selected benchmarks and immutable source/environment/authority bindings. These are **not publicly deposited**; there are no verified download links or archive DOIs. [External artifact plan](docs/EXTERNAL_ARTIFACTS.md) distinguishes required scientific evidence from comparison-only and optional historical records. The lightweight artifact supports Levels 1–2 without claiming Level 3.
 
 Final citation authorship and official title are pending author confirmation; the CITATION.cff draft remains private. No repository URL, DOI, release date or version is invented. No root license has been selected or approved. See [third-party notices](THIRD_PARTY_NOTICES.md), [UPSTREAM.md](UPSTREAM.md) and [release review](docs/RELEASE_REVIEW.md). This is a publication candidate; public release requires outstanding licensing, privacy, redistribution and author/institutional approvals.
+
+## Experimental Evidence
+
+The final experimental execution status is available
+in the [evidence directory](evidence/).
